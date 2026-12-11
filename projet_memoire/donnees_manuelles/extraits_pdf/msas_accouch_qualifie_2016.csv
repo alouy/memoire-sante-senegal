@@ -1,0 +1,16 @@
+source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2016,79018.0,,,Total,Dakar
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2016,39340.0,,,Total,Diourbel
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2016,15710.0,,,Total,Fatick
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2016,18539.0,,,Total,Kaffrine
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2016,25701.0,,,Total,Kaolack
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2016,3924.0,,,Total,Kédougou
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2016,13295.0,,,Total,Kolda
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2016,16892.0,,,Total,Louga
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2016,9741.0,,,Total,Matam
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2016,23623.0,,,Total,Saint-Louis
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2016,7623.0,,,Total,Sédhiou
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2016,14064.0,,,Total,Tambacounda
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2016,44391.0,,,Total,Thiès
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2016,11510.0,,,Total,Ziguinchor
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2016,323371.0,,,Total,National

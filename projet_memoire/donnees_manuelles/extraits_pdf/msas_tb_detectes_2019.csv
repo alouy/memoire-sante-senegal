@@ -1,0 +1,16 @@
+source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region
+MSAS,msas_tb_detectes,Cas de tuberculose détectés (toutes formes),Tuberculose,2019,5881.0,,,Total,Dakar
+MSAS,msas_tb_detectes,Cas de tuberculose détectés (toutes formes),Tuberculose,2019,1516.0,,,Total,Diourbel
+MSAS,msas_tb_detectes,Cas de tuberculose détectés (toutes formes),Tuberculose,2019,323.0,,,Total,Fatick
+MSAS,msas_tb_detectes,Cas de tuberculose détectés (toutes formes),Tuberculose,2019,365.0,,,Total,Kolda
+MSAS,msas_tb_detectes,Cas de tuberculose détectés (toutes formes),Tuberculose,2019,222.0,,,Total,Sédhiou
+MSAS,msas_tb_detectes,Cas de tuberculose détectés (toutes formes),Tuberculose,2019,208.0,,,Total,Kaffrine
+MSAS,msas_tb_detectes,Cas de tuberculose détectés (toutes formes),Tuberculose,2019,581.0,,,Total,Kaolack
+MSAS,msas_tb_detectes,Cas de tuberculose détectés (toutes formes),Tuberculose,2019,483.0,,,Total,Louga
+MSAS,msas_tb_detectes,Cas de tuberculose détectés (toutes formes),Tuberculose,2019,209.0,,,Total,Matam
+MSAS,msas_tb_detectes,Cas de tuberculose détectés (toutes formes),Tuberculose,2019,607.0,,,Total,Saint-Louis
+MSAS,msas_tb_detectes,Cas de tuberculose détectés (toutes formes),Tuberculose,2019,239.0,,,Total,Tambacounda
+MSAS,msas_tb_detectes,Cas de tuberculose détectés (toutes formes),Tuberculose,2019,80.0,,,Total,Kédougou
+MSAS,msas_tb_detectes,Cas de tuberculose détectés (toutes formes),Tuberculose,2019,1884.0,,,Total,Thiès
+MSAS,msas_tb_detectes,Cas de tuberculose détectés (toutes formes),Tuberculose,2019,652.0,,,Total,Ziguinchor
+MSAS,msas_tb_detectes,Cas de tuberculose détectés (toutes formes),Tuberculose,2019,13250.0,,,Total,National

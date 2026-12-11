@@ -1,0 +1,55 @@
+PROJET BI SANTE SENEGAL — PACKAGE COMPLET / EXTENSION REALISATIONS
+Période du mémoire : 2017–2023; priorité aux indicateurs nationaux, régions lorsqu'existantes.
+
+DANS CE ZIP
+- projet_final.py : pipeline collecte/extraction/qualité/export/BigQuery/Looker.
+- pdf_sources : annuaires MSAS 2017–2021 et EDS 2023, sources présentes dans l'archive initiale.
+- donnees_manuelles : données contrôlées et extraits antérieurs.
+- donnees_performance/performance_msas_2017_2021.csv : données de performance remises dans ce chat (23 lignes; 2017–2021).
+- exports_looker/ : export national issu du CSV existant et fichier performance.
+- documentation/tableaux_a_verifier_2017_2021.csv : index pages PDF/mots clés, à vérifier avant transcription.
+- extraire_index_annuaire.py : outil d'indexation de pages (il ne fait pas de saisie fiable de valeurs).
+- documentation/MAQUETTES_LOOKER_STUDIO.md : 5 propositions de pages/dashboard.
+
+INSTALLATION
+python -m pip install pandas requests pdfplumber google-cloud-bigquery pyarrow db-dtypes pydata-google-auth pandas-gbq
+
+EXECUTION (sans BigQuery, CSV uniquement)
+python projet_final.py --etapes telecharger,extraire,performance,collecter --csv
+Pour ne traiter que les années 2017–2021 :
+python projet_final.py --annees 2017,2018,2019,2020,2021 --etapes extraire,performance,collecter --csv
+
+INDEXER LES TABLEAUX CIBLES (local)
+python extraire_index_annuaire.py
+Le rapport est généré dans documentation/tableaux_a_verifier.csv. Les pages signalées sont un index de recherche, pas une extraction validée.
+
+LIMITES/TRANSPARENCE
+L'archive contient les PDF 2017–2020 et 2021, mais les nouveaux tableaux CPN, TB, personnel, VIH/dépistage,
+naissances attendues et performance régionale n'ont pas tous été transcrits/validés automatiquement dans les indicateurs.
+Le fichier d'index vous aide à localiser les pages; vérifiez chaque valeur avec le PDF et notez page/document avant de l'intégrer.
+Les taux vaccination 2017/2020 doivent être calculés avec les populations cibles; ne pas faire si dénominateur manquant.
+Ne pas remplacer une donnée manquante par zéro. Ne pas présenter comme nationales les sommes de régions qui échouent au contrôle.
+
+LOoker Studio
+Connecter exports_looker/indicateurs_nationaux_2017_2023.csv (source nationale) et performance_nationale_2017_2021.csv.
+Voir documentation/MAQUETTES_LOOKER_STUDIO.md pour la structure des pages et des graphiques.
+
+MISE A JOUR EXTRACTION MSAS (suite du traitement)
+------------------------------------------------
+Le complément de valeurs nationales MSAS relevées dans les annuaires 2017-2021 est désormais inclus.
+- donnees_manuelles/msas_extractions_nationales_2017_2021.csv : 34 lignes supplémentaires normalisées, intégrées par le pipeline comme données manuelles prioritaires.
+- exports_looker/realisations_msas_nationales_extraites_2017_2021.csv : valeurs ajoutées avec unités et références de tableaux.
+- exports_looker/indicateurs_nationaux_2017_2023_consolides.csv : export national sans doublons, 2017-2023, prêt à importer dans Looker Studio.
+- exports_looker/disponibilite_nationale_indicateurs_2017_2023.csv : matrice de disponibilité des indicateurs par année.
+- consolider_msas_national.py : script de régénération des exports consolidés.
+- documentation/AVANCEMENT_EXTRACTION_MSAS.md : séries complétées, références et limites.
+
+Les compléments couvrent le paludisme (cas, décès, incidence lorsqu'elle est publiée), les décès maternels (2017-2021),
+la tuberculose (2017-2020), les taux de vaccination disponibles en 2018 et un ratio dérivé d'accouchements qualifiés
+parmi les accouchements en structure (2017-2021). Ce ratio n'est pas la couverture nationale parmi toutes les naissances.
+L'extraction MSAS n'est toujours pas exhaustive : les sources annuelles 2022-2023 et plusieurs indicateurs restent à traiter.
+
+
+=== MISE À JOUR : EXTENSION 2017-2023 ===
+Le script n'est plus calé sur 2021. Détails, validation et limites : documentation/EXTENSION_2017_2023.md.
+Nouveaux exports Looker : exports_looker/indicateurs_regionaux_msas_2017_2023.csv et disponibilite_regionale_indicateurs_2017_2023.csv.

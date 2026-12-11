@@ -1,0 +1,16 @@
+source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region
+MSAS,msas_vih_positifs,Personnes séropositives au VIH parmi les dépistés,VIH,2020,2140.0,,,Total,Dakar
+MSAS,msas_vih_positifs,Personnes séropositives au VIH parmi les dépistés,VIH,2020,272.0,,,Total,Diourbel
+MSAS,msas_vih_positifs,Personnes séropositives au VIH parmi les dépistés,VIH,2020,145.0,,,Total,Fatick
+MSAS,msas_vih_positifs,Personnes séropositives au VIH parmi les dépistés,VIH,2020,218.0,,,Total,Kaffrine
+MSAS,msas_vih_positifs,Personnes séropositives au VIH parmi les dépistés,VIH,2020,389.0,,,Total,Kaolack
+MSAS,msas_vih_positifs,Personnes séropositives au VIH parmi les dépistés,VIH,2020,112.0,,,Total,Kédougou
+MSAS,msas_vih_positifs,Personnes séropositives au VIH parmi les dépistés,VIH,2020,1086.0,,,Total,Kolda
+MSAS,msas_vih_positifs,Personnes séropositives au VIH parmi les dépistés,VIH,2020,224.0,,,Total,Louga
+MSAS,msas_vih_positifs,Personnes séropositives au VIH parmi les dépistés,VIH,2020,177.0,,,Total,Matam
+MSAS,msas_vih_positifs,Personnes séropositives au VIH parmi les dépistés,VIH,2020,188.0,,,Total,Saint-Louis
+MSAS,msas_vih_positifs,Personnes séropositives au VIH parmi les dépistés,VIH,2020,348.0,,,Total,Sédhiou
+MSAS,msas_vih_positifs,Personnes séropositives au VIH parmi les dépistés,VIH,2020,418.0,,,Total,Tambacounda
+MSAS,msas_vih_positifs,Personnes séropositives au VIH parmi les dépistés,VIH,2020,611.0,,,Total,Thiès
+MSAS,msas_vih_positifs,Personnes séropositives au VIH parmi les dépistés,VIH,2020,820.0,,,Total,Ziguinchor
+MSAS,msas_vih_positifs,Personnes séropositives au VIH parmi les dépistés,VIH,2020,7148.0,,,Total,National

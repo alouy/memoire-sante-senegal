@@ -1,0 +1,16 @@
+source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region
+MSAS,msas_cpn3,CPN3 (nombre de consultations),Accès aux soins,2020,79883.0,,,Total,Dakar
+MSAS,msas_cpn3,CPN3 (nombre de consultations),Accès aux soins,2020,52381.0,,,Total,Diourbel
+MSAS,msas_cpn3,CPN3 (nombre de consultations),Accès aux soins,2020,23049.0,,,Total,Fatick
+MSAS,msas_cpn3,CPN3 (nombre de consultations),Accès aux soins,2020,24866.0,,,Total,Kaffrine
+MSAS,msas_cpn3,CPN3 (nombre de consultations),Accès aux soins,2020,36277.0,,,Total,Kaolack
+MSAS,msas_cpn3,CPN3 (nombre de consultations),Accès aux soins,2020,6212.0,,,Total,Kédougou
+MSAS,msas_cpn3,CPN3 (nombre de consultations),Accès aux soins,2020,21828.0,,,Total,Kolda
+MSAS,msas_cpn3,CPN3 (nombre de consultations),Accès aux soins,2020,29320.0,,,Total,Louga
+MSAS,msas_cpn3,CPN3 (nombre de consultations),Accès aux soins,2020,18929.0,,,Total,Matam
+MSAS,msas_cpn3,CPN3 (nombre de consultations),Accès aux soins,2020,27583.0,,,Total,Saint-Louis
+MSAS,msas_cpn3,CPN3 (nombre de consultations),Accès aux soins,2020,12832.0,,,Total,Sédhiou
+MSAS,msas_cpn3,CPN3 (nombre de consultations),Accès aux soins,2020,25062.0,,,Total,Tambacounda
+MSAS,msas_cpn3,CPN3 (nombre de consultations),Accès aux soins,2020,57028.0,,,Total,Thiès
+MSAS,msas_cpn3,CPN3 (nombre de consultations),Accès aux soins,2020,12646.0,,,Total,Ziguinchor
+MSAS,msas_cpn3,CPN3 (nombre de consultations),Accès aux soins,2020,427896.0,,,Total,National

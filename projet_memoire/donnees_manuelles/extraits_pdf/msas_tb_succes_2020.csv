@@ -1,0 +1,16 @@
+source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region
+MSAS,msas_tb_succes,"Taux de succès thérapeutique TB pharmaco-sensible, cohorte analysée (%)",Tuberculose,2020,92.0,,,Total,Dakar
+MSAS,msas_tb_succes,"Taux de succès thérapeutique TB pharmaco-sensible, cohorte analysée (%)",Tuberculose,2020,91.0,,,Total,Diourbel
+MSAS,msas_tb_succes,"Taux de succès thérapeutique TB pharmaco-sensible, cohorte analysée (%)",Tuberculose,2020,93.0,,,Total,Fatick
+MSAS,msas_tb_succes,"Taux de succès thérapeutique TB pharmaco-sensible, cohorte analysée (%)",Tuberculose,2020,81.0,,,Total,Kolda
+MSAS,msas_tb_succes,"Taux de succès thérapeutique TB pharmaco-sensible, cohorte analysée (%)",Tuberculose,2020,93.0,,,Total,Sédhiou
+MSAS,msas_tb_succes,"Taux de succès thérapeutique TB pharmaco-sensible, cohorte analysée (%)",Tuberculose,2020,96.0,,,Total,Kaffrine
+MSAS,msas_tb_succes,"Taux de succès thérapeutique TB pharmaco-sensible, cohorte analysée (%)",Tuberculose,2020,95.0,,,Total,Kaolack
+MSAS,msas_tb_succes,"Taux de succès thérapeutique TB pharmaco-sensible, cohorte analysée (%)",Tuberculose,2020,96.0,,,Total,Louga
+MSAS,msas_tb_succes,"Taux de succès thérapeutique TB pharmaco-sensible, cohorte analysée (%)",Tuberculose,2020,100.0,,,Total,Matam
+MSAS,msas_tb_succes,"Taux de succès thérapeutique TB pharmaco-sensible, cohorte analysée (%)",Tuberculose,2020,91.0,,,Total,Saint-Louis
+MSAS,msas_tb_succes,"Taux de succès thérapeutique TB pharmaco-sensible, cohorte analysée (%)",Tuberculose,2020,85.0,,,Total,Tambacounda
+MSAS,msas_tb_succes,"Taux de succès thérapeutique TB pharmaco-sensible, cohorte analysée (%)",Tuberculose,2020,100.0,,,Total,Kédougou
+MSAS,msas_tb_succes,"Taux de succès thérapeutique TB pharmaco-sensible, cohorte analysée (%)",Tuberculose,2020,91.0,,,Total,Thiès
+MSAS,msas_tb_succes,"Taux de succès thérapeutique TB pharmaco-sensible, cohorte analysée (%)",Tuberculose,2020,73.0,,,Total,Ziguinchor
+MSAS,msas_tb_succes,"Taux de succès thérapeutique TB pharmaco-sensible, cohorte analysée (%)",Tuberculose,2020,91.0,,,Total,National

@@ -1,0 +1,18 @@
+source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region
+ANSD-EDS,eds_vac_dtc3,Enfants 12-23 mois ayant reçu DTC-HepB-Hib 3 (%),Vaccination,2023,82.6,,,Total,Urbain
+ANSD-EDS,eds_vac_dtc3,Enfants 12-23 mois ayant reçu DTC-HepB-Hib 3 (%),Vaccination,2023,82.6,,,Total,Rural
+ANSD-EDS,eds_vac_dtc3,Enfants 12-23 mois ayant reçu DTC-HepB-Hib 3 (%),Vaccination,2023,84.9,,,Total,Dakar
+ANSD-EDS,eds_vac_dtc3,Enfants 12-23 mois ayant reçu DTC-HepB-Hib 3 (%),Vaccination,2023,91.1,,,Total,Ziguinchor
+ANSD-EDS,eds_vac_dtc3,Enfants 12-23 mois ayant reçu DTC-HepB-Hib 3 (%),Vaccination,2023,73.7,,,Total,Diourbel
+ANSD-EDS,eds_vac_dtc3,Enfants 12-23 mois ayant reçu DTC-HepB-Hib 3 (%),Vaccination,2023,84.9,,,Total,Saint-Louis
+ANSD-EDS,eds_vac_dtc3,Enfants 12-23 mois ayant reçu DTC-HepB-Hib 3 (%),Vaccination,2023,61.3,,,Total,Tambacounda
+ANSD-EDS,eds_vac_dtc3,Enfants 12-23 mois ayant reçu DTC-HepB-Hib 3 (%),Vaccination,2023,85.7,,,Total,Kaolack
+ANSD-EDS,eds_vac_dtc3,Enfants 12-23 mois ayant reçu DTC-HepB-Hib 3 (%),Vaccination,2023,85.6,,,Total,Thiès
+ANSD-EDS,eds_vac_dtc3,Enfants 12-23 mois ayant reçu DTC-HepB-Hib 3 (%),Vaccination,2023,83.2,,,Total,Louga
+ANSD-EDS,eds_vac_dtc3,Enfants 12-23 mois ayant reçu DTC-HepB-Hib 3 (%),Vaccination,2023,93.8,,,Total,Fatick
+ANSD-EDS,eds_vac_dtc3,Enfants 12-23 mois ayant reçu DTC-HepB-Hib 3 (%),Vaccination,2023,83.5,,,Total,Kolda
+ANSD-EDS,eds_vac_dtc3,Enfants 12-23 mois ayant reçu DTC-HepB-Hib 3 (%),Vaccination,2023,74.6,,,Total,Matam
+ANSD-EDS,eds_vac_dtc3,Enfants 12-23 mois ayant reçu DTC-HepB-Hib 3 (%),Vaccination,2023,90.0,,,Total,Kaffrine
+ANSD-EDS,eds_vac_dtc3,Enfants 12-23 mois ayant reçu DTC-HepB-Hib 3 (%),Vaccination,2023,76.1,,,Total,Kédougou
+ANSD-EDS,eds_vac_dtc3,Enfants 12-23 mois ayant reçu DTC-HepB-Hib 3 (%),Vaccination,2023,75.8,,,Total,Sédhiou
+ANSD-EDS,eds_vac_dtc3,Enfants 12-23 mois ayant reçu DTC-HepB-Hib 3 (%),Vaccination,2023,82.6,,,Total,National

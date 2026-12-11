@@ -1,0 +1,16 @@
+source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region
+MSAS,msas_palu_graves,Cas de paludisme grave,Maladies,2020,2284.0,,,Total,Dakar
+MSAS,msas_palu_graves,Cas de paludisme grave,Maladies,2020,573.0,,,Total,Diourbel
+MSAS,msas_palu_graves,Cas de paludisme grave,Maladies,2020,38.0,,,Total,Fatick
+MSAS,msas_palu_graves,Cas de paludisme grave,Maladies,2020,173.0,,,Total,Kaffrine
+MSAS,msas_palu_graves,Cas de paludisme grave,Maladies,2020,197.0,,,Total,Kaolack
+MSAS,msas_palu_graves,Cas de paludisme grave,Maladies,2020,1293.0,,,Total,Kédougou
+MSAS,msas_palu_graves,Cas de paludisme grave,Maladies,2020,1336.0,,,Total,Kolda
+MSAS,msas_palu_graves,Cas de paludisme grave,Maladies,2020,314.0,,,Total,Louga
+MSAS,msas_palu_graves,Cas de paludisme grave,Maladies,2020,185.0,,,Total,Matam
+MSAS,msas_palu_graves,Cas de paludisme grave,Maladies,2020,152.0,,,Total,Saint-Louis
+MSAS,msas_palu_graves,Cas de paludisme grave,Maladies,2020,334.0,,,Total,Sédhiou
+MSAS,msas_palu_graves,Cas de paludisme grave,Maladies,2020,1668.0,,,Total,Tambacounda
+MSAS,msas_palu_graves,Cas de paludisme grave,Maladies,2020,372.0,,,Total,Thiès
+MSAS,msas_palu_graves,Cas de paludisme grave,Maladies,2020,260.0,,,Total,Ziguinchor
+MSAS,msas_palu_graves,Cas de paludisme grave,Maladies,2020,9179.0,,,Total,National

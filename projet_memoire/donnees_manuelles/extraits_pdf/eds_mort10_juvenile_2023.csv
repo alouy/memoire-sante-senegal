@@ -1,0 +1,7 @@
+source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region
+ANSD-EDS,eds_mort10_juvenile,"Quotient de mortalité juvénile, 10 ans avant l'enquête (pour 1000)",Mortalité,2023,3.0,,,Total,Ziguinchor
+ANSD-EDS,eds_mort10_juvenile,"Quotient de mortalité juvénile, 10 ans avant l'enquête (pour 1000)",Mortalité,2023,14.0,,,Total,Saint-Louis
+ANSD-EDS,eds_mort10_juvenile,"Quotient de mortalité juvénile, 10 ans avant l'enquête (pour 1000)",Mortalité,2023,4.0,,,Total,Kaolack
+ANSD-EDS,eds_mort10_juvenile,"Quotient de mortalité juvénile, 10 ans avant l'enquête (pour 1000)",Mortalité,2023,14.0,,,Total,Louga
+ANSD-EDS,eds_mort10_juvenile,"Quotient de mortalité juvénile, 10 ans avant l'enquête (pour 1000)",Mortalité,2023,10.0,,,Total,Kolda
+ANSD-EDS,eds_mort10_juvenile,"Quotient de mortalité juvénile, 10 ans avant l'enquête (pour 1000)",Mortalité,2023,6.0,,,Total,Kaffrine

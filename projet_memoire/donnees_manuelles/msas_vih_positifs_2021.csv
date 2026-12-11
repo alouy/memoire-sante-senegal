@@ -1,0 +1,16 @@
+source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region
+MSAS,msas_vih_positifs,Personnes séropositives (dépistage),Maladies,2021,2483.0,,,Total,Dakar
+MSAS,msas_vih_positifs,Personnes séropositives (dépistage),Maladies,2021,288.0,,,Total,Diourbel
+MSAS,msas_vih_positifs,Personnes séropositives (dépistage),Maladies,2021,158.0,,,Total,Fatick
+MSAS,msas_vih_positifs,Personnes séropositives (dépistage),Maladies,2021,194.0,,,Total,Kaffrine
+MSAS,msas_vih_positifs,Personnes séropositives (dépistage),Maladies,2021,389.0,,,Total,Kaolack
+MSAS,msas_vih_positifs,Personnes séropositives (dépistage),Maladies,2021,144.0,,,Total,Kédougou
+MSAS,msas_vih_positifs,Personnes séropositives (dépistage),Maladies,2021,882.0,,,Total,Kolda
+MSAS,msas_vih_positifs,Personnes séropositives (dépistage),Maladies,2021,178.0,,,Total,Louga
+MSAS,msas_vih_positifs,Personnes séropositives (dépistage),Maladies,2021,148.0,,,Total,Matam
+MSAS,msas_vih_positifs,Personnes séropositives (dépistage),Maladies,2021,226.0,,,Total,Saint-Louis
+MSAS,msas_vih_positifs,Personnes séropositives (dépistage),Maladies,2021,347.0,,,Total,Sédhiou
+MSAS,msas_vih_positifs,Personnes séropositives (dépistage),Maladies,2021,400.0,,,Total,Tambacounda
+MSAS,msas_vih_positifs,Personnes séropositives (dépistage),Maladies,2021,510.0,,,Total,Thiès
+MSAS,msas_vih_positifs,Personnes séropositives (dépistage),Maladies,2021,942.0,,,Total,Ziguinchor
+MSAS,msas_vih_positifs,Personnes séropositives (dépistage),Maladies,2021,7289.0,,,Total,National

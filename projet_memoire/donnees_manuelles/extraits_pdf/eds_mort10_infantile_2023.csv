@@ -1,0 +1,7 @@
+source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region
+ANSD-EDS,eds_mort10_infantile,"Quotient de mortalité infantile, 10 ans avant l'enquête (pour 1000)",Mortalité,2023,17.0,,,Total,Ziguinchor
+ANSD-EDS,eds_mort10_infantile,"Quotient de mortalité infantile, 10 ans avant l'enquête (pour 1000)",Mortalité,2023,39.0,,,Total,Saint-Louis
+ANSD-EDS,eds_mort10_infantile,"Quotient de mortalité infantile, 10 ans avant l'enquête (pour 1000)",Mortalité,2023,27.0,,,Total,Kaolack
+ANSD-EDS,eds_mort10_infantile,"Quotient de mortalité infantile, 10 ans avant l'enquête (pour 1000)",Mortalité,2023,39.0,,,Total,Louga
+ANSD-EDS,eds_mort10_infantile,"Quotient de mortalité infantile, 10 ans avant l'enquête (pour 1000)",Mortalité,2023,19.0,,,Total,Kolda
+ANSD-EDS,eds_mort10_infantile,"Quotient de mortalité infantile, 10 ans avant l'enquête (pour 1000)",Mortalité,2023,32.0,,,Total,Kaffrine

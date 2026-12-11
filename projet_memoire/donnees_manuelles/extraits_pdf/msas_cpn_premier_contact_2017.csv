@@ -1,0 +1,16 @@
+source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region
+MSAS,msas_cpn_premier_contact,Premier contact en CPN (nombre de femmes),Accès aux soins,2017,99793.0,,,Total,Dakar
+MSAS,msas_cpn_premier_contact,Premier contact en CPN (nombre de femmes),Accès aux soins,2017,60478.0,,,Total,Diourbel
+MSAS,msas_cpn_premier_contact,Premier contact en CPN (nombre de femmes),Accès aux soins,2017,27058.0,,,Total,Fatick
+MSAS,msas_cpn_premier_contact,Premier contact en CPN (nombre de femmes),Accès aux soins,2017,29397.0,,,Total,Kaffrine
+MSAS,msas_cpn_premier_contact,Premier contact en CPN (nombre de femmes),Accès aux soins,2017,40459.0,,,Total,Kaolack
+MSAS,msas_cpn_premier_contact,Premier contact en CPN (nombre de femmes),Accès aux soins,2017,8656.0,,,Total,Kédougou
+MSAS,msas_cpn_premier_contact,Premier contact en CPN (nombre de femmes),Accès aux soins,2017,28914.0,,,Total,Kolda
+MSAS,msas_cpn_premier_contact,Premier contact en CPN (nombre de femmes),Accès aux soins,2017,35226.0,,,Total,Louga
+MSAS,msas_cpn_premier_contact,Premier contact en CPN (nombre de femmes),Accès aux soins,2017,23788.0,,,Total,Matam
+MSAS,msas_cpn_premier_contact,Premier contact en CPN (nombre de femmes),Accès aux soins,2017,35498.0,,,Total,Saint-Louis
+MSAS,msas_cpn_premier_contact,Premier contact en CPN (nombre de femmes),Accès aux soins,2017,17187.0,,,Total,Sédhiou
+MSAS,msas_cpn_premier_contact,Premier contact en CPN (nombre de femmes),Accès aux soins,2017,32038.0,,,Total,Tambacounda
+MSAS,msas_cpn_premier_contact,Premier contact en CPN (nombre de femmes),Accès aux soins,2017,64782.0,,,Total,Thiès
+MSAS,msas_cpn_premier_contact,Premier contact en CPN (nombre de femmes),Accès aux soins,2017,16671.0,,,Total,Ziguinchor
+MSAS,msas_cpn_premier_contact,Premier contact en CPN (nombre de femmes),Accès aux soins,2017,519945.0,,,Total,National

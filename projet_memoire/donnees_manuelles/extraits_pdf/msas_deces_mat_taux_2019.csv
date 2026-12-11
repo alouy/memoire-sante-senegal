@@ -1,0 +1,16 @@
+source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region
+MSAS,msas_deces_mat_taux,Décès maternels notifiés pour 100 000 naissances attendues (pour 100 000),Mortalité,2019,55.8,,,Total,Dakar
+MSAS,msas_deces_mat_taux,Décès maternels notifiés pour 100 000 naissances attendues (pour 100 000),Mortalité,2019,166.9,,,Total,Matam
+MSAS,msas_deces_mat_taux,Décès maternels notifiés pour 100 000 naissances attendues (pour 100 000),Mortalité,2019,117.1,,,Total,Diourbel
+MSAS,msas_deces_mat_taux,Décès maternels notifiés pour 100 000 naissances attendues (pour 100 000),Mortalité,2019,146.8,,,Total,Saint-Louis
+MSAS,msas_deces_mat_taux,Décès maternels notifiés pour 100 000 naissances attendues (pour 100 000),Mortalité,2019,75.5,,,Total,Fatick
+MSAS,msas_deces_mat_taux,Décès maternels notifiés pour 100 000 naissances attendues (pour 100 000),Mortalité,2019,104.0,,,Total,Sédhiou
+MSAS,msas_deces_mat_taux,Décès maternels notifiés pour 100 000 naissances attendues (pour 100 000),Mortalité,2019,109.0,,,Total,Kaffrine
+MSAS,msas_deces_mat_taux,Décès maternels notifiés pour 100 000 naissances attendues (pour 100 000),Mortalité,2019,332.1,,,Total,Tambacounda
+MSAS,msas_deces_mat_taux,Décès maternels notifiés pour 100 000 naissances attendues (pour 100 000),Mortalité,2019,161.2,,,Total,Kaolack
+MSAS,msas_deces_mat_taux,Décès maternels notifiés pour 100 000 naissances attendues (pour 100 000),Mortalité,2019,85.9,,,Total,Thiès
+MSAS,msas_deces_mat_taux,Décès maternels notifiés pour 100 000 naissances attendues (pour 100 000),Mortalité,2019,327.1,,,Total,Kédougou
+MSAS,msas_deces_mat_taux,Décès maternels notifiés pour 100 000 naissances attendues (pour 100 000),Mortalité,2019,120.0,,,Total,Ziguinchor
+MSAS,msas_deces_mat_taux,Décès maternels notifiés pour 100 000 naissances attendues (pour 100 000),Mortalité,2019,147.9,,,Total,Kolda
+MSAS,msas_deces_mat_taux,Décès maternels notifiés pour 100 000 naissances attendues (pour 100 000),Mortalité,2019,71.6,,,Total,Louga
+MSAS,msas_deces_mat_taux,Décès maternels notifiés pour 100 000 naissances attendues (pour 100 000),Mortalité,2019,115.4,,,Total,National

@@ -1,0 +1,16 @@
+source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region
+MSAS,msas_tb_cas_tbvih,"Cas de TB détectés, toutes formes (tableau TB/VIH, par région)",Tuberculose,2017,5993.0,,,Total,Dakar
+MSAS,msas_tb_cas_tbvih,"Cas de TB détectés, toutes formes (tableau TB/VIH, par région)",Tuberculose,2017,1500.0,,,Total,Diourbel
+MSAS,msas_tb_cas_tbvih,"Cas de TB détectés, toutes formes (tableau TB/VIH, par région)",Tuberculose,2017,342.0,,,Total,Fatick
+MSAS,msas_tb_cas_tbvih,"Cas de TB détectés, toutes formes (tableau TB/VIH, par région)",Tuberculose,2017,367.0,,,Total,Kolda
+MSAS,msas_tb_cas_tbvih,"Cas de TB détectés, toutes formes (tableau TB/VIH, par région)",Tuberculose,2017,294.0,,,Total,Sédhiou
+MSAS,msas_tb_cas_tbvih,"Cas de TB détectés, toutes formes (tableau TB/VIH, par région)",Tuberculose,2017,242.0,,,Total,Kaffrine
+MSAS,msas_tb_cas_tbvih,"Cas de TB détectés, toutes formes (tableau TB/VIH, par région)",Tuberculose,2017,594.0,,,Total,Kaolack
+MSAS,msas_tb_cas_tbvih,"Cas de TB détectés, toutes formes (tableau TB/VIH, par région)",Tuberculose,2017,490.0,,,Total,Louga
+MSAS,msas_tb_cas_tbvih,"Cas de TB détectés, toutes formes (tableau TB/VIH, par région)",Tuberculose,2017,232.0,,,Total,Matam
+MSAS,msas_tb_cas_tbvih,"Cas de TB détectés, toutes formes (tableau TB/VIH, par région)",Tuberculose,2017,638.0,,,Total,Saint-Louis
+MSAS,msas_tb_cas_tbvih,"Cas de TB détectés, toutes formes (tableau TB/VIH, par région)",Tuberculose,2017,259.0,,,Total,Tambacounda
+MSAS,msas_tb_cas_tbvih,"Cas de TB détectés, toutes formes (tableau TB/VIH, par région)",Tuberculose,2017,76.0,,,Total,Kédougou
+MSAS,msas_tb_cas_tbvih,"Cas de TB détectés, toutes formes (tableau TB/VIH, par région)",Tuberculose,2017,1938.0,,,Total,Thiès
+MSAS,msas_tb_cas_tbvih,"Cas de TB détectés, toutes formes (tableau TB/VIH, par région)",Tuberculose,2017,695.0,,,Total,Ziguinchor
+MSAS,msas_tb_cas_tbvih,"Cas de TB détectés, toutes formes (tableau TB/VIH, par région)",Tuberculose,2017,13660.0,,,Total,National

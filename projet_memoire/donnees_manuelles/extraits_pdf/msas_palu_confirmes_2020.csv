@@ -1,0 +1,16 @@
+source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region
+MSAS,msas_palu_confirmes,Cas de paludisme confirmés,Maladies,2020,15089.0,,,Total,Dakar
+MSAS,msas_palu_confirmes,Cas de paludisme confirmés,Maladies,2020,17139.0,,,Total,Diourbel
+MSAS,msas_palu_confirmes,Cas de paludisme confirmés,Maladies,2020,942.0,,,Total,Fatick
+MSAS,msas_palu_confirmes,Cas de paludisme confirmés,Maladies,2020,5608.0,,,Total,Kaffrine
+MSAS,msas_palu_confirmes,Cas de paludisme confirmés,Maladies,2020,5030.0,,,Total,Kaolack
+MSAS,msas_palu_confirmes,Cas de paludisme confirmés,Maladies,2020,86449.0,,,Total,Kédougou
+MSAS,msas_palu_confirmes,Cas de paludisme confirmés,Maladies,2020,155967.0,,,Total,Kolda
+MSAS,msas_palu_confirmes,Cas de paludisme confirmés,Maladies,2020,2301.0,,,Total,Louga
+MSAS,msas_palu_confirmes,Cas de paludisme confirmés,Maladies,2020,6683.0,,,Total,Matam
+MSAS,msas_palu_confirmes,Cas de paludisme confirmés,Maladies,2020,919.0,,,Total,Saint-Louis
+MSAS,msas_palu_confirmes,Cas de paludisme confirmés,Maladies,2020,10802.0,,,Total,Sédhiou
+MSAS,msas_palu_confirmes,Cas de paludisme confirmés,Maladies,2020,128541.0,,,Total,Tambacounda
+MSAS,msas_palu_confirmes,Cas de paludisme confirmés,Maladies,2020,5447.0,,,Total,Thiès
+MSAS,msas_palu_confirmes,Cas de paludisme confirmés,Maladies,2020,4396.0,,,Total,Ziguinchor
+MSAS,msas_palu_confirmes,Cas de paludisme confirmés,Maladies,2020,445313.0,,,Total,National

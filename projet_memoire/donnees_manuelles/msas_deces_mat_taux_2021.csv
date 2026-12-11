@@ -1,0 +1,16 @@
+source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region
+MSAS,msas_deces_mat_taux,Décès maternels notifiés pour 100 000 naissances attendues (pour 100 000),Mortalité,2021,77.3,,,Total,Dakar
+MSAS,msas_deces_mat_taux,Décès maternels notifiés pour 100 000 naissances attendues (pour 100 000),Mortalité,2021,46.2,,,Total,Diourbel
+MSAS,msas_deces_mat_taux,Décès maternels notifiés pour 100 000 naissances attendues (pour 100 000),Mortalité,2021,98.0,,,Total,Fatick
+MSAS,msas_deces_mat_taux,Décès maternels notifiés pour 100 000 naissances attendues (pour 100 000),Mortalité,2021,76.6,,,Total,Kaffrine
+MSAS,msas_deces_mat_taux,Décès maternels notifiés pour 100 000 naissances attendues (pour 100 000),Mortalité,2021,107.1,,,Total,Kaolack
+MSAS,msas_deces_mat_taux,Décès maternels notifiés pour 100 000 naissances attendues (pour 100 000),Mortalité,2021,325.0,,,Total,Kédougou
+MSAS,msas_deces_mat_taux,Décès maternels notifiés pour 100 000 naissances attendues (pour 100 000),Mortalité,2021,121.9,,,Total,Kolda
+MSAS,msas_deces_mat_taux,Décès maternels notifiés pour 100 000 naissances attendues (pour 100 000),Mortalité,2021,80.2,,,Total,Louga
+MSAS,msas_deces_mat_taux,Décès maternels notifiés pour 100 000 naissances attendues (pour 100 000),Mortalité,2021,85.1,,,Total,Matam
+MSAS,msas_deces_mat_taux,Décès maternels notifiés pour 100 000 naissances attendues (pour 100 000),Mortalité,2021,116.4,,,Total,Saint-Louis
+MSAS,msas_deces_mat_taux,Décès maternels notifiés pour 100 000 naissances attendues (pour 100 000),Mortalité,2021,109.5,,,Total,Sédhiou
+MSAS,msas_deces_mat_taux,Décès maternels notifiés pour 100 000 naissances attendues (pour 100 000),Mortalité,2021,288.8,,,Total,Tambacounda
+MSAS,msas_deces_mat_taux,Décès maternels notifiés pour 100 000 naissances attendues (pour 100 000),Mortalité,2021,132.8,,,Total,Thiès
+MSAS,msas_deces_mat_taux,Décès maternels notifiés pour 100 000 naissances attendues (pour 100 000),Mortalité,2021,131.9,,,Total,Ziguinchor
+MSAS,msas_deces_mat_taux,Décès maternels notifiés pour 100 000 naissances attendues (pour 100 000),Mortalité,2021,109.8,,,Total,National

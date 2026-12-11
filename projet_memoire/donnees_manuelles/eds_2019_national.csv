@@ -1,0 +1,26 @@
+source,indicateur_code,indicateur,theme,annee,valeur,region,sexe
+ANSD-EDS,eds_cpn_qualifie,Femmes ayant reçu des soins prénatals par un prestataire qualifié (%),Accès aux soins,2019,97.6,National,Total
+ANSD-EDS,eds_cpn_qualifie,Femmes ayant reçu des soins prénatals par un prestataire qualifié (%),Accès aux soins,2019,99.4,Urbain,Total
+ANSD-EDS,eds_cpn_qualifie,Femmes ayant reçu des soins prénatals par un prestataire qualifié (%),Accès aux soins,2019,96.5,Rural,Total
+ANSD-EDS,eds_cpn4,Femmes ayant effectué 4 visites prénatales ou plus (%),Accès aux soins,2019,55.5,National,Total
+ANSD-EDS,eds_cpn4,Femmes ayant effectué 4 visites prénatales ou plus (%),Accès aux soins,2019,66.9,Urbain,Total
+ANSD-EDS,eds_cpn4,Femmes ayant effectué 4 visites prénatales ou plus (%),Accès aux soins,2019,48.1,Rural,Total
+ANSD-EDS,eds_accouch_assiste,Naissances assistées par un prestataire qualifié (%),Accès aux soins,2019,74.5,National,Total
+ANSD-EDS,eds_accouch_assiste,Naissances assistées par un prestataire qualifié (%),Accès aux soins,2019,92.8,Urbain,Total
+ANSD-EDS,eds_accouch_assiste,Naissances assistées par un prestataire qualifié (%),Accès aux soins,2019,64.0,Rural,Total
+ANSD-EDS,eds_accouch_structure,Accouchements en établissement de santé (%),Accès aux soins,2019,80.3,National,Total
+ANSD-EDS,eds_accouch_structure,Accouchements en établissement de santé (%),Accès aux soins,2019,96.1,Urbain,Total
+ANSD-EDS,eds_accouch_structure,Accouchements en établissement de santé (%),Accès aux soins,2019,71.3,Rural,Total
+ANSD-EDS,eds_postnatal_2j,Femmes ayant reçu des soins postnatals dans les 2 jours (%),Accès aux soins,2019,80.3,National,Total
+ANSD-EDS,eds_postnatal_2j,Femmes ayant reçu des soins postnatals dans les 2 jours (%),Accès aux soins,2019,85.0,Urbain,Total
+ANSD-EDS,eds_postnatal_2j,Femmes ayant reçu des soins postnatals dans les 2 jours (%),Accès aux soins,2019,77.5,Rural,Total
+ANSD-EDS,eds_mort_neonatale,Quotient de mortalité néonatale (pour 1000),Mortalité,2019,21.0,National,Total
+ANSD-EDS,eds_mort_post_neonatale,Quotient de mortalité post-néonatale (pour 1000),Mortalité,2019,8.0,National,Total
+ANSD-EDS,eds_mort_infantile,Quotient de mortalité infantile (pour 1000),Mortalité,2019,29.0,National,Total
+ANSD-EDS,eds_mort_juvenile,Quotient de mortalité juvénile (pour 1000),Mortalité,2019,8.0,National,Total
+ANSD-EDS,eds_mort_infanto_juvenile,Quotient de mortalité infanto-juvénile (pour 1000),Mortalité,2019,37.0,National,Total
+ANSD-EDS,eds_vac_bcg,Enfants 12-23 mois vaccinés BCG (%),Vaccination,2019,95.0,National,Total
+ANSD-EDS,eds_vac_dtc3,Enfants 12-23 mois ayant reçu DTC-HepB-Hib 3 (%),Vaccination,2019,92.0,National,Total
+ANSD-EDS,eds_vac_rougeole,Enfants 12-23 mois vaccinés contre la rougeole (%),Vaccination,2019,86.0,National,Total
+ANSD-EDS,eds_vac_complet_base,Enfants 12-23 mois ayant reçu tous les antigènes de base (%),Vaccination,2019,77.0,National,Total
+ANSD-EDS,eds_vac_complet_calendrier,Enfants 12-23 mois complètement vaccinés selon le calendrier national (%),Vaccination,2019,61.0,National,Total

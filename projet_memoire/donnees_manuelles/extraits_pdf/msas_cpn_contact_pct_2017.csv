@@ -1,0 +1,16 @@
+source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region
+MSAS,msas_cpn_contact_pct,Premier contact en CPN rapporté aux naissances attendues (%) [dérivé MSAS],Accès aux soins,2017,76.6,,,Total,Dakar
+MSAS,msas_cpn_contact_pct,Premier contact en CPN rapporté aux naissances attendues (%) [dérivé MSAS],Accès aux soins,2017,96.8,,,Total,Diourbel
+MSAS,msas_cpn_contact_pct,Premier contact en CPN rapporté aux naissances attendues (%) [dérivé MSAS],Accès aux soins,2017,90.1,,,Total,Fatick
+MSAS,msas_cpn_contact_pct,Premier contact en CPN rapporté aux naissances attendues (%) [dérivé MSAS],Accès aux soins,2017,121.6,,,Total,Kaffrine
+MSAS,msas_cpn_contact_pct,Premier contact en CPN rapporté aux naissances attendues (%) [dérivé MSAS],Accès aux soins,2017,100.9,,,Total,Kaolack
+MSAS,msas_cpn_contact_pct,Premier contact en CPN rapporté aux naissances attendues (%) [dérivé MSAS],Accès aux soins,2017,136.0,,,Total,Kédougou
+MSAS,msas_cpn_contact_pct,Premier contact en CPN rapporté aux naissances attendues (%) [dérivé MSAS],Accès aux soins,2017,104.7,,,Total,Kolda
+MSAS,msas_cpn_contact_pct,Premier contact en CPN rapporté aux naissances attendues (%) [dérivé MSAS],Accès aux soins,2017,97.7,,,Total,Louga
+MSAS,msas_cpn_contact_pct,Premier contact en CPN rapporté aux naissances attendues (%) [dérivé MSAS],Accès aux soins,2017,98.4,,,Total,Matam
+MSAS,msas_cpn_contact_pct,Premier contact en CPN rapporté aux naissances attendues (%) [dérivé MSAS],Accès aux soins,2017,95.3,,,Total,Saint-Louis
+MSAS,msas_cpn_contact_pct,Premier contact en CPN rapporté aux naissances attendues (%) [dérivé MSAS],Accès aux soins,2017,90.1,,,Total,Sédhiou
+MSAS,msas_cpn_contact_pct,Premier contact en CPN rapporté aux naissances attendues (%) [dérivé MSAS],Accès aux soins,2017,110.8,,,Total,Tambacounda
+MSAS,msas_cpn_contact_pct,Premier contact en CPN rapporté aux naissances attendues (%) [dérivé MSAS],Accès aux soins,2017,88.0,,,Total,Thiès
+MSAS,msas_cpn_contact_pct,Premier contact en CPN rapporté aux naissances attendues (%) [dérivé MSAS],Accès aux soins,2017,72.7,,,Total,Ziguinchor
+MSAS,msas_cpn_contact_pct,Premier contact en CPN rapporté aux naissances attendues (%) [dérivé MSAS],Accès aux soins,2017,92.4,,,Total,National

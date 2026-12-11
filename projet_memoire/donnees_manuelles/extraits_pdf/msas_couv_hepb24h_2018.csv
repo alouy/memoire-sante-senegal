@@ -1,0 +1,16 @@
+source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region
+MSAS,msas_couv_hepb24h,Couverture vaccinale HepB0/24 h (%),Vaccination,2018,66.0,,,Total,Dakar
+MSAS,msas_couv_hepb24h,Couverture vaccinale HepB0/24 h (%),Vaccination,2018,78.0,,,Total,Diourbel
+MSAS,msas_couv_hepb24h,Couverture vaccinale HepB0/24 h (%),Vaccination,2018,65.0,,,Total,Fatick
+MSAS,msas_couv_hepb24h,Couverture vaccinale HepB0/24 h (%),Vaccination,2018,74.0,,,Total,Kaffrine
+MSAS,msas_couv_hepb24h,Couverture vaccinale HepB0/24 h (%),Vaccination,2018,59.0,,,Total,Kaolack
+MSAS,msas_couv_hepb24h,Couverture vaccinale HepB0/24 h (%),Vaccination,2018,89.0,,,Total,Kédougou
+MSAS,msas_couv_hepb24h,Couverture vaccinale HepB0/24 h (%),Vaccination,2018,59.0,,,Total,Kolda
+MSAS,msas_couv_hepb24h,Couverture vaccinale HepB0/24 h (%),Vaccination,2018,53.0,,,Total,Louga
+MSAS,msas_couv_hepb24h,Couverture vaccinale HepB0/24 h (%),Vaccination,2018,49.0,,,Total,Matam
+MSAS,msas_couv_hepb24h,Couverture vaccinale HepB0/24 h (%),Vaccination,2018,55.0,,,Total,Saint-Louis
+MSAS,msas_couv_hepb24h,Couverture vaccinale HepB0/24 h (%),Vaccination,2018,65.0,,,Total,Sédhiou
+MSAS,msas_couv_hepb24h,Couverture vaccinale HepB0/24 h (%),Vaccination,2018,57.0,,,Total,Tambacounda
+MSAS,msas_couv_hepb24h,Couverture vaccinale HepB0/24 h (%),Vaccination,2018,65.0,,,Total,Thiès
+MSAS,msas_couv_hepb24h,Couverture vaccinale HepB0/24 h (%),Vaccination,2018,45.0,,,Total,Ziguinchor
+MSAS,msas_couv_hepb24h,Couverture vaccinale HepB0/24 h (%),Vaccination,2018,63.0,,,Total,National

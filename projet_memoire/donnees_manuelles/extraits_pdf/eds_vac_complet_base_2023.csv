@@ -1,0 +1,8 @@
+source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region
+ANSD-EDS,eds_vac_complet_base,Enfants 12-23 mois ayant reçu tous les antigènes de base (%),Vaccination,2023,63.8,,,Total,Urbain
+ANSD-EDS,eds_vac_complet_base,Enfants 12-23 mois ayant reçu tous les antigènes de base (%),Vaccination,2023,71.4,,,Total,Ziguinchor
+ANSD-EDS,eds_vac_complet_base,Enfants 12-23 mois ayant reçu tous les antigènes de base (%),Vaccination,2023,49.0,,,Total,Saint-Louis
+ANSD-EDS,eds_vac_complet_base,Enfants 12-23 mois ayant reçu tous les antigènes de base (%),Vaccination,2023,65.9,,,Total,Kaolack
+ANSD-EDS,eds_vac_complet_base,Enfants 12-23 mois ayant reçu tous les antigènes de base (%),Vaccination,2023,33.7,,,Total,Louga
+ANSD-EDS,eds_vac_complet_base,Enfants 12-23 mois ayant reçu tous les antigènes de base (%),Vaccination,2023,72.8,,,Total,Kolda
+ANSD-EDS,eds_vac_complet_base,Enfants 12-23 mois ayant reçu tous les antigènes de base (%),Vaccination,2023,65.2,,,Total,Kaffrine

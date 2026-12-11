@@ -1,0 +1,18 @@
+source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region
+ANSD-EDS,eds_vac_complet_base,Enfants 12-23 mois ayant reçu tous les antigènes de base (%),Vaccination,2023,64.4,,,Total,Urbain
+ANSD-EDS,eds_vac_complet_base,Enfants 12-23 mois ayant reçu tous les antigènes de base (%),Vaccination,2023,63.8,,,Total,Rural
+ANSD-EDS,eds_vac_complet_base,Enfants 12-23 mois ayant reçu tous les antigènes de base (%),Vaccination,2023,67.7,,,Total,Dakar
+ANSD-EDS,eds_vac_complet_base,Enfants 12-23 mois ayant reçu tous les antigènes de base (%),Vaccination,2023,71.4,,,Total,Ziguinchor
+ANSD-EDS,eds_vac_complet_base,Enfants 12-23 mois ayant reçu tous les antigènes de base (%),Vaccination,2023,49.0,,,Total,Diourbel
+ANSD-EDS,eds_vac_complet_base,Enfants 12-23 mois ayant reçu tous les antigènes de base (%),Vaccination,2023,65.9,,,Total,Saint-Louis
+ANSD-EDS,eds_vac_complet_base,Enfants 12-23 mois ayant reçu tous les antigènes de base (%),Vaccination,2023,33.7,,,Total,Tambacounda
+ANSD-EDS,eds_vac_complet_base,Enfants 12-23 mois ayant reçu tous les antigènes de base (%),Vaccination,2023,72.8,,,Total,Kaolack
+ANSD-EDS,eds_vac_complet_base,Enfants 12-23 mois ayant reçu tous les antigènes de base (%),Vaccination,2023,65.2,,,Total,Thiès
+ANSD-EDS,eds_vac_complet_base,Enfants 12-23 mois ayant reçu tous les antigènes de base (%),Vaccination,2023,66.1,,,Total,Louga
+ANSD-EDS,eds_vac_complet_base,Enfants 12-23 mois ayant reçu tous les antigènes de base (%),Vaccination,2023,80.6,,,Total,Fatick
+ANSD-EDS,eds_vac_complet_base,Enfants 12-23 mois ayant reçu tous les antigènes de base (%),Vaccination,2023,73.0,,,Total,Kolda
+ANSD-EDS,eds_vac_complet_base,Enfants 12-23 mois ayant reçu tous les antigènes de base (%),Vaccination,2023,51.0,,,Total,Matam
+ANSD-EDS,eds_vac_complet_base,Enfants 12-23 mois ayant reçu tous les antigènes de base (%),Vaccination,2023,70.3,,,Total,Kaffrine
+ANSD-EDS,eds_vac_complet_base,Enfants 12-23 mois ayant reçu tous les antigènes de base (%),Vaccination,2023,62.2,,,Total,Kédougou
+ANSD-EDS,eds_vac_complet_base,Enfants 12-23 mois ayant reçu tous les antigènes de base (%),Vaccination,2023,57.5,,,Total,Sédhiou
+ANSD-EDS,eds_vac_complet_base,Enfants 12-23 mois ayant reçu tous les antigènes de base (%),Vaccination,2023,64.0,,,Total,National

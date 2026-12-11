@@ -1,0 +1,51 @@
+﻿source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region
+MSAS,msas_palu_confirmes,Cas de paludisme confirmés,Maladies,2017,395706.0,,,Total,National
+MSAS,msas_palu_deces,Décès liés au paludisme (tous âges),Maladies,2017,284.0,,,Total,National
+MSAS,msas_palu_incidence_annuaire,Incidence du paludisme (pour 1 000 habitants),Maladies,2017,25.94,,,Total,National
+MSAS,msas_palu_suspects,Cas suspects de paludisme (nombre),Maladies,2018,2096124.0,,,Total,National
+MSAS,msas_palu_confirmes,Cas de paludisme confirmés,Maladies,2018,530944.0,,,Total,National
+MSAS,msas_palu_graves,Cas de paludisme grave,Maladies,2018,13350.0,,,Total,National
+MSAS,msas_palu_deces,Décès liés au paludisme (tous âges),Maladies,2018,555.0,,,Total,National
+MSAS,msas_palu_deces_u5,Décès liés au paludisme chez les moins de 5 ans,Maladies,2018,147.0,,,Total,National
+MSAS,msas_palu_graves,Cas de paludisme grave,Maladies,2019,9352.0,,,Total,National
+MSAS,msas_palu_deces,Décès liés au paludisme (tous âges),Maladies,2019,260.0,,,Total,National
+MSAS,msas_palu_deces_u5,Décès liés au paludisme chez les moins de 5 ans,Maladies,2019,62.0,,,Total,National
+MSAS,msas_palu_graves,Cas de paludisme grave,Maladies,2020,9179.0,,,Total,National
+MSAS,msas_palu_deces,Décès liés au paludisme (tous âges),Maladies,2020,373.0,,,Total,National
+MSAS,msas_palu_deces_u5,Décès liés au paludisme chez les moins de 5 ans,Maladies,2020,93.0,,,Total,National
+MSAS,msas_palu_deces_u5,Décès liés au paludisme chez les moins de 5 ans,Maladies,2021,85.0,,,Total,National
+MSAS,msas_palu_incidence_annuaire,Incidence du paludisme (pour 1 000 habitants),Maladies,2021,31.2,,,Total,National
+MSAS,msas_vih_depistes,Personnes dépistées VIH,VIH,2017,550386.0,,,Total,National
+MSAS,msas_vih_positifs,Personnes séropositives au VIH parmi les dépistés,VIH,2017,9005.0,,,Total,National
+MSAS,msas_vih_taux,Taux de séropositivité parmi les dépistés VIH (%),VIH,2017,1.6,,,Total,National
+MSAS,msas_vih_depistes,Personnes dépistées VIH,VIH,2018,669012.0,,,Total,National
+MSAS,msas_vih_positifs,Personnes séropositives au VIH parmi les dépistés,VIH,2018,7141.0,,,Total,National
+MSAS,msas_vih_taux,Taux de séropositivité parmi les dépistés VIH (%),VIH,2018,1.07,,,Total,National
+MSAS,msas_vih_depistes,Personnes dépistées VIH,VIH,2019,687865.0,,,Total,National
+MSAS,msas_vih_positifs,Personnes séropositives au VIH parmi les dépistés,VIH,2019,8210.0,,,Total,National
+MSAS,msas_vih_taux,Taux de séropositivité parmi les dépistés VIH (%),VIH,2019,1.2,,,Total,National
+MSAS,msas_vih_depistes,Personnes dépistées VIH,VIH,2020,678012.0,,,Total,National
+MSAS,msas_vih_positifs,Personnes séropositives au VIH parmi les dépistés,VIH,2020,7148.0,,,Total,National
+MSAS,msas_vih_taux,Taux de séropositivité parmi les dépistés VIH (%),VIH,2020,1.1,,,Total,National
+MSAS,msas_couv_penta1,Couverture vaccinale Penta-1 (%),Vaccination,2018,83.0,,,Total,National
+MSAS,msas_couv_dtc3,Couverture vaccinale Penta-3 (%),Vaccination,2018,81.0,,,Total,National
+MSAS,msas_couv_rougeole,Couverture vaccinale RR-1 (%),Vaccination,2018,82.0,,,Total,National
+MSAS,msas_couv_hepb24h,Couverture vaccinale HepB0/24 h (%),Vaccination,2019,81.0,,,Total,National
+MSAS,msas_couv_penta1,Couverture vaccinale Penta-1 (%),Vaccination,2019,106.0,,,Total,National
+MSAS,msas_couv_dtc3,Couverture vaccinale Penta-3 (%),Vaccination,2019,100.0,,,Total,National
+MSAS,msas_couv_rougeole,Couverture vaccinale RR-1 (%),Vaccination,2019,96.0,,,Total,National
+MSAS,msas_couv_rr2,Couverture vaccinale RR-2 (%),Vaccination,2019,78.0,,,Total,National
+MSAS,msas_couv_vaa,Couverture vaccinale VAA (%),Vaccination,2019,89.0,,,Total,National
+MSAS,msas_couv_vph1,Couverture vaccinale VPH-1 (%),Vaccination,2019,94.0,,,Total,National
+MSAS,msas_couv_vph2,Couverture vaccinale VPH-2 (%),Vaccination,2019,27.0,,,Total,National
+MSAS,msas_deces_maternels,Décès maternels enregistrés,Mortalité,2017,528.0,,,Total,National
+MSAS,msas_deces_maternels,Décès maternels enregistrés,Mortalité,2018,553.0,,,Total,National
+MSAS,msas_deces_maternels,Décès maternels enregistrés,Mortalité,2019,683.0,,,Total,National
+MSAS,msas_deces_maternels,Décès maternels enregistrés,Mortalité,2020,737.0,,,Total,National
+MSAS,msas_tb_detectes,Cas de tuberculose détectés (toutes formes),Tuberculose,2017,13660.0,,,Total,National
+MSAS,msas_tb_detectes,Cas de tuberculose détectés (toutes formes),Tuberculose,2018,13663.0,,,Total,National
+MSAS,msas_tb_detectes,Cas de tuberculose détectés (toutes formes),Tuberculose,2019,13250.0,,,Total,National
+MSAS,msas_tb_detectes,Cas de tuberculose détectés (toutes formes),Tuberculose,2020,12808.0,,,Total,National
+MSAS,msas_couv_rr2,Couverture vaccinale RR-2 (%),Vaccination,2018,63.0,,,Total,National
+MSAS,msas_ratio_qualifie_structure,Part des accouchements en structure assistés par personnel qualifié (%),Accès aux soins,2021,97.05,,,Total,National
+MSAS,msas_couv_vaa,Couverture vaccinale VAA (%),Vaccination,2018,75.0,,,Total,National

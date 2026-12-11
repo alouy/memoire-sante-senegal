@@ -1,0 +1,16 @@
+source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region
+MSAS,msas_accouch_structure_pct,Accouchements en structure de santé rapportés aux naissances attendues (%) [dérivé MSAS],Accès aux soins,2018,71.3,,,Total,Dakar
+MSAS,msas_accouch_structure_pct,Accouchements en structure de santé rapportés aux naissances attendues (%) [dérivé MSAS],Accès aux soins,2018,84.1,,,Total,Diourbel
+MSAS,msas_accouch_structure_pct,Accouchements en structure de santé rapportés aux naissances attendues (%) [dérivé MSAS],Accès aux soins,2018,68.3,,,Total,Fatick
+MSAS,msas_accouch_structure_pct,Accouchements en structure de santé rapportés aux naissances attendues (%) [dérivé MSAS],Accès aux soins,2018,89.6,,,Total,Kaffrine
+MSAS,msas_accouch_structure_pct,Accouchements en structure de santé rapportés aux naissances attendues (%) [dérivé MSAS],Accès aux soins,2018,75.8,,,Total,Kaolack
+MSAS,msas_accouch_structure_pct,Accouchements en structure de santé rapportés aux naissances attendues (%) [dérivé MSAS],Accès aux soins,2018,82.7,,,Total,Kédougou
+MSAS,msas_accouch_structure_pct,Accouchements en structure de santé rapportés aux naissances attendues (%) [dérivé MSAS],Accès aux soins,2018,65.1,,,Total,Kolda
+MSAS,msas_accouch_structure_pct,Accouchements en structure de santé rapportés aux naissances attendues (%) [dérivé MSAS],Accès aux soins,2018,63.1,,,Total,Louga
+MSAS,msas_accouch_structure_pct,Accouchements en structure de santé rapportés aux naissances attendues (%) [dérivé MSAS],Accès aux soins,2018,52.6,,,Total,Matam
+MSAS,msas_accouch_structure_pct,Accouchements en structure de santé rapportés aux naissances attendues (%) [dérivé MSAS],Accès aux soins,2018,66.8,,,Total,Saint-Louis
+MSAS,msas_accouch_structure_pct,Accouchements en structure de santé rapportés aux naissances attendues (%) [dérivé MSAS],Accès aux soins,2018,52.1,,,Total,Sédhiou
+MSAS,msas_accouch_structure_pct,Accouchements en structure de santé rapportés aux naissances attendues (%) [dérivé MSAS],Accès aux soins,2018,63.9,,,Total,Tambacounda
+MSAS,msas_accouch_structure_pct,Accouchements en structure de santé rapportés aux naissances attendues (%) [dérivé MSAS],Accès aux soins,2018,77.5,,,Total,Thiès
+MSAS,msas_accouch_structure_pct,Accouchements en structure de santé rapportés aux naissances attendues (%) [dérivé MSAS],Accès aux soins,2018,57.4,,,Total,Ziguinchor
+MSAS,msas_accouch_structure_pct,Accouchements en structure de santé rapportés aux naissances attendues (%) [dérivé MSAS],Accès aux soins,2018,71.1,,,Total,National

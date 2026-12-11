@@ -1,0 +1,16 @@
+source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region
+MSAS,msas_tb_cohorte_cas,Cas de TB pharmaco-sensible de la cohorte analysée (nombre),Tuberculose,2020,5810.0,,,Total,Dakar
+MSAS,msas_tb_cohorte_cas,Cas de TB pharmaco-sensible de la cohorte analysée (nombre),Tuberculose,2020,1517.0,,,Total,Diourbel
+MSAS,msas_tb_cohorte_cas,Cas de TB pharmaco-sensible de la cohorte analysée (nombre),Tuberculose,2020,328.0,,,Total,Fatick
+MSAS,msas_tb_cohorte_cas,Cas de TB pharmaco-sensible de la cohorte analysée (nombre),Tuberculose,2020,399.0,,,Total,Kolda
+MSAS,msas_tb_cohorte_cas,Cas de TB pharmaco-sensible de la cohorte analysée (nombre),Tuberculose,2020,231.0,,,Total,Sédhiou
+MSAS,msas_tb_cohorte_cas,Cas de TB pharmaco-sensible de la cohorte analysée (nombre),Tuberculose,2020,204.0,,,Total,Kaffrine
+MSAS,msas_tb_cohorte_cas,Cas de TB pharmaco-sensible de la cohorte analysée (nombre),Tuberculose,2020,584.0,,,Total,Kaolack
+MSAS,msas_tb_cohorte_cas,Cas de TB pharmaco-sensible de la cohorte analysée (nombre),Tuberculose,2020,461.0,,,Total,Louga
+MSAS,msas_tb_cohorte_cas,Cas de TB pharmaco-sensible de la cohorte analysée (nombre),Tuberculose,2020,239.0,,,Total,Matam
+MSAS,msas_tb_cohorte_cas,Cas de TB pharmaco-sensible de la cohorte analysée (nombre),Tuberculose,2020,668.0,,,Total,Saint-Louis
+MSAS,msas_tb_cohorte_cas,Cas de TB pharmaco-sensible de la cohorte analysée (nombre),Tuberculose,2020,229.0,,,Total,Tambacounda
+MSAS,msas_tb_cohorte_cas,Cas de TB pharmaco-sensible de la cohorte analysée (nombre),Tuberculose,2020,64.0,,,Total,Kédougou
+MSAS,msas_tb_cohorte_cas,Cas de TB pharmaco-sensible de la cohorte analysée (nombre),Tuberculose,2020,2002.0,,,Total,Thiès
+MSAS,msas_tb_cohorte_cas,Cas de TB pharmaco-sensible de la cohorte analysée (nombre),Tuberculose,2020,621.0,,,Total,Ziguinchor
+MSAS,msas_tb_cohorte_cas,Cas de TB pharmaco-sensible de la cohorte analysée (nombre),Tuberculose,2020,13357.0,,,Total,National

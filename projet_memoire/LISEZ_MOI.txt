@@ -1,0 +1,33 @@
+PROJET FINAL - Plateforme BI santé du Sénégal (BigQuery + Looker Studio)  -  version 3
+======================================================================================
+Nouveautés v3 : la lecture des annuaires MSAS n'utilise plus poppler/pdftotext (résultats différents selon les versions).
+Elle utilise pdfplumber (position des mots), donc le même résultat sur toutes les machines. Le texte déjà lu est fourni
+dans pdf_sources/cache_texte/ : l'extraction prend quelques secondes au lieu de ~10 minutes.
+
+1. Installation (une seule fois) :
+   pip install pandas requests pdfplumber google-cloud-bigquery pyarrow db-dtypes pydata-google-auth pandas-gbq
+
+2. Annuaires MSAS : copiez les PDF dans pdf_sources/ (noms d'origine acceptés).
+
+3. Lancement :
+   python projet_final.py --lister
+   python projet_final.py --etapes telecharger,extraire,collecter --csv     # tout sauf BigQuery
+   python projet_final.py                                                   # tout, avec chargement BigQuery
+   Options : --hors-ligne (relit zone_brute/ sans Internet)   --annees 2019,2020   --sans-ssl   --lister
+
+4. Résultats :
+   indicateurs_sante.csv, rejets_qualite.csv, controle_extraction_msas.csv (contrôle de somme par année et indicateur)
+   BigQuery : sante_raw, sante_staging (indicateurs_propres, rejets_qualite, controle_extraction_msas),
+   sante_mart (dim_*, fait_indicateur) + vues v_indicateurs, v_regions, v_msas_regions, v_kpi_derniere_valeur,
+   v_qualite_donnees, v_qualite_extraction, v_dashboard_demographie / mortalite / maladies / vaccination / acces_soins
+
+5. Couverture des annuaires MSAS (détail : controle_extraction_msas.csv)
+   2021        : 17 indicateurs
+   2016-2020   : population totale, accouchements (en structure, par personnel qualifié), paludisme (cas suspects, confirmés)
+                 séries rejetées par le contrôle de somme : paludisme confirmés 2017 (écart de 1 % avec le total publié),
+                 paludisme 2018 (13 régions lues sur 14)
+   2009-2011   : population régionale (14 régions)
+   2006-2008   : population régionale, ancien découpage en 11 ou 12 régions (code msas_population_ancien_decoupage)
+   2003-2005, 2012, 2013, 2015 : aucun tableau régional comparable (structure différente ou tableaux nationaux seulement)
+
+Limites : couvertures vaccinales MSAS parfois > 100 % (valeur publiée) ; EDS : seule l'édition 2023 est extraite.

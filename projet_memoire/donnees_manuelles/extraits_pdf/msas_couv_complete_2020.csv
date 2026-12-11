@@ -1,0 +1,16 @@
+source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region
+MSAS,msas_couv_complete,"Couverture vaccinale complète, 0-11 mois (%)",Vaccination,2020,104.8,,,Total,Dakar
+MSAS,msas_couv_complete,"Couverture vaccinale complète, 0-11 mois (%)",Vaccination,2020,80.7,,,Total,Diourbel
+MSAS,msas_couv_complete,"Couverture vaccinale complète, 0-11 mois (%)",Vaccination,2020,72.1,,,Total,Fatick
+MSAS,msas_couv_complete,"Couverture vaccinale complète, 0-11 mois (%)",Vaccination,2020,109.8,,,Total,Kaffrine
+MSAS,msas_couv_complete,"Couverture vaccinale complète, 0-11 mois (%)",Vaccination,2020,111.7,,,Total,Kaolack
+MSAS,msas_couv_complete,"Couverture vaccinale complète, 0-11 mois (%)",Vaccination,2020,86.0,,,Total,Kédougou
+MSAS,msas_couv_complete,"Couverture vaccinale complète, 0-11 mois (%)",Vaccination,2020,97.6,,,Total,Kolda
+MSAS,msas_couv_complete,"Couverture vaccinale complète, 0-11 mois (%)",Vaccination,2020,102.8,,,Total,Louga
+MSAS,msas_couv_complete,"Couverture vaccinale complète, 0-11 mois (%)",Vaccination,2020,67.7,,,Total,Matam
+MSAS,msas_couv_complete,"Couverture vaccinale complète, 0-11 mois (%)",Vaccination,2020,104.9,,,Total,Saint-Louis
+MSAS,msas_couv_complete,"Couverture vaccinale complète, 0-11 mois (%)",Vaccination,2020,77.1,,,Total,Sédhiou
+MSAS,msas_couv_complete,"Couverture vaccinale complète, 0-11 mois (%)",Vaccination,2020,73.1,,,Total,Tambacounda
+MSAS,msas_couv_complete,"Couverture vaccinale complète, 0-11 mois (%)",Vaccination,2020,126.8,,,Total,Thiès
+MSAS,msas_couv_complete,"Couverture vaccinale complète, 0-11 mois (%)",Vaccination,2020,52.7,,,Total,Ziguinchor
+MSAS,msas_couv_complete,"Couverture vaccinale complète, 0-11 mois (%)",Vaccination,2020,95.0,,,Total,National

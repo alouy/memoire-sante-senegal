@@ -1,0 +1,16 @@
+source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region
+MSAS,msas_population,Population totale,Démographie,2011,2647748.0,,,Total,Dakar
+MSAS,msas_population,Population totale,Démographie,2011,1399221.0,,,Total,Diourbel
+MSAS,msas_population,Population totale,Démographie,2011,770191.0,,,Total,Fatick
+MSAS,msas_population,Population totale,Démographie,2011,572734.0,,,Total,Kaffrine
+MSAS,msas_population,Population totale,Démographie,2011,816856.0,,,Total,Kaolack
+MSAS,msas_population,Population totale,Démographie,2011,133457.0,,,Total,Kédougou
+MSAS,msas_population,Population totale,Démographie,2011,620014.0,,,Total,Kolda
+MSAS,msas_population,Population totale,Démographie,2011,880480.0,,,Total,Louga
+MSAS,msas_population,Population totale,Démographie,2011,565486.0,,,Total,Matam
+MSAS,msas_population,Population totale,Démographie,2011,925930.0,,,Total,Saint-Louis
+MSAS,msas_population,Population totale,Démographie,2011,442701.0,,,Total,Sédhiou
+MSAS,msas_population,Population totale,Démographie,2011,660396.0,,,Total,Tambacounda
+MSAS,msas_population,Population totale,Démographie,2011,1698408.0,,,Total,Thiès
+MSAS,msas_population,Population totale,Démographie,2011,728965.0,,,Total,Ziguinchor
+MSAS,msas_population,Population totale,Démographie,2011,12862587.0,,,Total,National

@@ -1,0 +1,14 @@
+source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region
+ANSD-EDS,eds_accouch_assiste,Naissances assistées par un prestataire qualifié (%),Accès aux soins,2023,90.3,,,Total,Rural
+ANSD-EDS,eds_accouch_assiste,Naissances assistées par un prestataire qualifié (%),Accès aux soins,2023,99.8,,,Total,Dakar
+ANSD-EDS,eds_accouch_assiste,Naissances assistées par un prestataire qualifié (%),Accès aux soins,2023,98.8,,,Total,Ziguinchor
+ANSD-EDS,eds_accouch_assiste,Naissances assistées par un prestataire qualifié (%),Accès aux soins,2023,94.7,,,Total,Diourbel
+ANSD-EDS,eds_accouch_assiste,Naissances assistées par un prestataire qualifié (%),Accès aux soins,2023,84.0,,,Total,Saint-Louis
+ANSD-EDS,eds_accouch_assiste,Naissances assistées par un prestataire qualifié (%),Accès aux soins,2023,88.7,,,Total,Tambacounda
+ANSD-EDS,eds_accouch_assiste,Naissances assistées par un prestataire qualifié (%),Accès aux soins,2023,97.4,,,Total,Kaolack
+ANSD-EDS,eds_accouch_assiste,Naissances assistées par un prestataire qualifié (%),Accès aux soins,2023,96.7,,,Total,Louga
+ANSD-EDS,eds_accouch_assiste,Naissances assistées par un prestataire qualifié (%),Accès aux soins,2023,91.0,,,Total,Fatick
+ANSD-EDS,eds_accouch_assiste,Naissances assistées par un prestataire qualifié (%),Accès aux soins,2023,91.7,,,Total,Kolda
+ANSD-EDS,eds_accouch_assiste,Naissances assistées par un prestataire qualifié (%),Accès aux soins,2023,84.9,,,Total,Matam
+ANSD-EDS,eds_accouch_assiste,Naissances assistées par un prestataire qualifié (%),Accès aux soins,2023,85.5,,,Total,Kaffrine
+ANSD-EDS,eds_accouch_assiste,Naissances assistées par un prestataire qualifié (%),Accès aux soins,2023,93.5,,,Total,National

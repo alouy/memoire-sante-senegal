@@ -1,0 +1,16 @@
+source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region
+MSAS,msas_naissances_attendues,Naissances attendues (nombre),Démographie,2020,114414.0,,,Total,Dakar
+MSAS,msas_naissances_attendues,Naissances attendues (nombre),Démographie,2020,71620.0,,,Total,Diourbel
+MSAS,msas_naissances_attendues,Naissances attendues (nombre),Démographie,2020,36356.0,,,Total,Fatick
+MSAS,msas_naissances_attendues,Naissances attendues (nombre),Démographie,2020,30500.0,,,Total,Kaffrine
+MSAS,msas_naissances_attendues,Naissances attendues (nombre),Démographie,2020,43785.0,,,Total,Kaolack
+MSAS,msas_naissances_attendues,Naissances attendues (nombre),Démographie,2020,8356.0,,,Total,Kédougou
+MSAS,msas_naissances_attendues,Naissances attendues (nombre),Démographie,2020,34247.0,,,Total,Kolda
+MSAS,msas_naissances_attendues,Naissances attendues (nombre),Démographie,2020,35497.0,,,Total,Louga
+MSAS,msas_naissances_attendues,Naissances attendues (nombre),Démographie,2020,33179.0,,,Total,Matam
+MSAS,msas_naissances_attendues,Naissances attendues (nombre),Démographie,2020,35440.0,,,Total,Saint-Louis
+MSAS,msas_naissances_attendues,Naissances attendues (nombre),Démographie,2020,24756.0,,,Total,Sédhiou
+MSAS,msas_naissances_attendues,Naissances attendues (nombre),Démographie,2020,38870.0,,,Total,Tambacounda
+MSAS,msas_naissances_attendues,Naissances attendues (nombre),Démographie,2020,68942.0,,,Total,Thiès
+MSAS,msas_naissances_attendues,Naissances attendues (nombre),Démographie,2020,27236.0,,,Total,Ziguinchor
+MSAS,msas_naissances_attendues,Naissances attendues (nombre),Démographie,2020,603198.0,,,Total,National

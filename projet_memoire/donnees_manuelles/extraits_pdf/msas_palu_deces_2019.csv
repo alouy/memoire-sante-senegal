@@ -1,0 +1,16 @@
+source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region
+MSAS,msas_palu_deces,Décès liés au paludisme (tous âges),Maladies,2019,32.0,,,Total,Dakar
+MSAS,msas_palu_deces,Décès liés au paludisme (tous âges),Maladies,2019,21.0,,,Total,Diourbel
+MSAS,msas_palu_deces,Décès liés au paludisme (tous âges),Maladies,2019,0.0,,,Total,Fatick
+MSAS,msas_palu_deces,Décès liés au paludisme (tous âges),Maladies,2019,18.0,,,Total,Kaffrine
+MSAS,msas_palu_deces,Décès liés au paludisme (tous âges),Maladies,2019,24.0,,,Total,Kaolack
+MSAS,msas_palu_deces,Décès liés au paludisme (tous âges),Maladies,2019,22.0,,,Total,Kédougou
+MSAS,msas_palu_deces,Décès liés au paludisme (tous âges),Maladies,2019,43.0,,,Total,Kolda
+MSAS,msas_palu_deces,Décès liés au paludisme (tous âges),Maladies,2019,11.0,,,Total,Louga
+MSAS,msas_palu_deces,Décès liés au paludisme (tous âges),Maladies,2019,7.0,,,Total,Matam
+MSAS,msas_palu_deces,Décès liés au paludisme (tous âges),Maladies,2019,12.0,,,Total,Saint-Louis
+MSAS,msas_palu_deces,Décès liés au paludisme (tous âges),Maladies,2019,12.0,,,Total,Sédhiou
+MSAS,msas_palu_deces,Décès liés au paludisme (tous âges),Maladies,2019,37.0,,,Total,Tambacounda
+MSAS,msas_palu_deces,Décès liés au paludisme (tous âges),Maladies,2019,12.0,,,Total,Thiès
+MSAS,msas_palu_deces,Décès liés au paludisme (tous âges),Maladies,2019,9.0,,,Total,Ziguinchor
+MSAS,msas_palu_deces,Décès liés au paludisme (tous âges),Maladies,2019,260.0,,,Total,National

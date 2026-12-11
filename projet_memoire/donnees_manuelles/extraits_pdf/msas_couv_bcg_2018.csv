@@ -1,0 +1,16 @@
+source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region
+MSAS,msas_couv_bcg,"Couverture vaccinale BCG, 0-11 mois (%)",Vaccination,2018,82.5,,,Total,Dakar
+MSAS,msas_couv_bcg,"Couverture vaccinale BCG, 0-11 mois (%)",Vaccination,2018,106.6,,,Total,Diourbel
+MSAS,msas_couv_bcg,"Couverture vaccinale BCG, 0-11 mois (%)",Vaccination,2018,76.7,,,Total,Fatick
+MSAS,msas_couv_bcg,"Couverture vaccinale BCG, 0-11 mois (%)",Vaccination,2018,83.2,,,Total,Kaffrine
+MSAS,msas_couv_bcg,"Couverture vaccinale BCG, 0-11 mois (%)",Vaccination,2018,84.8,,,Total,Kaolack
+MSAS,msas_couv_bcg,"Couverture vaccinale BCG, 0-11 mois (%)",Vaccination,2018,110.8,,,Total,Kédougou
+MSAS,msas_couv_bcg,"Couverture vaccinale BCG, 0-11 mois (%)",Vaccination,2018,89.2,,,Total,Kolda
+MSAS,msas_couv_bcg,"Couverture vaccinale BCG, 0-11 mois (%)",Vaccination,2018,86.5,,,Total,Louga
+MSAS,msas_couv_bcg,"Couverture vaccinale BCG, 0-11 mois (%)",Vaccination,2018,71.1,,,Total,Matam
+MSAS,msas_couv_bcg,"Couverture vaccinale BCG, 0-11 mois (%)",Vaccination,2018,80.4,,,Total,Saint-Louis
+MSAS,msas_couv_bcg,"Couverture vaccinale BCG, 0-11 mois (%)",Vaccination,2018,85.0,,,Total,Sédhiou
+MSAS,msas_couv_bcg,"Couverture vaccinale BCG, 0-11 mois (%)",Vaccination,2018,81.0,,,Total,Tambacounda
+MSAS,msas_couv_bcg,"Couverture vaccinale BCG, 0-11 mois (%)",Vaccination,2018,86.7,,,Total,Thiès
+MSAS,msas_couv_bcg,"Couverture vaccinale BCG, 0-11 mois (%)",Vaccination,2018,58.3,,,Total,Ziguinchor
+MSAS,msas_couv_bcg,"Couverture vaccinale BCG, 0-11 mois (%)",Vaccination,2018,84.9,,,Total,National

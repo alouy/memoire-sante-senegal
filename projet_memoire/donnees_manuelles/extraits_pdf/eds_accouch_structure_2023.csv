@@ -1,0 +1,14 @@
+source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region
+ANSD-EDS,eds_accouch_structure,Accouchements en établissement de santé (%),Accès aux soins,2023,88.8,,,Total,Rural
+ANSD-EDS,eds_accouch_structure,Accouchements en établissement de santé (%),Accès aux soins,2023,98.9,,,Total,Dakar
+ANSD-EDS,eds_accouch_structure,Accouchements en établissement de santé (%),Accès aux soins,2023,96.3,,,Total,Ziguinchor
+ANSD-EDS,eds_accouch_structure,Accouchements en établissement de santé (%),Accès aux soins,2023,94.2,,,Total,Diourbel
+ANSD-EDS,eds_accouch_structure,Accouchements en établissement de santé (%),Accès aux soins,2023,85.9,,,Total,Saint-Louis
+ANSD-EDS,eds_accouch_structure,Accouchements en établissement de santé (%),Accès aux soins,2023,85.6,,,Total,Tambacounda
+ANSD-EDS,eds_accouch_structure,Accouchements en établissement de santé (%),Accès aux soins,2023,93.1,,,Total,Kaolack
+ANSD-EDS,eds_accouch_structure,Accouchements en établissement de santé (%),Accès aux soins,2023,93.8,,,Total,Louga
+ANSD-EDS,eds_accouch_structure,Accouchements en établissement de santé (%),Accès aux soins,2023,91.5,,,Total,Fatick
+ANSD-EDS,eds_accouch_structure,Accouchements en établissement de santé (%),Accès aux soins,2023,88.5,,,Total,Kolda
+ANSD-EDS,eds_accouch_structure,Accouchements en établissement de santé (%),Accès aux soins,2023,81.7,,,Total,Matam
+ANSD-EDS,eds_accouch_structure,Accouchements en établissement de santé (%),Accès aux soins,2023,85.4,,,Total,Kaffrine
+ANSD-EDS,eds_accouch_structure,Accouchements en établissement de santé (%),Accès aux soins,2023,92.3,,,Total,National

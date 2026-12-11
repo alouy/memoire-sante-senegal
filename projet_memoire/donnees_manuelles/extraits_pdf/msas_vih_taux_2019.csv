@@ -1,0 +1,16 @@
+source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region
+MSAS,msas_vih_taux,Taux de séropositivité parmi les dépistés VIH (%),VIH,2019,1.4,,,Total,Dakar
+MSAS,msas_vih_taux,Taux de séropositivité parmi les dépistés VIH (%),VIH,2019,0.6,,,Total,Diourbel
+MSAS,msas_vih_taux,Taux de séropositivité parmi les dépistés VIH (%),VIH,2019,0.6,,,Total,Fatick
+MSAS,msas_vih_taux,Taux de séropositivité parmi les dépistés VIH (%),VIH,2019,0.7,,,Total,Kaffrine
+MSAS,msas_vih_taux,Taux de séropositivité parmi les dépistés VIH (%),VIH,2019,0.8,,,Total,Kaolack
+MSAS,msas_vih_taux,Taux de séropositivité parmi les dépistés VIH (%),VIH,2019,1.4,,,Total,Kédougou
+MSAS,msas_vih_taux,Taux de séropositivité parmi les dépistés VIH (%),VIH,2019,2.9,,,Total,Kolda
+MSAS,msas_vih_taux,Taux de séropositivité parmi les dépistés VIH (%),VIH,2019,0.5,,,Total,Louga
+MSAS,msas_vih_taux,Taux de séropositivité parmi les dépistés VIH (%),VIH,2019,0.7,,,Total,Matam
+MSAS,msas_vih_taux,Taux de séropositivité parmi les dépistés VIH (%),VIH,2019,0.5,,,Total,Saint-Louis
+MSAS,msas_vih_taux,Taux de séropositivité parmi les dépistés VIH (%),VIH,2019,1.9,,,Total,Sédhiou
+MSAS,msas_vih_taux,Taux de séropositivité parmi les dépistés VIH (%),VIH,2019,1.3,,,Total,Tambacounda
+MSAS,msas_vih_taux,Taux de séropositivité parmi les dépistés VIH (%),VIH,2019,0.6,,,Total,Thiès
+MSAS,msas_vih_taux,Taux de séropositivité parmi les dépistés VIH (%),VIH,2019,3.9,,,Total,Ziguinchor
+MSAS,msas_vih_taux,Taux de séropositivité parmi les dépistés VIH (%),VIH,2019,1.2,,,Total,National

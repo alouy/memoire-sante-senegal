@@ -1,0 +1,16 @@
+source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region
+ANSD-EDS,eds_mort10_neonatale,"Quotient de mortalité néonatale, 10 ans avant l'enquête (pour 1000)",Mortalité,2017,27.0,,,Total,Saint-Louis
+ANSD-EDS,eds_mort10_neonatale,"Quotient de mortalité néonatale, 10 ans avant l'enquête (pour 1000)",Mortalité,2017,33.0,,,Total,Louga
+ANSD-EDS,eds_mort10_neonatale,"Quotient de mortalité néonatale, 10 ans avant l'enquête (pour 1000)",Mortalité,2017,33.0,,,Total,Matam
+ANSD-EDS,eds_mort10_neonatale,"Quotient de mortalité néonatale, 10 ans avant l'enquête (pour 1000)",Mortalité,2017,22.0,,,Total,Dakar
+ANSD-EDS,eds_mort10_neonatale,"Quotient de mortalité néonatale, 10 ans avant l'enquête (pour 1000)",Mortalité,2017,24.0,,,Total,Thiès
+ANSD-EDS,eds_mort10_neonatale,"Quotient de mortalité néonatale, 10 ans avant l'enquête (pour 1000)",Mortalité,2017,31.0,,,Total,Diourbel
+ANSD-EDS,eds_mort10_neonatale,"Quotient de mortalité néonatale, 10 ans avant l'enquête (pour 1000)",Mortalité,2017,27.0,,,Total,Fatick
+ANSD-EDS,eds_mort10_neonatale,"Quotient de mortalité néonatale, 10 ans avant l'enquête (pour 1000)",Mortalité,2017,29.0,,,Total,Kaffrine
+ANSD-EDS,eds_mort10_neonatale,"Quotient de mortalité néonatale, 10 ans avant l'enquête (pour 1000)",Mortalité,2017,36.0,,,Total,Kaolack
+ANSD-EDS,eds_mort10_neonatale,"Quotient de mortalité néonatale, 10 ans avant l'enquête (pour 1000)",Mortalité,2017,26.0,,,Total,Ziguinchor
+ANSD-EDS,eds_mort10_neonatale,"Quotient de mortalité néonatale, 10 ans avant l'enquête (pour 1000)",Mortalité,2017,35.0,,,Total,Sédhiou
+ANSD-EDS,eds_mort10_neonatale,"Quotient de mortalité néonatale, 10 ans avant l'enquête (pour 1000)",Mortalité,2017,23.0,,,Total,Kolda
+ANSD-EDS,eds_mort10_neonatale,"Quotient de mortalité néonatale, 10 ans avant l'enquête (pour 1000)",Mortalité,2017,25.0,,,Total,Kédougou
+ANSD-EDS,eds_mort10_neonatale,"Quotient de mortalité néonatale, 10 ans avant l'enquête (pour 1000)",Mortalité,2017,27.0,,,Total,Tambacounda
+ANSD-EDS,eds_mort10_neonatale,"Quotient de mortalité néonatale, 10 ans avant l'enquête (pour 1000)",Mortalité,2017,28.0,,,Total,National

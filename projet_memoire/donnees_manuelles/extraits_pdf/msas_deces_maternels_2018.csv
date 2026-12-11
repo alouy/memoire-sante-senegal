@@ -1,0 +1,16 @@
+source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region
+MSAS,msas_deces_maternels,Décès maternels enregistrés,Mortalité,2018,80.0,,,Total,Dakar
+MSAS,msas_deces_maternels,Décès maternels enregistrés,Mortalité,2018,44.0,,,Total,Diourbel
+MSAS,msas_deces_maternels,Décès maternels enregistrés,Mortalité,2018,22.0,,,Total,Fatick
+MSAS,msas_deces_maternels,Décès maternels enregistrés,Mortalité,2018,29.0,,,Total,Kaffrine
+MSAS,msas_deces_maternels,Décès maternels enregistrés,Mortalité,2018,42.0,,,Total,Kaolack
+MSAS,msas_deces_maternels,Décès maternels enregistrés,Mortalité,2018,16.0,,,Total,Kédougou
+MSAS,msas_deces_maternels,Décès maternels enregistrés,Mortalité,2018,43.0,,,Total,Kolda
+MSAS,msas_deces_maternels,Décès maternels enregistrés,Mortalité,2018,16.0,,,Total,Louga
+MSAS,msas_deces_maternels,Décès maternels enregistrés,Mortalité,2018,22.0,,,Total,Matam
+MSAS,msas_deces_maternels,Décès maternels enregistrés,Mortalité,2018,37.0,,,Total,Saint-Louis
+MSAS,msas_deces_maternels,Décès maternels enregistrés,Mortalité,2018,18.0,,,Total,Sédhiou
+MSAS,msas_deces_maternels,Décès maternels enregistrés,Mortalité,2018,94.0,,,Total,Tambacounda
+MSAS,msas_deces_maternels,Décès maternels enregistrés,Mortalité,2018,60.0,,,Total,Thiès
+MSAS,msas_deces_maternels,Décès maternels enregistrés,Mortalité,2018,30.0,,,Total,Ziguinchor
+MSAS,msas_deces_maternels,Décès maternels enregistrés,Mortalité,2018,553.0,,,Total,National

@@ -1,0 +1,16 @@
+source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region
+MSAS,msas_population,Population totale,Démographie,2019,3732284.0,,,Total,Dakar
+MSAS,msas_population,Population totale,Démographie,2019,1801991.0,,,Total,Diourbel
+MSAS,msas_population,Population totale,Démographie,2019,870361.0,,,Total,Fatick
+MSAS,msas_population,Population totale,Démographie,2019,703555.0,,,Total,Kaffrine
+MSAS,msas_population,Population totale,Démographie,2019,1155433.0,,,Total,Kaolack
+MSAS,msas_population,Population totale,Démographie,2019,184275.0,,,Total,Kédougou
+MSAS,msas_population,Population totale,Démographie,2019,796582.0,,,Total,Kolda
+MSAS,msas_population,Population totale,Démographie,2019,1032645.0,,,Total,Louga
+MSAS,msas_population,Population totale,Démographie,2019,706037.0,,,Total,Matam
+MSAS,msas_population,Population totale,Démographie,2019,1063542.0,,,Total,Saint-Louis
+MSAS,msas_population,Population totale,Démographie,2019,553005.0,,,Total,Sédhiou
+MSAS,msas_population,Population totale,Démographie,2019,841518.0,,,Total,Tambacounda
+MSAS,msas_population,Population totale,Démographie,2019,2105707.0,,,Total,Thiès
+MSAS,msas_population,Population totale,Démographie,2019,662179.0,,,Total,Ziguinchor
+MSAS,msas_population,Population totale,Démographie,2019,16209111.0,,,Total,National

@@ -1,0 +1,18 @@
+source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region
+ANSD-EDS,eds_vac_bcg,Enfants 12-23 mois vaccinés BCG (%),Vaccination,2023,93.2,,,Total,Urbain
+ANSD-EDS,eds_vac_bcg,Enfants 12-23 mois vaccinés BCG (%),Vaccination,2023,90.9,,,Total,Rural
+ANSD-EDS,eds_vac_bcg,Enfants 12-23 mois vaccinés BCG (%),Vaccination,2023,93.4,,,Total,Dakar
+ANSD-EDS,eds_vac_bcg,Enfants 12-23 mois vaccinés BCG (%),Vaccination,2023,96.5,,,Total,Ziguinchor
+ANSD-EDS,eds_vac_bcg,Enfants 12-23 mois vaccinés BCG (%),Vaccination,2023,90.2,,,Total,Diourbel
+ANSD-EDS,eds_vac_bcg,Enfants 12-23 mois vaccinés BCG (%),Vaccination,2023,94.1,,,Total,Saint-Louis
+ANSD-EDS,eds_vac_bcg,Enfants 12-23 mois vaccinés BCG (%),Vaccination,2023,68.7,,,Total,Tambacounda
+ANSD-EDS,eds_vac_bcg,Enfants 12-23 mois vaccinés BCG (%),Vaccination,2023,92.8,,,Total,Kaolack
+ANSD-EDS,eds_vac_bcg,Enfants 12-23 mois vaccinés BCG (%),Vaccination,2023,97.5,,,Total,Thiès
+ANSD-EDS,eds_vac_bcg,Enfants 12-23 mois vaccinés BCG (%),Vaccination,2023,93.8,,,Total,Louga
+ANSD-EDS,eds_vac_bcg,Enfants 12-23 mois vaccinés BCG (%),Vaccination,2023,96.8,,,Total,Fatick
+ANSD-EDS,eds_vac_bcg,Enfants 12-23 mois vaccinés BCG (%),Vaccination,2023,93.5,,,Total,Kolda
+ANSD-EDS,eds_vac_bcg,Enfants 12-23 mois vaccinés BCG (%),Vaccination,2023,89.0,,,Total,Matam
+ANSD-EDS,eds_vac_bcg,Enfants 12-23 mois vaccinés BCG (%),Vaccination,2023,94.5,,,Total,Kaffrine
+ANSD-EDS,eds_vac_bcg,Enfants 12-23 mois vaccinés BCG (%),Vaccination,2023,83.9,,,Total,Kédougou
+ANSD-EDS,eds_vac_bcg,Enfants 12-23 mois vaccinés BCG (%),Vaccination,2023,81.4,,,Total,Sédhiou
+ANSD-EDS,eds_vac_bcg,Enfants 12-23 mois vaccinés BCG (%),Vaccination,2023,91.9,,,Total,National

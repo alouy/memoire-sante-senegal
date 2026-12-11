@@ -1,0 +1,16 @@
+source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region
+MSAS,msas_cpn4,CPN4 (nombre de consultations),Accès aux soins,2018,59224.0,,,Total,Dakar
+MSAS,msas_cpn4,CPN4 (nombre de consultations),Accès aux soins,2018,41173.0,,,Total,Diourbel
+MSAS,msas_cpn4,CPN4 (nombre de consultations),Accès aux soins,2018,15477.0,,,Total,Fatick
+MSAS,msas_cpn4,CPN4 (nombre de consultations),Accès aux soins,2018,14172.0,,,Total,Kaffrine
+MSAS,msas_cpn4,CPN4 (nombre de consultations),Accès aux soins,2018,20440.0,,,Total,Kaolack
+MSAS,msas_cpn4,CPN4 (nombre de consultations),Accès aux soins,2018,3441.0,,,Total,Kédougou
+MSAS,msas_cpn4,CPN4 (nombre de consultations),Accès aux soins,2018,11839.0,,,Total,Kolda
+MSAS,msas_cpn4,CPN4 (nombre de consultations),Accès aux soins,2018,17512.0,,,Total,Louga
+MSAS,msas_cpn4,CPN4 (nombre de consultations),Accès aux soins,2018,10791.0,,,Total,Matam
+MSAS,msas_cpn4,CPN4 (nombre de consultations),Accès aux soins,2018,19235.0,,,Total,Saint-Louis
+MSAS,msas_cpn4,CPN4 (nombre de consultations),Accès aux soins,2018,8061.0,,,Total,Sédhiou
+MSAS,msas_cpn4,CPN4 (nombre de consultations),Accès aux soins,2018,15004.0,,,Total,Tambacounda
+MSAS,msas_cpn4,CPN4 (nombre de consultations),Accès aux soins,2018,36732.0,,,Total,Thiès
+MSAS,msas_cpn4,CPN4 (nombre de consultations),Accès aux soins,2018,10214.0,,,Total,Ziguinchor
+MSAS,msas_cpn4,CPN4 (nombre de consultations),Accès aux soins,2018,283315.0,,,Total,National

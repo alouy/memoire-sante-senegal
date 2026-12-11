@@ -1,0 +1,16 @@
+source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region
+MSAS,msas_couv_dtc3,"Couverture vaccinale DTC-HepB-Hib 3, 0-11 mois (%)",Vaccination,2018,73.0,,,Total,Dakar
+MSAS,msas_couv_dtc3,"Couverture vaccinale DTC-HepB-Hib 3, 0-11 mois (%)",Vaccination,2018,100.0,,,Total,Diourbel
+MSAS,msas_couv_dtc3,"Couverture vaccinale DTC-HepB-Hib 3, 0-11 mois (%)",Vaccination,2018,80.0,,,Total,Fatick
+MSAS,msas_couv_dtc3,"Couverture vaccinale DTC-HepB-Hib 3, 0-11 mois (%)",Vaccination,2018,88.0,,,Total,Kaffrine
+MSAS,msas_couv_dtc3,"Couverture vaccinale DTC-HepB-Hib 3, 0-11 mois (%)",Vaccination,2018,88.0,,,Total,Kaolack
+MSAS,msas_couv_dtc3,"Couverture vaccinale DTC-HepB-Hib 3, 0-11 mois (%)",Vaccination,2018,107.0,,,Total,Kédougou
+MSAS,msas_couv_dtc3,"Couverture vaccinale DTC-HepB-Hib 3, 0-11 mois (%)",Vaccination,2018,84.0,,,Total,Kolda
+MSAS,msas_couv_dtc3,"Couverture vaccinale DTC-HepB-Hib 3, 0-11 mois (%)",Vaccination,2018,84.0,,,Total,Louga
+MSAS,msas_couv_dtc3,"Couverture vaccinale DTC-HepB-Hib 3, 0-11 mois (%)",Vaccination,2018,77.0,,,Total,Matam
+MSAS,msas_couv_dtc3,"Couverture vaccinale DTC-HepB-Hib 3, 0-11 mois (%)",Vaccination,2018,81.0,,,Total,Saint-Louis
+MSAS,msas_couv_dtc3,"Couverture vaccinale DTC-HepB-Hib 3, 0-11 mois (%)",Vaccination,2018,84.0,,,Total,Sédhiou
+MSAS,msas_couv_dtc3,"Couverture vaccinale DTC-HepB-Hib 3, 0-11 mois (%)",Vaccination,2018,80.0,,,Total,Tambacounda
+MSAS,msas_couv_dtc3,"Couverture vaccinale DTC-HepB-Hib 3, 0-11 mois (%)",Vaccination,2018,77.0,,,Total,Thiès
+MSAS,msas_couv_dtc3,"Couverture vaccinale DTC-HepB-Hib 3, 0-11 mois (%)",Vaccination,2018,56.0,,,Total,Ziguinchor
+MSAS,msas_couv_dtc3,"Couverture vaccinale DTC-HepB-Hib 3, 0-11 mois (%)",Vaccination,2018,81.0,,,Total,National

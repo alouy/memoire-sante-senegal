@@ -1,0 +1,16 @@
+source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region
+MSAS,msas_couv_vph1,Couverture vaccinale VPH-1 (%),Vaccination,2019,85.0,,,Total,Dakar
+MSAS,msas_couv_vph1,Couverture vaccinale VPH-1 (%),Vaccination,2019,65.0,,,Total,Diourbel
+MSAS,msas_couv_vph1,Couverture vaccinale VPH-1 (%),Vaccination,2019,112.0,,,Total,Fatick
+MSAS,msas_couv_vph1,Couverture vaccinale VPH-1 (%),Vaccination,2019,138.0,,,Total,Kaffrine
+MSAS,msas_couv_vph1,Couverture vaccinale VPH-1 (%),Vaccination,2019,119.0,,,Total,Kaolack
+MSAS,msas_couv_vph1,Couverture vaccinale VPH-1 (%),Vaccination,2019,52.0,,,Total,Kédougou
+MSAS,msas_couv_vph1,Couverture vaccinale VPH-1 (%),Vaccination,2019,124.0,,,Total,Kolda
+MSAS,msas_couv_vph1,Couverture vaccinale VPH-1 (%),Vaccination,2019,84.0,,,Total,Louga
+MSAS,msas_couv_vph1,Couverture vaccinale VPH-1 (%),Vaccination,2019,76.0,,,Total,Matam
+MSAS,msas_couv_vph1,Couverture vaccinale VPH-1 (%),Vaccination,2019,99.0,,,Total,Saint-Louis
+MSAS,msas_couv_vph1,Couverture vaccinale VPH-1 (%),Vaccination,2019,70.0,,,Total,Sédhiou
+MSAS,msas_couv_vph1,Couverture vaccinale VPH-1 (%),Vaccination,2019,101.0,,,Total,Tambacounda
+MSAS,msas_couv_vph1,Couverture vaccinale VPH-1 (%),Vaccination,2019,114.0,,,Total,Thiès
+MSAS,msas_couv_vph1,Couverture vaccinale VPH-1 (%),Vaccination,2019,75.0,,,Total,Ziguinchor
+MSAS,msas_couv_vph1,Couverture vaccinale VPH-1 (%),Vaccination,2019,94.0,,,Total,National

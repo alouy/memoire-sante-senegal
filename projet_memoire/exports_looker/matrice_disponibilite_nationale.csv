@@ -1,0 +1,61 @@
+﻿indicateur,2017,2018,2019,2020,2021,2022,2023
+Accouchements dans une structure de santé (nombre),1,1,1,1,1,0,0
+Accouchements effectués par un personnel qualifié (nombre),1,1,1,1,1,0,0
+Accouchements en établissement de santé (%),1,0,1,0,0,0,1
+Cas confirmés de paludisme pour 1000 habitants (pour 1000),0,0,0,0,1,0,0
+Cas de paludisme confirmés,0,0,1,1,1,0,0
+Cas de paludisme grave,0,0,0,0,1,0,0
+Cas suspects de paludisme (nombre),1,0,1,1,1,0,0
+Couverture vaccinale BCG (%),1,1,1,1,1,1,1
+"Couverture vaccinale BCG, 0-11 mois (%)",0,0,0,0,1,0,0
+"Couverture vaccinale DTC-HepB-Hib 3, 0-11 mois (%)",0,0,0,0,1,0,0
+Couverture vaccinale DTC3 (%),0,0,0,0,1,1,1
+"Couverture vaccinale complète, 0-11 mois (%)",0,0,0,0,1,0,0
+Couverture vaccinale rougeole 1re dose (%),1,1,1,1,1,1,1
+"Couverture vaccinale rougeole-rubéole 1, 0-11 mois (%)",0,0,0,0,1,0,0
+Décès estimés du paludisme,1,1,1,1,1,1,1
+Décès liés au paludisme (tous âges),0,0,0,0,1,0,0
+Décès maternels notifiés (structures de santé),0,0,0,0,1,0,0
+Décès maternels notifiés pour 100 000 naissances attendues (pour 100 000),0,0,0,0,1,0,0
+Enfants 12-23 mois ayant reçu DTC-HepB-Hib 3 (%),1,0,1,0,0,0,1
+Enfants 12-23 mois ayant reçu tous les antigènes de base (%),0,0,1,0,0,0,1
+Enfants 12-23 mois complètement vaccinés selon le calendrier national (%),0,0,1,0,0,0,1
+Enfants 12-23 mois n'ayant reçu aucun vaccin (%),1,0,0,0,0,0,1
+Enfants 12-23 mois vaccinés BCG (%),1,0,1,0,0,0,1
+Enfants 12-23 mois vaccinés contre la rougeole (%),1,0,1,0,0,0,1
+"Espérance de vie (OWID, ans)",1,1,1,1,1,1,1
+Espérance de vie à la naissance (ans),1,1,1,1,1,1,1
+Femmes ayant effectué 4 visites prénatales ou plus (%),1,0,1,0,0,0,1
+Femmes ayant reçu des soins postnatals dans les 2 jours (%),0,0,1,0,0,0,1
+Femmes ayant reçu des soins prénatals par un prestataire qualifié (%),1,0,1,0,0,0,1
+Incidence de la tuberculose (pour 100 000),1,1,1,1,1,1,1
+Incidence du paludisme (pour 1000 à risque),1,1,1,1,1,1,1
+Incidence estimée du paludisme (pour 1000 à risque),1,1,1,1,1,1,1
+"Mortalité des moins de 5 ans (OWID, %)",1,1,1,1,1,1,1
+Mortalité des moins de 5 ans (pour 1000),1,1,1,1,1,1,1
+Mortalité infantile (pour 1000 naissances vivantes),1,1,1,1,1,1,1
+Mortalité infantile (pour 1000 naissances),1,1,1,1,1,1,1
+"Mortalité maternelle (OWID, pour 100 000)",1,1,1,1,0,0,0
+Mortalité maternelle (pour 100 000 naissances),1,1,1,1,1,1,1
+Mortalité maternelle modélisée (pour 100 000 naissances vivantes),1,1,1,1,1,1,1
+Mortalité néonatale (pour 1000 naissances vivantes),1,1,1,1,1,1,1
+Naissances assistées par du personnel qualifié (%),1,1,1,0,0,0,0
+Naissances assistées par un prestataire qualifié (%),1,0,1,0,0,0,1
+Personnes dépistées VIH,0,0,0,0,1,0,0
+Personnes séropositives (dépistage),0,0,0,0,1,0,0
+Personnes vivant avec le VIH (estimation),1,1,1,1,1,1,1
+Population totale,1,1,1,1,1,0,0
+"Prévalence du VIH, 15-49 ans (%)",1,1,1,1,1,1,1
+Quotient de mortalité infantile (pour 1000),0,1,1,0,0,0,1
+"Quotient de mortalité infantile, 10 ans avant l'enquête (pour 1000)",1,0,0,0,0,0,0
+Quotient de mortalité infanto-juvénile (pour 1000),0,1,1,0,0,0,1
+"Quotient de mortalité infanto-juvénile, 10 ans avant l'enquête (pour 1000)",1,0,0,0,0,0,0
+Quotient de mortalité juvénile (pour 1000),0,1,1,0,0,0,1
+"Quotient de mortalité juvénile, 10 ans avant l'enquête (pour 1000)",1,0,0,0,0,0,0
+Quotient de mortalité néonatale (pour 1000),0,1,1,0,0,0,1
+"Quotient de mortalité néonatale, 10 ans avant l'enquête (pour 1000)",1,0,0,0,0,0,0
+Quotient de mortalité post-néonatale (pour 1000),0,1,1,0,0,0,1
+"Quotient de mortalité post-néonatale, 10 ans avant l'enquête (pour 1000)",1,0,0,0,0,0,0
+Taux de séropositivité parmi les dépistés (%),0,0,0,0,1,0,0
+"Vaccination DTC, enfants 12-23 mois (%)",1,1,1,1,1,1,1
+"Vaccination rougeole, enfants 12-23 mois (%)",1,1,1,1,1,1,1

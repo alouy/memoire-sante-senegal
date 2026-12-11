@@ -1,0 +1,12 @@
+source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region
+MSAS,msas_population_ancien_decoupage,"Population totale, ancien découpage en 11 à 12 régions (nombre)",Démographie,2006,2404123.0,,,Total,Dakar
+MSAS,msas_population_ancien_decoupage,"Population totale, ancien découpage en 11 à 12 régions (nombre)",Démographie,2006,1199579.0,,,Total,Diourbel
+MSAS,msas_population_ancien_decoupage,"Population totale, ancien découpage en 11 à 12 régions (nombre)",Démographie,2006,677704.0,,,Total,Fatick
+MSAS,msas_population_ancien_decoupage,"Population totale, ancien découpage en 11 à 12 régions (nombre)",Démographie,2006,1146587.0,,,Total,Kaolack
+MSAS,msas_population_ancien_decoupage,"Population totale, ancien découpage en 11 à 12 régions (nombre)",Démographie,2006,989343.0,,,Total,Kolda
+MSAS,msas_population_ancien_decoupage,"Population totale, ancien découpage en 11 à 12 régions (nombre)",Démographie,2006,749448.0,,,Total,Louga
+MSAS,msas_population_ancien_decoupage,"Population totale, ancien découpage en 11 à 12 régions (nombre)",Démographie,2006,490955.0,,,Total,Matam
+MSAS,msas_population_ancien_decoupage,"Population totale, ancien découpage en 11 à 12 régions (nombre)",Démographie,2006,890397.0,,,Total,Saint-Louis
+MSAS,msas_population_ancien_decoupage,"Population totale, ancien découpage en 11 à 12 régions (nombre)",Démographie,2006,681994.0,,,Total,Tambacounda
+MSAS,msas_population_ancien_decoupage,"Population totale, ancien découpage en 11 à 12 régions (nombre)",Démographie,2006,1654141.0,,,Total,Thiès
+MSAS,msas_population_ancien_decoupage,"Population totale, ancien découpage en 11 à 12 régions (nombre)",Démographie,2006,468007.0,,,Total,Ziguinchor

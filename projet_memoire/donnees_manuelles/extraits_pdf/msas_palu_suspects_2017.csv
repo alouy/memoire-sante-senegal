@@ -1,0 +1,16 @@
+source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region
+MSAS,msas_palu_suspects,Cas suspects de paludisme (nombre),Maladies,2017,334302.0,,,Total,Dakar
+MSAS,msas_palu_suspects,Cas suspects de paludisme (nombre),Maladies,2017,237509.0,,,Total,Diourbel
+MSAS,msas_palu_suspects,Cas suspects de paludisme (nombre),Maladies,2017,99410.0,,,Total,Fatick
+MSAS,msas_palu_suspects,Cas suspects de paludisme (nombre),Maladies,2017,89299.0,,,Total,Kaffrine
+MSAS,msas_palu_suspects,Cas suspects de paludisme (nombre),Maladies,2017,114525.0,,,Total,Kaolack
+MSAS,msas_palu_suspects,Cas suspects de paludisme (nombre),Maladies,2017,130216.0,,,Total,Kédougou
+MSAS,msas_palu_suspects,Cas suspects de paludisme (nombre),Maladies,2017,244813.0,,,Total,Kolda
+MSAS,msas_palu_suspects,Cas suspects de paludisme (nombre),Maladies,2017,79582.0,,,Total,Louga
+MSAS,msas_palu_suspects,Cas suspects de paludisme (nombre),Maladies,2017,59116.0,,,Total,Matam
+MSAS,msas_palu_suspects,Cas suspects de paludisme (nombre),Maladies,2017,97955.0,,,Total,Saint-Louis
+MSAS,msas_palu_suspects,Cas suspects de paludisme (nombre),Maladies,2017,70594.0,,,Total,Sédhiou
+MSAS,msas_palu_suspects,Cas suspects de paludisme (nombre),Maladies,2017,199258.0,,,Total,Tambacounda
+MSAS,msas_palu_suspects,Cas suspects de paludisme (nombre),Maladies,2017,183204.0,,,Total,Thiès
+MSAS,msas_palu_suspects,Cas suspects de paludisme (nombre),Maladies,2017,95910.0,,,Total,Ziguinchor
+MSAS,msas_palu_suspects,Cas suspects de paludisme (nombre),Maladies,2017,2035693.0,,,Total,National

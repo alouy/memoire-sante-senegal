@@ -1,0 +1,5 @@
+source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region,motif_rejet
+Banque mondiale,wb_SH.STA.BRTC.ZS,Naissances assistées par du personnel qualifié (%),Accès aux soins,2023,,,,Total,National,valeur manquante
+Banque mondiale,wb_SH.STA.BRTC.ZS,Naissances assistées par du personnel qualifié (%),Accès aux soins,2022,,,,Total,National,valeur manquante
+Banque mondiale,wb_SH.STA.BRTC.ZS,Naissances assistées par du personnel qualifié (%),Accès aux soins,2021,,,,Total,National,valeur manquante
+Banque mondiale,wb_SH.STA.BRTC.ZS,Naissances assistées par du personnel qualifié (%),Accès aux soins,2020,,,,Total,National,valeur manquante

@@ -1,0 +1,2 @@
+source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region
+ANSD-EDS,eds_mort_neonatale,Quotient de mortalité néonatale (pour 1000),Mortalité,2018,25.0,,,Total,National

@@ -1,0 +1,15 @@
+source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region
+ANSD-EDS,eds_mort10_post_neonatale,"Quotient de mortalité post-néonatale, 10 ans avant l'enquête (pour 1000)",Mortalité,2023,4.0,,,Total,Dakar
+ANSD-EDS,eds_mort10_post_neonatale,"Quotient de mortalité post-néonatale, 10 ans avant l'enquête (pour 1000)",Mortalité,2023,7.0,,,Total,Ziguinchor
+ANSD-EDS,eds_mort10_post_neonatale,"Quotient de mortalité post-néonatale, 10 ans avant l'enquête (pour 1000)",Mortalité,2023,10.0,,,Total,Diourbel
+ANSD-EDS,eds_mort10_post_neonatale,"Quotient de mortalité post-néonatale, 10 ans avant l'enquête (pour 1000)",Mortalité,2023,8.0,,,Total,Saint-Louis
+ANSD-EDS,eds_mort10_post_neonatale,"Quotient de mortalité post-néonatale, 10 ans avant l'enquête (pour 1000)",Mortalité,2023,10.0,,,Total,Tambacounda
+ANSD-EDS,eds_mort10_post_neonatale,"Quotient de mortalité post-néonatale, 10 ans avant l'enquête (pour 1000)",Mortalité,2023,7.0,,,Total,Kaolack
+ANSD-EDS,eds_mort10_post_neonatale,"Quotient de mortalité post-néonatale, 10 ans avant l'enquête (pour 1000)",Mortalité,2023,9.0,,,Total,Thiès
+ANSD-EDS,eds_mort10_post_neonatale,"Quotient de mortalité post-néonatale, 10 ans avant l'enquête (pour 1000)",Mortalité,2023,9.0,,,Total,Louga
+ANSD-EDS,eds_mort10_post_neonatale,"Quotient de mortalité post-néonatale, 10 ans avant l'enquête (pour 1000)",Mortalité,2023,3.0,,,Total,Fatick
+ANSD-EDS,eds_mort10_post_neonatale,"Quotient de mortalité post-néonatale, 10 ans avant l'enquête (pour 1000)",Mortalité,2023,15.0,,,Total,Kolda
+ANSD-EDS,eds_mort10_post_neonatale,"Quotient de mortalité post-néonatale, 10 ans avant l'enquête (pour 1000)",Mortalité,2023,15.0,,,Total,Matam
+ANSD-EDS,eds_mort10_post_neonatale,"Quotient de mortalité post-néonatale, 10 ans avant l'enquête (pour 1000)",Mortalité,2023,10.0,,,Total,Kaffrine
+ANSD-EDS,eds_mort10_post_neonatale,"Quotient de mortalité post-néonatale, 10 ans avant l'enquête (pour 1000)",Mortalité,2023,13.0,,,Total,Kédougou
+ANSD-EDS,eds_mort10_post_neonatale,"Quotient de mortalité post-néonatale, 10 ans avant l'enquête (pour 1000)",Mortalité,2023,19.0,,,Total,Sédhiou

@@ -1,0 +1,16 @@
+source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2021,93741.0,,,Total,Dakar
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2021,52823.0,,,Total,Diourbel
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2021,21734.0,,,Total,Fatick
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2021,23809.0,,,Total,Kaffrine
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2021,35384.0,,,Total,Kaolack
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2021,6963.0,,,Total,Kédougou
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2021,21068.0,,,Total,Kolda
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2021,26500.0,,,Total,Louga
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2021,15603.0,,,Total,Matam
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2021,27367.0,,,Total,Saint-Louis
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2021,10011.0,,,Total,Sédhiou
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2021,23312.0,,,Total,Tambacounda
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2021,59993.0,,,Total,Thiès
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2021,13635.0,,,Total,Ziguinchor
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2021,431943.0,,,Total,National

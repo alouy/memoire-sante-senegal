@@ -1,0 +1,16 @@
+source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2018,94707.0,,,Total,Dakar
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2018,47451.0,,,Total,Diourbel
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2018,19407.0,,,Total,Fatick
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2018,21590.0,,,Total,Kaffrine
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2018,30556.0,,,Total,Kaolack
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2018,5142.0,,,Total,Kédougou
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2018,16643.0,,,Total,Kolda
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2018,21953.0,,,Total,Louga
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2018,11591.0,,,Total,Matam
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2018,24548.0,,,Total,Saint-Louis
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2018,9308.0,,,Total,Sédhiou
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2018,17464.0,,,Total,Tambacounda
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2018,55430.0,,,Total,Thiès
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2018,12508.0,,,Total,Ziguinchor
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2018,388298.0,,,Total,National

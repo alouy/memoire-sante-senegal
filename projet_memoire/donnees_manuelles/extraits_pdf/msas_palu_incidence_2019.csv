@@ -1,0 +1,16 @@
+source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region
+MSAS,msas_palu_incidence,Cas confirmés de paludisme pour 1000 habitants (pour 1000),Maladies,2019,4.97,,,Total,Dakar
+MSAS,msas_palu_incidence,Cas confirmés de paludisme pour 1000 habitants (pour 1000),Maladies,2019,8.68,,,Total,Diourbel
+MSAS,msas_palu_incidence,Cas confirmés de paludisme pour 1000 habitants (pour 1000),Maladies,2019,1.13,,,Total,Fatick
+MSAS,msas_palu_incidence,Cas confirmés de paludisme pour 1000 habitants (pour 1000),Maladies,2019,8.1,,,Total,Kaffrine
+MSAS,msas_palu_incidence,Cas confirmés de paludisme pour 1000 habitants (pour 1000),Maladies,2019,3.91,,,Total,Kaolack
+MSAS,msas_palu_incidence,Cas confirmés de paludisme pour 1000 habitants (pour 1000),Maladies,2019,368.69,,,Total,Kédougou
+MSAS,msas_palu_incidence,Cas confirmés de paludisme pour 1000 habitants (pour 1000),Maladies,2019,146.86,,,Total,Kolda
+MSAS,msas_palu_incidence,Cas confirmés de paludisme pour 1000 habitants (pour 1000),Maladies,2019,1.7,,,Total,Louga
+MSAS,msas_palu_incidence,Cas confirmés de paludisme pour 1000 habitants (pour 1000),Maladies,2019,7.9,,,Total,Matam
+MSAS,msas_palu_incidence,Cas confirmés de paludisme pour 1000 habitants (pour 1000),Maladies,2019,0.76,,,Total,Saint-Louis
+MSAS,msas_palu_incidence,Cas confirmés de paludisme pour 1000 habitants (pour 1000),Maladies,2019,10.27,,,Total,Sédhiou
+MSAS,msas_palu_incidence,Cas confirmés de paludisme pour 1000 habitants (pour 1000),Maladies,2019,120.11,,,Total,Tambacounda
+MSAS,msas_palu_incidence,Cas confirmés de paludisme pour 1000 habitants (pour 1000),Maladies,2019,2.72,,,Total,Thiès
+MSAS,msas_palu_incidence,Cas confirmés de paludisme pour 1000 habitants (pour 1000),Maladies,2019,5.67,,,Total,Ziguinchor
+MSAS,msas_palu_incidence,Cas confirmés de paludisme pour 1000 habitants (pour 1000),Maladies,2019,21.88,,,Total,National

@@ -1,0 +1,16 @@
+source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region
+MSAS,msas_vih_depistes,Personnes dépistées VIH,VIH,2019,144554.0,,,Total,Dakar
+MSAS,msas_vih_depistes,Personnes dépistées VIH,VIH,2019,57847.0,,,Total,Diourbel
+MSAS,msas_vih_depistes,Personnes dépistées VIH,VIH,2019,31843.0,,,Total,Fatick
+MSAS,msas_vih_depistes,Personnes dépistées VIH,VIH,2019,37389.0,,,Total,Kaffrine
+MSAS,msas_vih_depistes,Personnes dépistées VIH,VIH,2019,54249.0,,,Total,Kaolack
+MSAS,msas_vih_depistes,Personnes dépistées VIH,VIH,2019,14154.0,,,Total,Kédougou
+MSAS,msas_vih_depistes,Personnes dépistées VIH,VIH,2019,40481.0,,,Total,Kolda
+MSAS,msas_vih_depistes,Personnes dépistées VIH,VIH,2019,45950.0,,,Total,Louga
+MSAS,msas_vih_depistes,Personnes dépistées VIH,VIH,2019,29458.0,,,Total,Matam
+MSAS,msas_vih_depistes,Personnes dépistées VIH,VIH,2019,40647.0,,,Total,Saint-Louis
+MSAS,msas_vih_depistes,Personnes dépistées VIH,VIH,2019,24037.0,,,Total,Sédhiou
+MSAS,msas_vih_depistes,Personnes dépistées VIH,VIH,2019,36734.0,,,Total,Tambacounda
+MSAS,msas_vih_depistes,Personnes dépistées VIH,VIH,2019,97753.0,,,Total,Thiès
+MSAS,msas_vih_depistes,Personnes dépistées VIH,VIH,2019,32769.0,,,Total,Ziguinchor
+MSAS,msas_vih_depistes,Personnes dépistées VIH,VIH,2019,687865.0,,,Total,National

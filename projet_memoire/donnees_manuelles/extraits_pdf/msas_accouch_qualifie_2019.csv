@@ -1,0 +1,16 @@
+source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2019,100552.0,,,Total,Dakar
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2019,50396.0,,,Total,Diourbel
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2019,22436.0,,,Total,Fatick
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2019,24409.0,,,Total,Kaffrine
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2019,37454.0,,,Total,Kaolack
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2019,5565.0,,,Total,Kédougou
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2019,17642.0,,,Total,Kolda
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2019,24902.0,,,Total,Louga
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2019,14459.0,,,Total,Matam
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2019,27465.0,,,Total,Saint-Louis
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2019,9551.0,,,Total,Sédhiou
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2019,20245.0,,,Total,Tambacounda
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2019,66079.0,,,Total,Thiès
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2019,13839.0,,,Total,Ziguinchor
+MSAS,msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),Accès aux soins,2019,434994.0,,,Total,National

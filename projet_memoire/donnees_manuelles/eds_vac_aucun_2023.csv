@@ -1,0 +1,18 @@
+source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region
+ANSD-EDS,eds_vac_aucun,Enfants 12-23 mois n'ayant reçu aucun vaccin (%),Vaccination,2023,4.9,,,Total,Urbain
+ANSD-EDS,eds_vac_aucun,Enfants 12-23 mois n'ayant reçu aucun vaccin (%),Vaccination,2023,6.6,,,Total,Rural
+ANSD-EDS,eds_vac_aucun,Enfants 12-23 mois n'ayant reçu aucun vaccin (%),Vaccination,2023,4.2,,,Total,Dakar
+ANSD-EDS,eds_vac_aucun,Enfants 12-23 mois n'ayant reçu aucun vaccin (%),Vaccination,2023,2.3,,,Total,Ziguinchor
+ANSD-EDS,eds_vac_aucun,Enfants 12-23 mois n'ayant reçu aucun vaccin (%),Vaccination,2023,9.4,,,Total,Diourbel
+ANSD-EDS,eds_vac_aucun,Enfants 12-23 mois n'ayant reçu aucun vaccin (%),Vaccination,2023,2.1,,,Total,Saint-Louis
+ANSD-EDS,eds_vac_aucun,Enfants 12-23 mois n'ayant reçu aucun vaccin (%),Vaccination,2023,25.7,,,Total,Tambacounda
+ANSD-EDS,eds_vac_aucun,Enfants 12-23 mois n'ayant reçu aucun vaccin (%),Vaccination,2023,6.4,,,Total,Kaolack
+ANSD-EDS,eds_vac_aucun,Enfants 12-23 mois n'ayant reçu aucun vaccin (%),Vaccination,2023,2.5,,,Total,Thiès
+ANSD-EDS,eds_vac_aucun,Enfants 12-23 mois n'ayant reçu aucun vaccin (%),Vaccination,2023,4.3,,,Total,Louga
+ANSD-EDS,eds_vac_aucun,Enfants 12-23 mois n'ayant reçu aucun vaccin (%),Vaccination,2023,2.6,,,Total,Fatick
+ANSD-EDS,eds_vac_aucun,Enfants 12-23 mois n'ayant reçu aucun vaccin (%),Vaccination,2023,3.5,,,Total,Kolda
+ANSD-EDS,eds_vac_aucun,Enfants 12-23 mois n'ayant reçu aucun vaccin (%),Vaccination,2023,8.6,,,Total,Matam
+ANSD-EDS,eds_vac_aucun,Enfants 12-23 mois n'ayant reçu aucun vaccin (%),Vaccination,2023,1.8,,,Total,Kaffrine
+ANSD-EDS,eds_vac_aucun,Enfants 12-23 mois n'ayant reçu aucun vaccin (%),Vaccination,2023,11.2,,,Total,Kédougou
+ANSD-EDS,eds_vac_aucun,Enfants 12-23 mois n'ayant reçu aucun vaccin (%),Vaccination,2023,10.5,,,Total,Sédhiou
+ANSD-EDS,eds_vac_aucun,Enfants 12-23 mois n'ayant reçu aucun vaccin (%),Vaccination,2023,5.9,,,Total,National

@@ -1,0 +1,16 @@
+source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region
+MSAS,msas_couv_rr2,Couverture vaccinale RR-2 (%),Vaccination,2018,57.0,,,Total,Dakar
+MSAS,msas_couv_rr2,Couverture vaccinale RR-2 (%),Vaccination,2018,72.0,,,Total,Diourbel
+MSAS,msas_couv_rr2,Couverture vaccinale RR-2 (%),Vaccination,2018,63.0,,,Total,Fatick
+MSAS,msas_couv_rr2,Couverture vaccinale RR-2 (%),Vaccination,2018,75.0,,,Total,Kaffrine
+MSAS,msas_couv_rr2,Couverture vaccinale RR-2 (%),Vaccination,2018,70.0,,,Total,Kaolack
+MSAS,msas_couv_rr2,Couverture vaccinale RR-2 (%),Vaccination,2018,79.0,,,Total,Kédougou
+MSAS,msas_couv_rr2,Couverture vaccinale RR-2 (%),Vaccination,2018,61.0,,,Total,Kolda
+MSAS,msas_couv_rr2,Couverture vaccinale RR-2 (%),Vaccination,2018,67.0,,,Total,Louga
+MSAS,msas_couv_rr2,Couverture vaccinale RR-2 (%),Vaccination,2018,55.0,,,Total,Matam
+MSAS,msas_couv_rr2,Couverture vaccinale RR-2 (%),Vaccination,2018,66.0,,,Total,Saint-Louis
+MSAS,msas_couv_rr2,Couverture vaccinale RR-2 (%),Vaccination,2018,71.0,,,Total,Sédhiou
+MSAS,msas_couv_rr2,Couverture vaccinale RR-2 (%),Vaccination,2018,59.0,,,Total,Tambacounda
+MSAS,msas_couv_rr2,Couverture vaccinale RR-2 (%),Vaccination,2018,62.0,,,Total,Thiès
+MSAS,msas_couv_rr2,Couverture vaccinale RR-2 (%),Vaccination,2018,47.0,,,Total,Ziguinchor
+MSAS,msas_couv_rr2,Couverture vaccinale RR-2 (%),Vaccination,2018,63.0,,,Total,National

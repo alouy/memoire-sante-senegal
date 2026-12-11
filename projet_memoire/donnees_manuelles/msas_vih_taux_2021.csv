@@ -1,0 +1,16 @@
+source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region
+MSAS,msas_vih_taux,Taux de séropositivité parmi les dépistés (%),Maladies,2021,1.53,,,Total,Dakar
+MSAS,msas_vih_taux,Taux de séropositivité parmi les dépistés (%),Maladies,2021,0.46,,,Total,Diourbel
+MSAS,msas_vih_taux,Taux de séropositivité parmi les dépistés (%),Maladies,2021,0.44,,,Total,Fatick
+MSAS,msas_vih_taux,Taux de séropositivité parmi les dépistés (%),Maladies,2021,0.56,,,Total,Kaffrine
+MSAS,msas_vih_taux,Taux de séropositivité parmi les dépistés (%),Maladies,2021,0.73,,,Total,Kaolack
+MSAS,msas_vih_taux,Taux de séropositivité parmi les dépistés (%),Maladies,2021,1.05,,,Total,Kédougou
+MSAS,msas_vih_taux,Taux de séropositivité parmi les dépistés (%),Maladies,2021,2.31,,,Total,Kolda
+MSAS,msas_vih_taux,Taux de séropositivité parmi les dépistés (%),Maladies,2021,0.39,,,Total,Louga
+MSAS,msas_vih_taux,Taux de séropositivité parmi les dépistés (%),Maladies,2021,0.48,,,Total,Matam
+MSAS,msas_vih_taux,Taux de séropositivité parmi les dépistés (%),Maladies,2021,0.53,,,Total,Saint-Louis
+MSAS,msas_vih_taux,Taux de séropositivité parmi les dépistés (%),Maladies,2021,1.68,,,Total,Sédhiou
+MSAS,msas_vih_taux,Taux de séropositivité parmi les dépistés (%),Maladies,2021,0.95,,,Total,Tambacounda
+MSAS,msas_vih_taux,Taux de séropositivité parmi les dépistés (%),Maladies,2021,0.55,,,Total,Thiès
+MSAS,msas_vih_taux,Taux de séropositivité parmi les dépistés (%),Maladies,2021,3.53,,,Total,Ziguinchor
+MSAS,msas_vih_taux,Taux de séropositivité parmi les dépistés (%),Maladies,2021,1.04,,,Total,National

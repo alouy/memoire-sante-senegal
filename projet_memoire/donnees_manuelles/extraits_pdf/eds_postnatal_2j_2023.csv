@@ -1,0 +1,14 @@
+source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region
+ANSD-EDS,eds_postnatal_2j,Femmes ayant reçu des soins postnatals dans les 2 jours (%),Accès aux soins,2023,79.6,,,Total,Rural
+ANSD-EDS,eds_postnatal_2j,Femmes ayant reçu des soins postnatals dans les 2 jours (%),Accès aux soins,2023,94.1,,,Total,Dakar
+ANSD-EDS,eds_postnatal_2j,Femmes ayant reçu des soins postnatals dans les 2 jours (%),Accès aux soins,2023,88.5,,,Total,Ziguinchor
+ANSD-EDS,eds_postnatal_2j,Femmes ayant reçu des soins postnatals dans les 2 jours (%),Accès aux soins,2023,90.7,,,Total,Diourbel
+ANSD-EDS,eds_postnatal_2j,Femmes ayant reçu des soins postnatals dans les 2 jours (%),Accès aux soins,2023,73.9,,,Total,Saint-Louis
+ANSD-EDS,eds_postnatal_2j,Femmes ayant reçu des soins postnatals dans les 2 jours (%),Accès aux soins,2023,56.0,,,Total,Tambacounda
+ANSD-EDS,eds_postnatal_2j,Femmes ayant reçu des soins postnatals dans les 2 jours (%),Accès aux soins,2023,90.7,,,Total,Kaolack
+ANSD-EDS,eds_postnatal_2j,Femmes ayant reçu des soins postnatals dans les 2 jours (%),Accès aux soins,2023,74.8,,,Total,Louga
+ANSD-EDS,eds_postnatal_2j,Femmes ayant reçu des soins postnatals dans les 2 jours (%),Accès aux soins,2023,87.4,,,Total,Fatick
+ANSD-EDS,eds_postnatal_2j,Femmes ayant reçu des soins postnatals dans les 2 jours (%),Accès aux soins,2023,78.1,,,Total,Kolda
+ANSD-EDS,eds_postnatal_2j,Femmes ayant reçu des soins postnatals dans les 2 jours (%),Accès aux soins,2023,50.4,,,Total,Matam
+ANSD-EDS,eds_postnatal_2j,Femmes ayant reçu des soins postnatals dans les 2 jours (%),Accès aux soins,2023,78.1,,,Total,Kaffrine
+ANSD-EDS,eds_postnatal_2j,Femmes ayant reçu des soins postnatals dans les 2 jours (%),Accès aux soins,2023,82.9,,,Total,National

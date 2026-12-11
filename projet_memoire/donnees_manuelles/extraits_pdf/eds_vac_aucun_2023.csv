@@ -1,0 +1,8 @@
+source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region
+ANSD-EDS,eds_vac_aucun,Enfants 12-23 mois n'ayant reçu aucun vaccin (%),Vaccination,2023,6.6,,,Total,Urbain
+ANSD-EDS,eds_vac_aucun,Enfants 12-23 mois n'ayant reçu aucun vaccin (%),Vaccination,2023,2.3,,,Total,Ziguinchor
+ANSD-EDS,eds_vac_aucun,Enfants 12-23 mois n'ayant reçu aucun vaccin (%),Vaccination,2023,9.4,,,Total,Saint-Louis
+ANSD-EDS,eds_vac_aucun,Enfants 12-23 mois n'ayant reçu aucun vaccin (%),Vaccination,2023,2.1,,,Total,Kaolack
+ANSD-EDS,eds_vac_aucun,Enfants 12-23 mois n'ayant reçu aucun vaccin (%),Vaccination,2023,25.7,,,Total,Louga
+ANSD-EDS,eds_vac_aucun,Enfants 12-23 mois n'ayant reçu aucun vaccin (%),Vaccination,2023,6.4,,,Total,Kolda
+ANSD-EDS,eds_vac_aucun,Enfants 12-23 mois n'ayant reçu aucun vaccin (%),Vaccination,2023,2.5,,,Total,Kaffrine

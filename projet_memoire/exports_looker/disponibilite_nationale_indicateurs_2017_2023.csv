@@ -1,0 +1,694 @@
+﻿indicateur_code,indicateur,annee,disponible_national,note
+HIV_0000000001,Personnes vivant avec le VIH (estimation),2017,True,Disponible dans export consolidé
+HIV_0000000001,Personnes vivant avec le VIH (estimation),2018,True,Disponible dans export consolidé
+HIV_0000000001,Personnes vivant avec le VIH (estimation),2019,True,Disponible dans export consolidé
+HIV_0000000001,Personnes vivant avec le VIH (estimation),2020,True,Disponible dans export consolidé
+HIV_0000000001,Personnes vivant avec le VIH (estimation),2021,True,Disponible dans export consolidé
+HIV_0000000001,Personnes vivant avec le VIH (estimation),2022,True,Disponible dans export consolidé
+HIV_0000000001,Personnes vivant avec le VIH (estimation),2023,True,Disponible dans export consolidé
+MALARIA_EST_DEATHS,Décès estimés du paludisme,2017,True,Disponible dans export consolidé
+MALARIA_EST_DEATHS,Décès estimés du paludisme,2018,True,Disponible dans export consolidé
+MALARIA_EST_DEATHS,Décès estimés du paludisme,2019,True,Disponible dans export consolidé
+MALARIA_EST_DEATHS,Décès estimés du paludisme,2020,True,Disponible dans export consolidé
+MALARIA_EST_DEATHS,Décès estimés du paludisme,2021,True,Disponible dans export consolidé
+MALARIA_EST_DEATHS,Décès estimés du paludisme,2022,True,Disponible dans export consolidé
+MALARIA_EST_DEATHS,Décès estimés du paludisme,2023,True,Disponible dans export consolidé
+MALARIA_EST_INCIDENCE,Incidence estimée du paludisme (pour 1000 à risque),2017,True,Disponible dans export consolidé
+MALARIA_EST_INCIDENCE,Incidence estimée du paludisme (pour 1000 à risque),2018,True,Disponible dans export consolidé
+MALARIA_EST_INCIDENCE,Incidence estimée du paludisme (pour 1000 à risque),2019,True,Disponible dans export consolidé
+MALARIA_EST_INCIDENCE,Incidence estimée du paludisme (pour 1000 à risque),2020,True,Disponible dans export consolidé
+MALARIA_EST_INCIDENCE,Incidence estimée du paludisme (pour 1000 à risque),2021,True,Disponible dans export consolidé
+MALARIA_EST_INCIDENCE,Incidence estimée du paludisme (pour 1000 à risque),2022,True,Disponible dans export consolidé
+MALARIA_EST_INCIDENCE,Incidence estimée du paludisme (pour 1000 à risque),2023,True,Disponible dans export consolidé
+MDG_0000000001,Mortalité infantile (pour 1000 naissances),2017,True,Disponible dans export consolidé
+MDG_0000000001,Mortalité infantile (pour 1000 naissances),2018,True,Disponible dans export consolidé
+MDG_0000000001,Mortalité infantile (pour 1000 naissances),2019,True,Disponible dans export consolidé
+MDG_0000000001,Mortalité infantile (pour 1000 naissances),2020,True,Disponible dans export consolidé
+MDG_0000000001,Mortalité infantile (pour 1000 naissances),2021,True,Disponible dans export consolidé
+MDG_0000000001,Mortalité infantile (pour 1000 naissances),2022,True,Disponible dans export consolidé
+MDG_0000000001,Mortalité infantile (pour 1000 naissances),2023,True,Disponible dans export consolidé
+MDG_0000000007,Mortalité des moins de 5 ans (pour 1000),2017,True,Disponible dans export consolidé
+MDG_0000000007,Mortalité des moins de 5 ans (pour 1000),2018,True,Disponible dans export consolidé
+MDG_0000000007,Mortalité des moins de 5 ans (pour 1000),2019,True,Disponible dans export consolidé
+MDG_0000000007,Mortalité des moins de 5 ans (pour 1000),2020,True,Disponible dans export consolidé
+MDG_0000000007,Mortalité des moins de 5 ans (pour 1000),2021,True,Disponible dans export consolidé
+MDG_0000000007,Mortalité des moins de 5 ans (pour 1000),2022,True,Disponible dans export consolidé
+MDG_0000000007,Mortalité des moins de 5 ans (pour 1000),2023,True,Disponible dans export consolidé
+MDG_0000000020,Incidence de la tuberculose (pour 100 000),2017,True,Disponible dans export consolidé
+MDG_0000000020,Incidence de la tuberculose (pour 100 000),2018,True,Disponible dans export consolidé
+MDG_0000000020,Incidence de la tuberculose (pour 100 000),2019,True,Disponible dans export consolidé
+MDG_0000000020,Incidence de la tuberculose (pour 100 000),2020,True,Disponible dans export consolidé
+MDG_0000000020,Incidence de la tuberculose (pour 100 000),2021,True,Disponible dans export consolidé
+MDG_0000000020,Incidence de la tuberculose (pour 100 000),2022,True,Disponible dans export consolidé
+MDG_0000000020,Incidence de la tuberculose (pour 100 000),2023,True,Disponible dans export consolidé
+MDG_0000000026,Mortalité maternelle (pour 100 000 naissances),2017,True,Disponible dans export consolidé
+MDG_0000000026,Mortalité maternelle (pour 100 000 naissances),2018,True,Disponible dans export consolidé
+MDG_0000000026,Mortalité maternelle (pour 100 000 naissances),2019,True,Disponible dans export consolidé
+MDG_0000000026,Mortalité maternelle (pour 100 000 naissances),2020,True,Disponible dans export consolidé
+MDG_0000000026,Mortalité maternelle (pour 100 000 naissances),2021,True,Disponible dans export consolidé
+MDG_0000000026,Mortalité maternelle (pour 100 000 naissances),2022,True,Disponible dans export consolidé
+MDG_0000000026,Mortalité maternelle (pour 100 000 naissances),2023,True,Disponible dans export consolidé
+WHOSIS_000001,Espérance de vie à la naissance (ans),2017,True,Disponible dans export consolidé
+WHOSIS_000001,Espérance de vie à la naissance (ans),2018,True,Disponible dans export consolidé
+WHOSIS_000001,Espérance de vie à la naissance (ans),2019,True,Disponible dans export consolidé
+WHOSIS_000001,Espérance de vie à la naissance (ans),2020,True,Disponible dans export consolidé
+WHOSIS_000001,Espérance de vie à la naissance (ans),2021,True,Disponible dans export consolidé
+WHOSIS_000001,Espérance de vie à la naissance (ans),2022,True,Disponible dans export consolidé
+WHOSIS_000001,Espérance de vie à la naissance (ans),2023,True,Disponible dans export consolidé
+WHS4_100,Couverture vaccinale BCG (%),2017,True,Disponible dans export consolidé
+WHS4_100,Couverture vaccinale BCG (%),2018,True,Disponible dans export consolidé
+WHS4_100,Couverture vaccinale BCG (%),2019,True,Disponible dans export consolidé
+WHS4_100,Couverture vaccinale BCG (%),2020,True,Disponible dans export consolidé
+WHS4_100,Couverture vaccinale BCG (%),2021,True,Disponible dans export consolidé
+WHS4_100,Couverture vaccinale BCG (%),2022,True,Disponible dans export consolidé
+WHS4_100,Couverture vaccinale BCG (%),2023,True,Disponible dans export consolidé
+WHS4_544,Couverture vaccinale DTC3 (%),2017,False,Valeur nationale non présente; ne pas imputer
+WHS4_544,Couverture vaccinale DTC3 (%),2018,False,Valeur nationale non présente; ne pas imputer
+WHS4_544,Couverture vaccinale DTC3 (%),2019,False,Valeur nationale non présente; ne pas imputer
+WHS4_544,Couverture vaccinale DTC3 (%),2020,False,Valeur nationale non présente; ne pas imputer
+WHS4_544,Couverture vaccinale DTC3 (%),2021,True,Disponible dans export consolidé
+WHS4_544,Couverture vaccinale DTC3 (%),2022,True,Disponible dans export consolidé
+WHS4_544,Couverture vaccinale DTC3 (%),2023,True,Disponible dans export consolidé
+WHS8_110,Couverture vaccinale rougeole 1re dose (%),2017,True,Disponible dans export consolidé
+WHS8_110,Couverture vaccinale rougeole 1re dose (%),2018,True,Disponible dans export consolidé
+WHS8_110,Couverture vaccinale rougeole 1re dose (%),2019,True,Disponible dans export consolidé
+WHS8_110,Couverture vaccinale rougeole 1re dose (%),2020,True,Disponible dans export consolidé
+WHS8_110,Couverture vaccinale rougeole 1re dose (%),2021,True,Disponible dans export consolidé
+WHS8_110,Couverture vaccinale rougeole 1re dose (%),2022,True,Disponible dans export consolidé
+WHS8_110,Couverture vaccinale rougeole 1re dose (%),2023,True,Disponible dans export consolidé
+child-mortality,"Mortalité des moins de 5 ans (OWID, %)",2017,True,Disponible dans export consolidé
+child-mortality,"Mortalité des moins de 5 ans (OWID, %)",2018,True,Disponible dans export consolidé
+child-mortality,"Mortalité des moins de 5 ans (OWID, %)",2019,True,Disponible dans export consolidé
+child-mortality,"Mortalité des moins de 5 ans (OWID, %)",2020,True,Disponible dans export consolidé
+child-mortality,"Mortalité des moins de 5 ans (OWID, %)",2021,True,Disponible dans export consolidé
+child-mortality,"Mortalité des moins de 5 ans (OWID, %)",2022,True,Disponible dans export consolidé
+child-mortality,"Mortalité des moins de 5 ans (OWID, %)",2023,True,Disponible dans export consolidé
+eds_accouch_assiste,Naissances assistées par un prestataire qualifié (%),2017,True,Disponible dans export consolidé
+eds_accouch_assiste,Naissances assistées par un prestataire qualifié (%),2018,False,Valeur nationale non présente; ne pas imputer
+eds_accouch_assiste,Naissances assistées par un prestataire qualifié (%),2019,True,Disponible dans export consolidé
+eds_accouch_assiste,Naissances assistées par un prestataire qualifié (%),2020,False,Valeur nationale non présente; ne pas imputer
+eds_accouch_assiste,Naissances assistées par un prestataire qualifié (%),2021,False,Valeur nationale non présente; ne pas imputer
+eds_accouch_assiste,Naissances assistées par un prestataire qualifié (%),2022,False,Valeur nationale non présente; ne pas imputer
+eds_accouch_assiste,Naissances assistées par un prestataire qualifié (%),2023,True,Disponible dans export consolidé
+eds_accouch_structure,Accouchements en établissement de santé (%),2017,True,Disponible dans export consolidé
+eds_accouch_structure,Accouchements en établissement de santé (%),2018,False,Valeur nationale non présente; ne pas imputer
+eds_accouch_structure,Accouchements en établissement de santé (%),2019,True,Disponible dans export consolidé
+eds_accouch_structure,Accouchements en établissement de santé (%),2020,False,Valeur nationale non présente; ne pas imputer
+eds_accouch_structure,Accouchements en établissement de santé (%),2021,False,Valeur nationale non présente; ne pas imputer
+eds_accouch_structure,Accouchements en établissement de santé (%),2022,False,Valeur nationale non présente; ne pas imputer
+eds_accouch_structure,Accouchements en établissement de santé (%),2023,True,Disponible dans export consolidé
+eds_contraception_toutes_methodes,Utilisation actuelle de toute méthode contraceptive chez les femmes 15-49 ans (%),2017,False,Valeur nationale non présente; ne pas imputer
+eds_contraception_toutes_methodes,Utilisation actuelle de toute méthode contraceptive chez les femmes 15-49 ans (%),2018,False,Valeur nationale non présente; ne pas imputer
+eds_contraception_toutes_methodes,Utilisation actuelle de toute méthode contraceptive chez les femmes 15-49 ans (%),2019,False,Valeur nationale non présente; ne pas imputer
+eds_contraception_toutes_methodes,Utilisation actuelle de toute méthode contraceptive chez les femmes 15-49 ans (%),2020,False,Valeur nationale non présente; ne pas imputer
+eds_contraception_toutes_methodes,Utilisation actuelle de toute méthode contraceptive chez les femmes 15-49 ans (%),2021,False,Valeur nationale non présente; ne pas imputer
+eds_contraception_toutes_methodes,Utilisation actuelle de toute méthode contraceptive chez les femmes 15-49 ans (%),2022,False,Valeur nationale non présente; ne pas imputer
+eds_contraception_toutes_methodes,Utilisation actuelle de toute méthode contraceptive chez les femmes 15-49 ans (%),2023,True,Disponible dans export consolidé
+eds_cpn4,Femmes ayant effectué 4 visites prénatales ou plus (%),2017,True,Disponible dans export consolidé
+eds_cpn4,Femmes ayant effectué 4 visites prénatales ou plus (%),2018,False,Valeur nationale non présente; ne pas imputer
+eds_cpn4,Femmes ayant effectué 4 visites prénatales ou plus (%),2019,True,Disponible dans export consolidé
+eds_cpn4,Femmes ayant effectué 4 visites prénatales ou plus (%),2020,False,Valeur nationale non présente; ne pas imputer
+eds_cpn4,Femmes ayant effectué 4 visites prénatales ou plus (%),2021,False,Valeur nationale non présente; ne pas imputer
+eds_cpn4,Femmes ayant effectué 4 visites prénatales ou plus (%),2022,False,Valeur nationale non présente; ne pas imputer
+eds_cpn4,Femmes ayant effectué 4 visites prénatales ou plus (%),2023,True,Disponible dans export consolidé
+eds_cpn_qualifie,Femmes ayant reçu des soins prénatals par un prestataire qualifié (%),2017,True,Disponible dans export consolidé
+eds_cpn_qualifie,Femmes ayant reçu des soins prénatals par un prestataire qualifié (%),2018,False,Valeur nationale non présente; ne pas imputer
+eds_cpn_qualifie,Femmes ayant reçu des soins prénatals par un prestataire qualifié (%),2019,True,Disponible dans export consolidé
+eds_cpn_qualifie,Femmes ayant reçu des soins prénatals par un prestataire qualifié (%),2020,False,Valeur nationale non présente; ne pas imputer
+eds_cpn_qualifie,Femmes ayant reçu des soins prénatals par un prestataire qualifié (%),2021,False,Valeur nationale non présente; ne pas imputer
+eds_cpn_qualifie,Femmes ayant reçu des soins prénatals par un prestataire qualifié (%),2022,False,Valeur nationale non présente; ne pas imputer
+eds_cpn_qualifie,Femmes ayant reçu des soins prénatals par un prestataire qualifié (%),2023,True,Disponible dans export consolidé
+eds_fertilite_total,Taux de fécondité total (enfants par femme),2017,False,Valeur nationale non présente; ne pas imputer
+eds_fertilite_total,Taux de fécondité total (enfants par femme),2018,False,Valeur nationale non présente; ne pas imputer
+eds_fertilite_total,Taux de fécondité total (enfants par femme),2019,False,Valeur nationale non présente; ne pas imputer
+eds_fertilite_total,Taux de fécondité total (enfants par femme),2020,False,Valeur nationale non présente; ne pas imputer
+eds_fertilite_total,Taux de fécondité total (enfants par femme),2021,False,Valeur nationale non présente; ne pas imputer
+eds_fertilite_total,Taux de fécondité total (enfants par femme),2022,False,Valeur nationale non présente; ne pas imputer
+eds_fertilite_total,Taux de fécondité total (enfants par femme),2023,True,Disponible dans export consolidé
+eds_mort10_infantile,"Quotient de mortalité infantile, 10 ans avant l'enquête (pour 1000)",2017,True,Disponible dans export consolidé
+eds_mort10_infantile,"Quotient de mortalité infantile, 10 ans avant l'enquête (pour 1000)",2018,False,Valeur nationale non présente; ne pas imputer
+eds_mort10_infantile,"Quotient de mortalité infantile, 10 ans avant l'enquête (pour 1000)",2019,False,Valeur nationale non présente; ne pas imputer
+eds_mort10_infantile,"Quotient de mortalité infantile, 10 ans avant l'enquête (pour 1000)",2020,False,Valeur nationale non présente; ne pas imputer
+eds_mort10_infantile,"Quotient de mortalité infantile, 10 ans avant l'enquête (pour 1000)",2021,False,Valeur nationale non présente; ne pas imputer
+eds_mort10_infantile,"Quotient de mortalité infantile, 10 ans avant l'enquête (pour 1000)",2022,False,Valeur nationale non présente; ne pas imputer
+eds_mort10_infantile,"Quotient de mortalité infantile, 10 ans avant l'enquête (pour 1000)",2023,False,Valeur nationale non présente; ne pas imputer
+eds_mort10_infanto_juvenile,"Quotient de mortalité infanto-juvénile, 10 ans avant l'enquête (pour 1000)",2017,True,Disponible dans export consolidé
+eds_mort10_infanto_juvenile,"Quotient de mortalité infanto-juvénile, 10 ans avant l'enquête (pour 1000)",2018,False,Valeur nationale non présente; ne pas imputer
+eds_mort10_infanto_juvenile,"Quotient de mortalité infanto-juvénile, 10 ans avant l'enquête (pour 1000)",2019,False,Valeur nationale non présente; ne pas imputer
+eds_mort10_infanto_juvenile,"Quotient de mortalité infanto-juvénile, 10 ans avant l'enquête (pour 1000)",2020,False,Valeur nationale non présente; ne pas imputer
+eds_mort10_infanto_juvenile,"Quotient de mortalité infanto-juvénile, 10 ans avant l'enquête (pour 1000)",2021,False,Valeur nationale non présente; ne pas imputer
+eds_mort10_infanto_juvenile,"Quotient de mortalité infanto-juvénile, 10 ans avant l'enquête (pour 1000)",2022,False,Valeur nationale non présente; ne pas imputer
+eds_mort10_infanto_juvenile,"Quotient de mortalité infanto-juvénile, 10 ans avant l'enquête (pour 1000)",2023,False,Valeur nationale non présente; ne pas imputer
+eds_mort10_juvenile,"Quotient de mortalité juvénile, 10 ans avant l'enquête (pour 1000)",2017,True,Disponible dans export consolidé
+eds_mort10_juvenile,"Quotient de mortalité juvénile, 10 ans avant l'enquête (pour 1000)",2018,False,Valeur nationale non présente; ne pas imputer
+eds_mort10_juvenile,"Quotient de mortalité juvénile, 10 ans avant l'enquête (pour 1000)",2019,False,Valeur nationale non présente; ne pas imputer
+eds_mort10_juvenile,"Quotient de mortalité juvénile, 10 ans avant l'enquête (pour 1000)",2020,False,Valeur nationale non présente; ne pas imputer
+eds_mort10_juvenile,"Quotient de mortalité juvénile, 10 ans avant l'enquête (pour 1000)",2021,False,Valeur nationale non présente; ne pas imputer
+eds_mort10_juvenile,"Quotient de mortalité juvénile, 10 ans avant l'enquête (pour 1000)",2022,False,Valeur nationale non présente; ne pas imputer
+eds_mort10_juvenile,"Quotient de mortalité juvénile, 10 ans avant l'enquête (pour 1000)",2023,False,Valeur nationale non présente; ne pas imputer
+eds_mort10_neonatale,"Quotient de mortalité néonatale, 10 ans avant l'enquête (pour 1000)",2017,True,Disponible dans export consolidé
+eds_mort10_neonatale,"Quotient de mortalité néonatale, 10 ans avant l'enquête (pour 1000)",2018,False,Valeur nationale non présente; ne pas imputer
+eds_mort10_neonatale,"Quotient de mortalité néonatale, 10 ans avant l'enquête (pour 1000)",2019,False,Valeur nationale non présente; ne pas imputer
+eds_mort10_neonatale,"Quotient de mortalité néonatale, 10 ans avant l'enquête (pour 1000)",2020,False,Valeur nationale non présente; ne pas imputer
+eds_mort10_neonatale,"Quotient de mortalité néonatale, 10 ans avant l'enquête (pour 1000)",2021,False,Valeur nationale non présente; ne pas imputer
+eds_mort10_neonatale,"Quotient de mortalité néonatale, 10 ans avant l'enquête (pour 1000)",2022,False,Valeur nationale non présente; ne pas imputer
+eds_mort10_neonatale,"Quotient de mortalité néonatale, 10 ans avant l'enquête (pour 1000)",2023,False,Valeur nationale non présente; ne pas imputer
+eds_mort10_post_neonatale,"Quotient de mortalité post-néonatale, 10 ans avant l'enquête (pour 1000)",2017,True,Disponible dans export consolidé
+eds_mort10_post_neonatale,"Quotient de mortalité post-néonatale, 10 ans avant l'enquête (pour 1000)",2018,False,Valeur nationale non présente; ne pas imputer
+eds_mort10_post_neonatale,"Quotient de mortalité post-néonatale, 10 ans avant l'enquête (pour 1000)",2019,False,Valeur nationale non présente; ne pas imputer
+eds_mort10_post_neonatale,"Quotient de mortalité post-néonatale, 10 ans avant l'enquête (pour 1000)",2020,False,Valeur nationale non présente; ne pas imputer
+eds_mort10_post_neonatale,"Quotient de mortalité post-néonatale, 10 ans avant l'enquête (pour 1000)",2021,False,Valeur nationale non présente; ne pas imputer
+eds_mort10_post_neonatale,"Quotient de mortalité post-néonatale, 10 ans avant l'enquête (pour 1000)",2022,False,Valeur nationale non présente; ne pas imputer
+eds_mort10_post_neonatale,"Quotient de mortalité post-néonatale, 10 ans avant l'enquête (pour 1000)",2023,False,Valeur nationale non présente; ne pas imputer
+eds_mort_infantile,Quotient de mortalité infantile (pour 1000),2017,False,Valeur nationale non présente; ne pas imputer
+eds_mort_infantile,Quotient de mortalité infantile (pour 1000),2018,True,Disponible dans export consolidé
+eds_mort_infantile,Quotient de mortalité infantile (pour 1000),2019,True,Disponible dans export consolidé
+eds_mort_infantile,Quotient de mortalité infantile (pour 1000),2020,False,Valeur nationale non présente; ne pas imputer
+eds_mort_infantile,Quotient de mortalité infantile (pour 1000),2021,False,Valeur nationale non présente; ne pas imputer
+eds_mort_infantile,Quotient de mortalité infantile (pour 1000),2022,False,Valeur nationale non présente; ne pas imputer
+eds_mort_infantile,Quotient de mortalité infantile (pour 1000),2023,True,Disponible dans export consolidé
+eds_mort_infanto_juvenile,Quotient de mortalité infanto-juvénile (pour 1000),2017,False,Valeur nationale non présente; ne pas imputer
+eds_mort_infanto_juvenile,Quotient de mortalité infanto-juvénile (pour 1000),2018,True,Disponible dans export consolidé
+eds_mort_infanto_juvenile,Quotient de mortalité infanto-juvénile (pour 1000),2019,True,Disponible dans export consolidé
+eds_mort_infanto_juvenile,Quotient de mortalité infanto-juvénile (pour 1000),2020,False,Valeur nationale non présente; ne pas imputer
+eds_mort_infanto_juvenile,Quotient de mortalité infanto-juvénile (pour 1000),2021,False,Valeur nationale non présente; ne pas imputer
+eds_mort_infanto_juvenile,Quotient de mortalité infanto-juvénile (pour 1000),2022,False,Valeur nationale non présente; ne pas imputer
+eds_mort_infanto_juvenile,Quotient de mortalité infanto-juvénile (pour 1000),2023,True,Disponible dans export consolidé
+eds_mort_juvenile,Quotient de mortalité juvénile (pour 1000),2017,False,Valeur nationale non présente; ne pas imputer
+eds_mort_juvenile,Quotient de mortalité juvénile (pour 1000),2018,True,Disponible dans export consolidé
+eds_mort_juvenile,Quotient de mortalité juvénile (pour 1000),2019,True,Disponible dans export consolidé
+eds_mort_juvenile,Quotient de mortalité juvénile (pour 1000),2020,False,Valeur nationale non présente; ne pas imputer
+eds_mort_juvenile,Quotient de mortalité juvénile (pour 1000),2021,False,Valeur nationale non présente; ne pas imputer
+eds_mort_juvenile,Quotient de mortalité juvénile (pour 1000),2022,False,Valeur nationale non présente; ne pas imputer
+eds_mort_juvenile,Quotient de mortalité juvénile (pour 1000),2023,True,Disponible dans export consolidé
+eds_mort_neonatale,Quotient de mortalité néonatale (pour 1000),2017,False,Valeur nationale non présente; ne pas imputer
+eds_mort_neonatale,Quotient de mortalité néonatale (pour 1000),2018,True,Disponible dans export consolidé
+eds_mort_neonatale,Quotient de mortalité néonatale (pour 1000),2019,True,Disponible dans export consolidé
+eds_mort_neonatale,Quotient de mortalité néonatale (pour 1000),2020,False,Valeur nationale non présente; ne pas imputer
+eds_mort_neonatale,Quotient de mortalité néonatale (pour 1000),2021,False,Valeur nationale non présente; ne pas imputer
+eds_mort_neonatale,Quotient de mortalité néonatale (pour 1000),2022,False,Valeur nationale non présente; ne pas imputer
+eds_mort_neonatale,Quotient de mortalité néonatale (pour 1000),2023,True,Disponible dans export consolidé
+eds_mort_post_neonatale,Quotient de mortalité post-néonatale (pour 1000),2017,False,Valeur nationale non présente; ne pas imputer
+eds_mort_post_neonatale,Quotient de mortalité post-néonatale (pour 1000),2018,True,Disponible dans export consolidé
+eds_mort_post_neonatale,Quotient de mortalité post-néonatale (pour 1000),2019,True,Disponible dans export consolidé
+eds_mort_post_neonatale,Quotient de mortalité post-néonatale (pour 1000),2020,False,Valeur nationale non présente; ne pas imputer
+eds_mort_post_neonatale,Quotient de mortalité post-néonatale (pour 1000),2021,False,Valeur nationale non présente; ne pas imputer
+eds_mort_post_neonatale,Quotient de mortalité post-néonatale (pour 1000),2022,False,Valeur nationale non présente; ne pas imputer
+eds_mort_post_neonatale,Quotient de mortalité post-néonatale (pour 1000),2023,True,Disponible dans export consolidé
+eds_postnatal_2j,Femmes ayant reçu des soins postnatals dans les 2 jours (%),2017,False,Valeur nationale non présente; ne pas imputer
+eds_postnatal_2j,Femmes ayant reçu des soins postnatals dans les 2 jours (%),2018,False,Valeur nationale non présente; ne pas imputer
+eds_postnatal_2j,Femmes ayant reçu des soins postnatals dans les 2 jours (%),2019,True,Disponible dans export consolidé
+eds_postnatal_2j,Femmes ayant reçu des soins postnatals dans les 2 jours (%),2020,False,Valeur nationale non présente; ne pas imputer
+eds_postnatal_2j,Femmes ayant reçu des soins postnatals dans les 2 jours (%),2021,False,Valeur nationale non présente; ne pas imputer
+eds_postnatal_2j,Femmes ayant reçu des soins postnatals dans les 2 jours (%),2022,False,Valeur nationale non présente; ne pas imputer
+eds_postnatal_2j,Femmes ayant reçu des soins postnatals dans les 2 jours (%),2023,True,Disponible dans export consolidé
+eds_vac_aucun,Enfants 12-23 mois n'ayant reçu aucun vaccin (%),2017,True,Disponible dans export consolidé
+eds_vac_aucun,Enfants 12-23 mois n'ayant reçu aucun vaccin (%),2018,False,Valeur nationale non présente; ne pas imputer
+eds_vac_aucun,Enfants 12-23 mois n'ayant reçu aucun vaccin (%),2019,False,Valeur nationale non présente; ne pas imputer
+eds_vac_aucun,Enfants 12-23 mois n'ayant reçu aucun vaccin (%),2020,False,Valeur nationale non présente; ne pas imputer
+eds_vac_aucun,Enfants 12-23 mois n'ayant reçu aucun vaccin (%),2021,False,Valeur nationale non présente; ne pas imputer
+eds_vac_aucun,Enfants 12-23 mois n'ayant reçu aucun vaccin (%),2022,False,Valeur nationale non présente; ne pas imputer
+eds_vac_aucun,Enfants 12-23 mois n'ayant reçu aucun vaccin (%),2023,True,Disponible dans export consolidé
+eds_vac_bcg,Enfants 12-23 mois vaccinés BCG (%),2017,True,Disponible dans export consolidé
+eds_vac_bcg,Enfants 12-23 mois vaccinés BCG (%),2018,False,Valeur nationale non présente; ne pas imputer
+eds_vac_bcg,Enfants 12-23 mois vaccinés BCG (%),2019,True,Disponible dans export consolidé
+eds_vac_bcg,Enfants 12-23 mois vaccinés BCG (%),2020,False,Valeur nationale non présente; ne pas imputer
+eds_vac_bcg,Enfants 12-23 mois vaccinés BCG (%),2021,False,Valeur nationale non présente; ne pas imputer
+eds_vac_bcg,Enfants 12-23 mois vaccinés BCG (%),2022,False,Valeur nationale non présente; ne pas imputer
+eds_vac_bcg,Enfants 12-23 mois vaccinés BCG (%),2023,True,Disponible dans export consolidé
+eds_vac_complet_base,Enfants 12-23 mois ayant reçu tous les antigènes de base (%),2017,False,Valeur nationale non présente; ne pas imputer
+eds_vac_complet_base,Enfants 12-23 mois ayant reçu tous les antigènes de base (%),2018,False,Valeur nationale non présente; ne pas imputer
+eds_vac_complet_base,Enfants 12-23 mois ayant reçu tous les antigènes de base (%),2019,True,Disponible dans export consolidé
+eds_vac_complet_base,Enfants 12-23 mois ayant reçu tous les antigènes de base (%),2020,False,Valeur nationale non présente; ne pas imputer
+eds_vac_complet_base,Enfants 12-23 mois ayant reçu tous les antigènes de base (%),2021,False,Valeur nationale non présente; ne pas imputer
+eds_vac_complet_base,Enfants 12-23 mois ayant reçu tous les antigènes de base (%),2022,False,Valeur nationale non présente; ne pas imputer
+eds_vac_complet_base,Enfants 12-23 mois ayant reçu tous les antigènes de base (%),2023,True,Disponible dans export consolidé
+eds_vac_complet_calendrier,Enfants 12-23 mois complètement vaccinés selon le calendrier national (%),2017,False,Valeur nationale non présente; ne pas imputer
+eds_vac_complet_calendrier,Enfants 12-23 mois complètement vaccinés selon le calendrier national (%),2018,False,Valeur nationale non présente; ne pas imputer
+eds_vac_complet_calendrier,Enfants 12-23 mois complètement vaccinés selon le calendrier national (%),2019,True,Disponible dans export consolidé
+eds_vac_complet_calendrier,Enfants 12-23 mois complètement vaccinés selon le calendrier national (%),2020,False,Valeur nationale non présente; ne pas imputer
+eds_vac_complet_calendrier,Enfants 12-23 mois complètement vaccinés selon le calendrier national (%),2021,False,Valeur nationale non présente; ne pas imputer
+eds_vac_complet_calendrier,Enfants 12-23 mois complètement vaccinés selon le calendrier national (%),2022,False,Valeur nationale non présente; ne pas imputer
+eds_vac_complet_calendrier,Enfants 12-23 mois complètement vaccinés selon le calendrier national (%),2023,True,Disponible dans export consolidé
+eds_vac_dtc3,Enfants 12-23 mois ayant reçu DTC-HepB-Hib 3 (%),2017,True,Disponible dans export consolidé
+eds_vac_dtc3,Enfants 12-23 mois ayant reçu DTC-HepB-Hib 3 (%),2018,False,Valeur nationale non présente; ne pas imputer
+eds_vac_dtc3,Enfants 12-23 mois ayant reçu DTC-HepB-Hib 3 (%),2019,True,Disponible dans export consolidé
+eds_vac_dtc3,Enfants 12-23 mois ayant reçu DTC-HepB-Hib 3 (%),2020,False,Valeur nationale non présente; ne pas imputer
+eds_vac_dtc3,Enfants 12-23 mois ayant reçu DTC-HepB-Hib 3 (%),2021,False,Valeur nationale non présente; ne pas imputer
+eds_vac_dtc3,Enfants 12-23 mois ayant reçu DTC-HepB-Hib 3 (%),2022,False,Valeur nationale non présente; ne pas imputer
+eds_vac_dtc3,Enfants 12-23 mois ayant reçu DTC-HepB-Hib 3 (%),2023,True,Disponible dans export consolidé
+eds_vac_rougeole,Enfants 12-23 mois vaccinés contre la rougeole (%),2017,True,Disponible dans export consolidé
+eds_vac_rougeole,Enfants 12-23 mois vaccinés contre la rougeole (%),2018,False,Valeur nationale non présente; ne pas imputer
+eds_vac_rougeole,Enfants 12-23 mois vaccinés contre la rougeole (%),2019,True,Disponible dans export consolidé
+eds_vac_rougeole,Enfants 12-23 mois vaccinés contre la rougeole (%),2020,False,Valeur nationale non présente; ne pas imputer
+eds_vac_rougeole,Enfants 12-23 mois vaccinés contre la rougeole (%),2021,False,Valeur nationale non présente; ne pas imputer
+eds_vac_rougeole,Enfants 12-23 mois vaccinés contre la rougeole (%),2022,False,Valeur nationale non présente; ne pas imputer
+eds_vac_rougeole,Enfants 12-23 mois vaccinés contre la rougeole (%),2023,True,Disponible dans export consolidé
+life-expectancy,"Espérance de vie (OWID, ans)",2017,True,Disponible dans export consolidé
+life-expectancy,"Espérance de vie (OWID, ans)",2018,True,Disponible dans export consolidé
+life-expectancy,"Espérance de vie (OWID, ans)",2019,True,Disponible dans export consolidé
+life-expectancy,"Espérance de vie (OWID, ans)",2020,True,Disponible dans export consolidé
+life-expectancy,"Espérance de vie (OWID, ans)",2021,True,Disponible dans export consolidé
+life-expectancy,"Espérance de vie (OWID, ans)",2022,True,Disponible dans export consolidé
+life-expectancy,"Espérance de vie (OWID, ans)",2023,True,Disponible dans export consolidé
+maternal-mortality,"Mortalité maternelle (OWID, pour 100 000)",2017,True,Disponible dans export consolidé
+maternal-mortality,"Mortalité maternelle (OWID, pour 100 000)",2018,True,Disponible dans export consolidé
+maternal-mortality,"Mortalité maternelle (OWID, pour 100 000)",2019,True,Disponible dans export consolidé
+maternal-mortality,"Mortalité maternelle (OWID, pour 100 000)",2020,True,Disponible dans export consolidé
+maternal-mortality,"Mortalité maternelle (OWID, pour 100 000)",2021,False,Valeur nationale non présente; ne pas imputer
+maternal-mortality,"Mortalité maternelle (OWID, pour 100 000)",2022,False,Valeur nationale non présente; ne pas imputer
+maternal-mortality,"Mortalité maternelle (OWID, pour 100 000)",2023,False,Valeur nationale non présente; ne pas imputer
+msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),2017,True,Disponible dans export consolidé
+msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),2018,True,Disponible dans export consolidé
+msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),2019,True,Disponible dans export consolidé
+msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),2020,True,Disponible dans export consolidé
+msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),2021,True,Disponible dans export consolidé
+msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),2022,False,Valeur nationale non présente; ne pas imputer
+msas_accouch_qualifie,Accouchements effectués par un personnel qualifié (nombre),2023,False,Valeur nationale non présente; ne pas imputer
+msas_accouch_qualifie_pct,Accouchements assistés par du personnel qualifié rapportés aux naissances attendues (%) [dérivé MSAS],2017,True,Disponible dans export consolidé
+msas_accouch_qualifie_pct,Accouchements assistés par du personnel qualifié rapportés aux naissances attendues (%) [dérivé MSAS],2018,True,Disponible dans export consolidé
+msas_accouch_qualifie_pct,Accouchements assistés par du personnel qualifié rapportés aux naissances attendues (%) [dérivé MSAS],2019,True,Disponible dans export consolidé
+msas_accouch_qualifie_pct,Accouchements assistés par du personnel qualifié rapportés aux naissances attendues (%) [dérivé MSAS],2020,True,Disponible dans export consolidé
+msas_accouch_qualifie_pct,Accouchements assistés par du personnel qualifié rapportés aux naissances attendues (%) [dérivé MSAS],2021,True,Disponible dans export consolidé
+msas_accouch_qualifie_pct,Accouchements assistés par du personnel qualifié rapportés aux naissances attendues (%) [dérivé MSAS],2022,False,Valeur nationale non présente; ne pas imputer
+msas_accouch_qualifie_pct,Accouchements assistés par du personnel qualifié rapportés aux naissances attendues (%) [dérivé MSAS],2023,False,Valeur nationale non présente; ne pas imputer
+msas_accouch_structure,Accouchements dans une structure de santé (nombre),2017,True,Disponible dans export consolidé
+msas_accouch_structure,Accouchements dans une structure de santé (nombre),2018,True,Disponible dans export consolidé
+msas_accouch_structure,Accouchements dans une structure de santé (nombre),2019,True,Disponible dans export consolidé
+msas_accouch_structure,Accouchements dans une structure de santé (nombre),2020,True,Disponible dans export consolidé
+msas_accouch_structure,Accouchements dans une structure de santé (nombre),2021,True,Disponible dans export consolidé
+msas_accouch_structure,Accouchements dans une structure de santé (nombre),2022,False,Valeur nationale non présente; ne pas imputer
+msas_accouch_structure,Accouchements dans une structure de santé (nombre),2023,False,Valeur nationale non présente; ne pas imputer
+msas_accouch_structure_pct,Accouchements en structure de santé rapportés aux naissances attendues (%) [dérivé MSAS],2017,True,Disponible dans export consolidé
+msas_accouch_structure_pct,Accouchements en structure de santé rapportés aux naissances attendues (%) [dérivé MSAS],2018,True,Disponible dans export consolidé
+msas_accouch_structure_pct,Accouchements en structure de santé rapportés aux naissances attendues (%) [dérivé MSAS],2019,True,Disponible dans export consolidé
+msas_accouch_structure_pct,Accouchements en structure de santé rapportés aux naissances attendues (%) [dérivé MSAS],2020,True,Disponible dans export consolidé
+msas_accouch_structure_pct,Accouchements en structure de santé rapportés aux naissances attendues (%) [dérivé MSAS],2021,True,Disponible dans export consolidé
+msas_accouch_structure_pct,Accouchements en structure de santé rapportés aux naissances attendues (%) [dérivé MSAS],2022,False,Valeur nationale non présente; ne pas imputer
+msas_accouch_structure_pct,Accouchements en structure de santé rapportés aux naissances attendues (%) [dérivé MSAS],2023,False,Valeur nationale non présente; ne pas imputer
+msas_couv_bcg,"Couverture vaccinale BCG, 0-11 mois (%)",2017,True,Disponible dans export consolidé
+msas_couv_bcg,"Couverture vaccinale BCG, 0-11 mois (%)",2018,True,Disponible dans export consolidé
+msas_couv_bcg,"Couverture vaccinale BCG, 0-11 mois (%)",2019,True,Disponible dans export consolidé
+msas_couv_bcg,"Couverture vaccinale BCG, 0-11 mois (%)",2020,True,Disponible dans export consolidé
+msas_couv_bcg,"Couverture vaccinale BCG, 0-11 mois (%)",2021,True,Disponible dans export consolidé
+msas_couv_bcg,"Couverture vaccinale BCG, 0-11 mois (%)",2022,False,Valeur nationale non présente; ne pas imputer
+msas_couv_bcg,"Couverture vaccinale BCG, 0-11 mois (%)",2023,False,Valeur nationale non présente; ne pas imputer
+msas_couv_complete,"Couverture vaccinale complète, 0-11 mois (%)",2017,False,Valeur nationale non présente; ne pas imputer
+msas_couv_complete,"Couverture vaccinale complète, 0-11 mois (%)",2018,False,Valeur nationale non présente; ne pas imputer
+msas_couv_complete,"Couverture vaccinale complète, 0-11 mois (%)",2019,True,Disponible dans export consolidé
+msas_couv_complete,"Couverture vaccinale complète, 0-11 mois (%)",2020,True,Disponible dans export consolidé
+msas_couv_complete,"Couverture vaccinale complète, 0-11 mois (%)",2021,True,Disponible dans export consolidé
+msas_couv_complete,"Couverture vaccinale complète, 0-11 mois (%)",2022,False,Valeur nationale non présente; ne pas imputer
+msas_couv_complete,"Couverture vaccinale complète, 0-11 mois (%)",2023,False,Valeur nationale non présente; ne pas imputer
+msas_couv_dtc3,"Couverture vaccinale DTC-HepB-Hib 3, 0-11 mois (%)",2017,True,Disponible dans export consolidé
+msas_couv_dtc3,"Couverture vaccinale DTC-HepB-Hib 3, 0-11 mois (%)",2018,True,Disponible dans export consolidé
+msas_couv_dtc3,"Couverture vaccinale DTC-HepB-Hib 3, 0-11 mois (%)",2019,True,Disponible dans export consolidé
+msas_couv_dtc3,"Couverture vaccinale DTC-HepB-Hib 3, 0-11 mois (%)",2020,True,Disponible dans export consolidé
+msas_couv_dtc3,"Couverture vaccinale DTC-HepB-Hib 3, 0-11 mois (%)",2021,True,Disponible dans export consolidé
+msas_couv_dtc3,"Couverture vaccinale DTC-HepB-Hib 3, 0-11 mois (%)",2022,False,Valeur nationale non présente; ne pas imputer
+msas_couv_dtc3,"Couverture vaccinale DTC-HepB-Hib 3, 0-11 mois (%)",2023,False,Valeur nationale non présente; ne pas imputer
+msas_couv_hepb24h,Couverture vaccinale HepB0/24 h (%),2017,True,Disponible dans export consolidé
+msas_couv_hepb24h,Couverture vaccinale HepB0/24 h (%),2018,True,Disponible dans export consolidé
+msas_couv_hepb24h,Couverture vaccinale HepB0/24 h (%),2019,True,Disponible dans export consolidé
+msas_couv_hepb24h,Couverture vaccinale HepB0/24 h (%),2020,False,Valeur nationale non présente; ne pas imputer
+msas_couv_hepb24h,Couverture vaccinale HepB0/24 h (%),2021,False,Valeur nationale non présente; ne pas imputer
+msas_couv_hepb24h,Couverture vaccinale HepB0/24 h (%),2022,False,Valeur nationale non présente; ne pas imputer
+msas_couv_hepb24h,Couverture vaccinale HepB0/24 h (%),2023,False,Valeur nationale non présente; ne pas imputer
+msas_couv_penta1,Couverture vaccinale Penta-1 (%),2017,True,Disponible dans export consolidé
+msas_couv_penta1,Couverture vaccinale Penta-1 (%),2018,True,Disponible dans export consolidé
+msas_couv_penta1,Couverture vaccinale Penta-1 (%),2019,True,Disponible dans export consolidé
+msas_couv_penta1,Couverture vaccinale Penta-1 (%),2020,False,Valeur nationale non présente; ne pas imputer
+msas_couv_penta1,Couverture vaccinale Penta-1 (%),2021,False,Valeur nationale non présente; ne pas imputer
+msas_couv_penta1,Couverture vaccinale Penta-1 (%),2022,False,Valeur nationale non présente; ne pas imputer
+msas_couv_penta1,Couverture vaccinale Penta-1 (%),2023,False,Valeur nationale non présente; ne pas imputer
+msas_couv_rougeole,"Couverture vaccinale rougeole-rubéole 1, 0-11 mois (%)",2017,True,Disponible dans export consolidé
+msas_couv_rougeole,"Couverture vaccinale rougeole-rubéole 1, 0-11 mois (%)",2018,True,Disponible dans export consolidé
+msas_couv_rougeole,"Couverture vaccinale rougeole-rubéole 1, 0-11 mois (%)",2019,True,Disponible dans export consolidé
+msas_couv_rougeole,"Couverture vaccinale rougeole-rubéole 1, 0-11 mois (%)",2020,True,Disponible dans export consolidé
+msas_couv_rougeole,"Couverture vaccinale rougeole-rubéole 1, 0-11 mois (%)",2021,True,Disponible dans export consolidé
+msas_couv_rougeole,"Couverture vaccinale rougeole-rubéole 1, 0-11 mois (%)",2022,False,Valeur nationale non présente; ne pas imputer
+msas_couv_rougeole,"Couverture vaccinale rougeole-rubéole 1, 0-11 mois (%)",2023,False,Valeur nationale non présente; ne pas imputer
+msas_couv_rr2,Couverture vaccinale RR-2 (%),2017,True,Disponible dans export consolidé
+msas_couv_rr2,Couverture vaccinale RR-2 (%),2018,True,Disponible dans export consolidé
+msas_couv_rr2,Couverture vaccinale RR-2 (%),2019,True,Disponible dans export consolidé
+msas_couv_rr2,Couverture vaccinale RR-2 (%),2020,False,Valeur nationale non présente; ne pas imputer
+msas_couv_rr2,Couverture vaccinale RR-2 (%),2021,False,Valeur nationale non présente; ne pas imputer
+msas_couv_rr2,Couverture vaccinale RR-2 (%),2022,False,Valeur nationale non présente; ne pas imputer
+msas_couv_rr2,Couverture vaccinale RR-2 (%),2023,False,Valeur nationale non présente; ne pas imputer
+msas_couv_vaa,Couverture vaccinale VAA (%),2017,True,Disponible dans export consolidé
+msas_couv_vaa,Couverture vaccinale VAA (%),2018,True,Disponible dans export consolidé
+msas_couv_vaa,Couverture vaccinale VAA (%),2019,True,Disponible dans export consolidé
+msas_couv_vaa,Couverture vaccinale VAA (%),2020,False,Valeur nationale non présente; ne pas imputer
+msas_couv_vaa,Couverture vaccinale VAA (%),2021,False,Valeur nationale non présente; ne pas imputer
+msas_couv_vaa,Couverture vaccinale VAA (%),2022,False,Valeur nationale non présente; ne pas imputer
+msas_couv_vaa,Couverture vaccinale VAA (%),2023,False,Valeur nationale non présente; ne pas imputer
+msas_couv_vph1,Couverture vaccinale VPH-1 (%),2017,False,Valeur nationale non présente; ne pas imputer
+msas_couv_vph1,Couverture vaccinale VPH-1 (%),2018,False,Valeur nationale non présente; ne pas imputer
+msas_couv_vph1,Couverture vaccinale VPH-1 (%),2019,True,Disponible dans export consolidé
+msas_couv_vph1,Couverture vaccinale VPH-1 (%),2020,False,Valeur nationale non présente; ne pas imputer
+msas_couv_vph1,Couverture vaccinale VPH-1 (%),2021,False,Valeur nationale non présente; ne pas imputer
+msas_couv_vph1,Couverture vaccinale VPH-1 (%),2022,False,Valeur nationale non présente; ne pas imputer
+msas_couv_vph1,Couverture vaccinale VPH-1 (%),2023,False,Valeur nationale non présente; ne pas imputer
+msas_couv_vph2,Couverture vaccinale VPH-2 (%),2017,False,Valeur nationale non présente; ne pas imputer
+msas_couv_vph2,Couverture vaccinale VPH-2 (%),2018,False,Valeur nationale non présente; ne pas imputer
+msas_couv_vph2,Couverture vaccinale VPH-2 (%),2019,True,Disponible dans export consolidé
+msas_couv_vph2,Couverture vaccinale VPH-2 (%),2020,False,Valeur nationale non présente; ne pas imputer
+msas_couv_vph2,Couverture vaccinale VPH-2 (%),2021,False,Valeur nationale non présente; ne pas imputer
+msas_couv_vph2,Couverture vaccinale VPH-2 (%),2022,False,Valeur nationale non présente; ne pas imputer
+msas_couv_vph2,Couverture vaccinale VPH-2 (%),2023,False,Valeur nationale non présente; ne pas imputer
+msas_cpn1,CPN1 (nombre de consultations),2017,True,Disponible dans export consolidé
+msas_cpn1,CPN1 (nombre de consultations),2018,True,Disponible dans export consolidé
+msas_cpn1,CPN1 (nombre de consultations),2019,True,Disponible dans export consolidé
+msas_cpn1,CPN1 (nombre de consultations),2020,True,Disponible dans export consolidé
+msas_cpn1,CPN1 (nombre de consultations),2021,True,Disponible dans export consolidé
+msas_cpn1,CPN1 (nombre de consultations),2022,False,Valeur nationale non présente; ne pas imputer
+msas_cpn1,CPN1 (nombre de consultations),2023,False,Valeur nationale non présente; ne pas imputer
+msas_cpn2,CPN2 (nombre de consultations),2017,True,Disponible dans export consolidé
+msas_cpn2,CPN2 (nombre de consultations),2018,True,Disponible dans export consolidé
+msas_cpn2,CPN2 (nombre de consultations),2019,True,Disponible dans export consolidé
+msas_cpn2,CPN2 (nombre de consultations),2020,True,Disponible dans export consolidé
+msas_cpn2,CPN2 (nombre de consultations),2021,True,Disponible dans export consolidé
+msas_cpn2,CPN2 (nombre de consultations),2022,False,Valeur nationale non présente; ne pas imputer
+msas_cpn2,CPN2 (nombre de consultations),2023,False,Valeur nationale non présente; ne pas imputer
+msas_cpn3,CPN3 (nombre de consultations),2017,True,Disponible dans export consolidé
+msas_cpn3,CPN3 (nombre de consultations),2018,True,Disponible dans export consolidé
+msas_cpn3,CPN3 (nombre de consultations),2019,True,Disponible dans export consolidé
+msas_cpn3,CPN3 (nombre de consultations),2020,True,Disponible dans export consolidé
+msas_cpn3,CPN3 (nombre de consultations),2021,True,Disponible dans export consolidé
+msas_cpn3,CPN3 (nombre de consultations),2022,False,Valeur nationale non présente; ne pas imputer
+msas_cpn3,CPN3 (nombre de consultations),2023,False,Valeur nationale non présente; ne pas imputer
+msas_cpn4,CPN4 (nombre de consultations),2017,True,Disponible dans export consolidé
+msas_cpn4,CPN4 (nombre de consultations),2018,True,Disponible dans export consolidé
+msas_cpn4,CPN4 (nombre de consultations),2019,True,Disponible dans export consolidé
+msas_cpn4,CPN4 (nombre de consultations),2020,True,Disponible dans export consolidé
+msas_cpn4,CPN4 (nombre de consultations),2021,True,Disponible dans export consolidé
+msas_cpn4,CPN4 (nombre de consultations),2022,False,Valeur nationale non présente; ne pas imputer
+msas_cpn4,CPN4 (nombre de consultations),2023,False,Valeur nationale non présente; ne pas imputer
+msas_cpn4_complet,Femmes enceintes ayant effectué complètement 4 CPN (nombre),2017,True,Disponible dans export consolidé
+msas_cpn4_complet,Femmes enceintes ayant effectué complètement 4 CPN (nombre),2018,False,Valeur nationale non présente; ne pas imputer
+msas_cpn4_complet,Femmes enceintes ayant effectué complètement 4 CPN (nombre),2019,True,Disponible dans export consolidé
+msas_cpn4_complet,Femmes enceintes ayant effectué complètement 4 CPN (nombre),2020,True,Disponible dans export consolidé
+msas_cpn4_complet,Femmes enceintes ayant effectué complètement 4 CPN (nombre),2021,True,Disponible dans export consolidé
+msas_cpn4_complet,Femmes enceintes ayant effectué complètement 4 CPN (nombre),2022,False,Valeur nationale non présente; ne pas imputer
+msas_cpn4_complet,Femmes enceintes ayant effectué complètement 4 CPN (nombre),2023,False,Valeur nationale non présente; ne pas imputer
+msas_cpn4_normes,Femmes ayant effectué 4 CPN selon les normes (nombre),2017,True,Disponible dans export consolidé
+msas_cpn4_normes,Femmes ayant effectué 4 CPN selon les normes (nombre),2018,True,Disponible dans export consolidé
+msas_cpn4_normes,Femmes ayant effectué 4 CPN selon les normes (nombre),2019,True,Disponible dans export consolidé
+msas_cpn4_normes,Femmes ayant effectué 4 CPN selon les normes (nombre),2020,True,Disponible dans export consolidé
+msas_cpn4_normes,Femmes ayant effectué 4 CPN selon les normes (nombre),2021,True,Disponible dans export consolidé
+msas_cpn4_normes,Femmes ayant effectué 4 CPN selon les normes (nombre),2022,False,Valeur nationale non présente; ne pas imputer
+msas_cpn4_normes,Femmes ayant effectué 4 CPN selon les normes (nombre),2023,False,Valeur nationale non présente; ne pas imputer
+msas_cpn4_normes_pct,"Femmes ayant effectué 4 CPN selon les normes, rapportées aux naissances attendues (%) [dérivé MSAS]",2017,True,Disponible dans export consolidé
+msas_cpn4_normes_pct,"Femmes ayant effectué 4 CPN selon les normes, rapportées aux naissances attendues (%) [dérivé MSAS]",2018,True,Disponible dans export consolidé
+msas_cpn4_normes_pct,"Femmes ayant effectué 4 CPN selon les normes, rapportées aux naissances attendues (%) [dérivé MSAS]",2019,True,Disponible dans export consolidé
+msas_cpn4_normes_pct,"Femmes ayant effectué 4 CPN selon les normes, rapportées aux naissances attendues (%) [dérivé MSAS]",2020,True,Disponible dans export consolidé
+msas_cpn4_normes_pct,"Femmes ayant effectué 4 CPN selon les normes, rapportées aux naissances attendues (%) [dérivé MSAS]",2021,True,Disponible dans export consolidé
+msas_cpn4_normes_pct,"Femmes ayant effectué 4 CPN selon les normes, rapportées aux naissances attendues (%) [dérivé MSAS]",2022,False,Valeur nationale non présente; ne pas imputer
+msas_cpn4_normes_pct,"Femmes ayant effectué 4 CPN selon les normes, rapportées aux naissances attendues (%) [dérivé MSAS]",2023,False,Valeur nationale non présente; ne pas imputer
+msas_cpn_contact_pct,Premier contact en CPN rapporté aux naissances attendues (%) [dérivé MSAS],2017,True,Disponible dans export consolidé
+msas_cpn_contact_pct,Premier contact en CPN rapporté aux naissances attendues (%) [dérivé MSAS],2018,True,Disponible dans export consolidé
+msas_cpn_contact_pct,Premier contact en CPN rapporté aux naissances attendues (%) [dérivé MSAS],2019,True,Disponible dans export consolidé
+msas_cpn_contact_pct,Premier contact en CPN rapporté aux naissances attendues (%) [dérivé MSAS],2020,True,Disponible dans export consolidé
+msas_cpn_contact_pct,Premier contact en CPN rapporté aux naissances attendues (%) [dérivé MSAS],2021,True,Disponible dans export consolidé
+msas_cpn_contact_pct,Premier contact en CPN rapporté aux naissances attendues (%) [dérivé MSAS],2022,False,Valeur nationale non présente; ne pas imputer
+msas_cpn_contact_pct,Premier contact en CPN rapporté aux naissances attendues (%) [dérivé MSAS],2023,False,Valeur nationale non présente; ne pas imputer
+msas_cpn_premier_contact,Premier contact en CPN (nombre de femmes),2017,True,Disponible dans export consolidé
+msas_cpn_premier_contact,Premier contact en CPN (nombre de femmes),2018,True,Disponible dans export consolidé
+msas_cpn_premier_contact,Premier contact en CPN (nombre de femmes),2019,True,Disponible dans export consolidé
+msas_cpn_premier_contact,Premier contact en CPN (nombre de femmes),2020,True,Disponible dans export consolidé
+msas_cpn_premier_contact,Premier contact en CPN (nombre de femmes),2021,True,Disponible dans export consolidé
+msas_cpn_premier_contact,Premier contact en CPN (nombre de femmes),2022,False,Valeur nationale non présente; ne pas imputer
+msas_cpn_premier_contact,Premier contact en CPN (nombre de femmes),2023,False,Valeur nationale non présente; ne pas imputer
+msas_deces_mat_taux,Décès maternels notifiés pour 100 000 naissances attendues (pour 100 000),2017,True,Disponible dans export consolidé
+msas_deces_mat_taux,Décès maternels notifiés pour 100 000 naissances attendues (pour 100 000),2018,True,Disponible dans export consolidé
+msas_deces_mat_taux,Décès maternels notifiés pour 100 000 naissances attendues (pour 100 000),2019,True,Disponible dans export consolidé
+msas_deces_mat_taux,Décès maternels notifiés pour 100 000 naissances attendues (pour 100 000),2020,True,Disponible dans export consolidé
+msas_deces_mat_taux,Décès maternels notifiés pour 100 000 naissances attendues (pour 100 000),2021,True,Disponible dans export consolidé
+msas_deces_mat_taux,Décès maternels notifiés pour 100 000 naissances attendues (pour 100 000),2022,False,Valeur nationale non présente; ne pas imputer
+msas_deces_mat_taux,Décès maternels notifiés pour 100 000 naissances attendues (pour 100 000),2023,False,Valeur nationale non présente; ne pas imputer
+msas_deces_maternels,Décès maternels enregistrés,2017,True,Disponible dans export consolidé
+msas_deces_maternels,Décès maternels enregistrés,2018,True,Disponible dans export consolidé
+msas_deces_maternels,Décès maternels enregistrés,2019,True,Disponible dans export consolidé
+msas_deces_maternels,Décès maternels enregistrés,2020,True,Disponible dans export consolidé
+msas_deces_maternels,Décès maternels enregistrés,2021,True,Disponible dans export consolidé
+msas_deces_maternels,Décès maternels enregistrés,2022,False,Valeur nationale non présente; ne pas imputer
+msas_deces_maternels,Décès maternels enregistrés,2023,False,Valeur nationale non présente; ne pas imputer
+msas_naissances_attendues,Naissances attendues (nombre),2017,True,Disponible dans export consolidé
+msas_naissances_attendues,Naissances attendues (nombre),2018,True,Disponible dans export consolidé
+msas_naissances_attendues,Naissances attendues (nombre),2019,True,Disponible dans export consolidé
+msas_naissances_attendues,Naissances attendues (nombre),2020,True,Disponible dans export consolidé
+msas_naissances_attendues,Naissances attendues (nombre),2021,True,Disponible dans export consolidé
+msas_naissances_attendues,Naissances attendues (nombre),2022,False,Valeur nationale non présente; ne pas imputer
+msas_naissances_attendues,Naissances attendues (nombre),2023,False,Valeur nationale non présente; ne pas imputer
+msas_palu_confirmes,Cas de paludisme confirmés,2017,True,Disponible dans export consolidé
+msas_palu_confirmes,Cas de paludisme confirmés,2018,True,Disponible dans export consolidé
+msas_palu_confirmes,Cas de paludisme confirmés,2019,True,Disponible dans export consolidé
+msas_palu_confirmes,Cas de paludisme confirmés,2020,True,Disponible dans export consolidé
+msas_palu_confirmes,Cas de paludisme confirmés,2021,True,Disponible dans export consolidé
+msas_palu_confirmes,Cas de paludisme confirmés,2022,False,Valeur nationale non présente; ne pas imputer
+msas_palu_confirmes,Cas de paludisme confirmés,2023,False,Valeur nationale non présente; ne pas imputer
+msas_palu_deces,Décès liés au paludisme (tous âges),2017,True,Disponible dans export consolidé
+msas_palu_deces,Décès liés au paludisme (tous âges),2018,True,Disponible dans export consolidé
+msas_palu_deces,Décès liés au paludisme (tous âges),2019,True,Disponible dans export consolidé
+msas_palu_deces,Décès liés au paludisme (tous âges),2020,True,Disponible dans export consolidé
+msas_palu_deces,Décès liés au paludisme (tous âges),2021,True,Disponible dans export consolidé
+msas_palu_deces,Décès liés au paludisme (tous âges),2022,False,Valeur nationale non présente; ne pas imputer
+msas_palu_deces,Décès liés au paludisme (tous âges),2023,False,Valeur nationale non présente; ne pas imputer
+msas_palu_deces_u5,Décès liés au paludisme chez les moins de 5 ans,2017,True,Disponible dans export consolidé
+msas_palu_deces_u5,Décès liés au paludisme chez les moins de 5 ans,2018,True,Disponible dans export consolidé
+msas_palu_deces_u5,Décès liés au paludisme chez les moins de 5 ans,2019,True,Disponible dans export consolidé
+msas_palu_deces_u5,Décès liés au paludisme chez les moins de 5 ans,2020,True,Disponible dans export consolidé
+msas_palu_deces_u5,Décès liés au paludisme chez les moins de 5 ans,2021,True,Disponible dans export consolidé
+msas_palu_deces_u5,Décès liés au paludisme chez les moins de 5 ans,2022,False,Valeur nationale non présente; ne pas imputer
+msas_palu_deces_u5,Décès liés au paludisme chez les moins de 5 ans,2023,False,Valeur nationale non présente; ne pas imputer
+msas_palu_graves,Cas de paludisme grave,2017,False,Valeur nationale non présente; ne pas imputer
+msas_palu_graves,Cas de paludisme grave,2018,True,Disponible dans export consolidé
+msas_palu_graves,Cas de paludisme grave,2019,True,Disponible dans export consolidé
+msas_palu_graves,Cas de paludisme grave,2020,True,Disponible dans export consolidé
+msas_palu_graves,Cas de paludisme grave,2021,True,Disponible dans export consolidé
+msas_palu_graves,Cas de paludisme grave,2022,False,Valeur nationale non présente; ne pas imputer
+msas_palu_graves,Cas de paludisme grave,2023,False,Valeur nationale non présente; ne pas imputer
+msas_palu_incidence,Cas confirmés de paludisme pour 1000 habitants (pour 1000),2017,True,Disponible dans export consolidé
+msas_palu_incidence,Cas confirmés de paludisme pour 1000 habitants (pour 1000),2018,True,Disponible dans export consolidé
+msas_palu_incidence,Cas confirmés de paludisme pour 1000 habitants (pour 1000),2019,True,Disponible dans export consolidé
+msas_palu_incidence,Cas confirmés de paludisme pour 1000 habitants (pour 1000),2020,True,Disponible dans export consolidé
+msas_palu_incidence,Cas confirmés de paludisme pour 1000 habitants (pour 1000),2021,True,Disponible dans export consolidé
+msas_palu_incidence,Cas confirmés de paludisme pour 1000 habitants (pour 1000),2022,False,Valeur nationale non présente; ne pas imputer
+msas_palu_incidence,Cas confirmés de paludisme pour 1000 habitants (pour 1000),2023,False,Valeur nationale non présente; ne pas imputer
+msas_palu_incidence_annuaire,Incidence du paludisme (pour 1 000 habitants),2017,True,Disponible dans export consolidé
+msas_palu_incidence_annuaire,Incidence du paludisme (pour 1 000 habitants),2018,False,Valeur nationale non présente; ne pas imputer
+msas_palu_incidence_annuaire,Incidence du paludisme (pour 1 000 habitants),2019,False,Valeur nationale non présente; ne pas imputer
+msas_palu_incidence_annuaire,Incidence du paludisme (pour 1 000 habitants),2020,False,Valeur nationale non présente; ne pas imputer
+msas_palu_incidence_annuaire,Incidence du paludisme (pour 1 000 habitants),2021,True,Disponible dans export consolidé
+msas_palu_incidence_annuaire,Incidence du paludisme (pour 1 000 habitants),2022,False,Valeur nationale non présente; ne pas imputer
+msas_palu_incidence_annuaire,Incidence du paludisme (pour 1 000 habitants),2023,False,Valeur nationale non présente; ne pas imputer
+msas_palu_suspects,Cas suspects de paludisme (nombre),2017,True,Disponible dans export consolidé
+msas_palu_suspects,Cas suspects de paludisme (nombre),2018,True,Disponible dans export consolidé
+msas_palu_suspects,Cas suspects de paludisme (nombre),2019,True,Disponible dans export consolidé
+msas_palu_suspects,Cas suspects de paludisme (nombre),2020,True,Disponible dans export consolidé
+msas_palu_suspects,Cas suspects de paludisme (nombre),2021,True,Disponible dans export consolidé
+msas_palu_suspects,Cas suspects de paludisme (nombre),2022,False,Valeur nationale non présente; ne pas imputer
+msas_palu_suspects,Cas suspects de paludisme (nombre),2023,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_action_sociale,Personnel de santé du MSAS : Action sociale (effectif),2017,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_action_sociale,Personnel de santé du MSAS : Action sociale (effectif),2018,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_action_sociale,Personnel de santé du MSAS : Action sociale (effectif),2019,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_action_sociale,Personnel de santé du MSAS : Action sociale (effectif),2020,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_action_sociale,Personnel de santé du MSAS : Action sociale (effectif),2021,True,Disponible dans export consolidé
+msas_personnel_action_sociale,Personnel de santé du MSAS : Action sociale (effectif),2022,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_action_sociale,Personnel de santé du MSAS : Action sociale (effectif),2023,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_administration,Personnel de santé du MSAS : Administration (effectif),2017,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_administration,Personnel de santé du MSAS : Administration (effectif),2018,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_administration,Personnel de santé du MSAS : Administration (effectif),2019,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_administration,Personnel de santé du MSAS : Administration (effectif),2020,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_administration,Personnel de santé du MSAS : Administration (effectif),2021,True,Disponible dans export consolidé
+msas_personnel_administration,Personnel de santé du MSAS : Administration (effectif),2022,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_administration,Personnel de santé du MSAS : Administration (effectif),2023,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_autres,Personnel de santé du MSAS : Autres (effectif),2017,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_autres,Personnel de santé du MSAS : Autres (effectif),2018,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_autres,Personnel de santé du MSAS : Autres (effectif),2019,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_autres,Personnel de santé du MSAS : Autres (effectif),2020,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_autres,Personnel de santé du MSAS : Autres (effectif),2021,True,Disponible dans export consolidé
+msas_personnel_autres,Personnel de santé du MSAS : Autres (effectif),2022,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_autres,Personnel de santé du MSAS : Autres (effectif),2023,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_chirurgiens,Personnel de santé du MSAS : Chirurgiens (effectif),2017,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_chirurgiens,Personnel de santé du MSAS : Chirurgiens (effectif),2018,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_chirurgiens,Personnel de santé du MSAS : Chirurgiens (effectif),2019,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_chirurgiens,Personnel de santé du MSAS : Chirurgiens (effectif),2020,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_chirurgiens,Personnel de santé du MSAS : Chirurgiens (effectif),2021,True,Disponible dans export consolidé
+msas_personnel_chirurgiens,Personnel de santé du MSAS : Chirurgiens (effectif),2022,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_chirurgiens,Personnel de santé du MSAS : Chirurgiens (effectif),2023,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_hygiene_et_assainissement,Personnel de santé du MSAS : Hygiène et assainissement (effectif),2017,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_hygiene_et_assainissement,Personnel de santé du MSAS : Hygiène et assainissement (effectif),2018,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_hygiene_et_assainissement,Personnel de santé du MSAS : Hygiène et assainissement (effectif),2019,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_hygiene_et_assainissement,Personnel de santé du MSAS : Hygiène et assainissement (effectif),2020,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_hygiene_et_assainissement,Personnel de santé du MSAS : Hygiène et assainissement (effectif),2021,True,Disponible dans export consolidé
+msas_personnel_hygiene_et_assainissement,Personnel de santé du MSAS : Hygiène et assainissement (effectif),2022,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_hygiene_et_assainissement,Personnel de santé du MSAS : Hygiène et assainissement (effectif),2023,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_maintenance_hospitaliere,Personnel de santé du MSAS : Maintenance hospitalière (effectif),2017,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_maintenance_hospitaliere,Personnel de santé du MSAS : Maintenance hospitalière (effectif),2018,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_maintenance_hospitaliere,Personnel de santé du MSAS : Maintenance hospitalière (effectif),2019,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_maintenance_hospitaliere,Personnel de santé du MSAS : Maintenance hospitalière (effectif),2020,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_maintenance_hospitaliere,Personnel de santé du MSAS : Maintenance hospitalière (effectif),2021,True,Disponible dans export consolidé
+msas_personnel_maintenance_hospitaliere,Personnel de santé du MSAS : Maintenance hospitalière (effectif),2022,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_maintenance_hospitaliere,Personnel de santé du MSAS : Maintenance hospitalière (effectif),2023,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_medecins,Personnel de santé du MSAS : Médecins (effectif),2017,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_medecins,Personnel de santé du MSAS : Médecins (effectif),2018,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_medecins,Personnel de santé du MSAS : Médecins (effectif),2019,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_medecins,Personnel de santé du MSAS : Médecins (effectif),2020,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_medecins,Personnel de santé du MSAS : Médecins (effectif),2021,True,Disponible dans export consolidé
+msas_personnel_medecins,Personnel de santé du MSAS : Médecins (effectif),2022,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_medecins,Personnel de santé du MSAS : Médecins (effectif),2023,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_pharmaciens,Personnel de santé du MSAS : Pharmaciens (effectif),2017,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_pharmaciens,Personnel de santé du MSAS : Pharmaciens (effectif),2018,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_pharmaciens,Personnel de santé du MSAS : Pharmaciens (effectif),2019,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_pharmaciens,Personnel de santé du MSAS : Pharmaciens (effectif),2020,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_pharmaciens,Personnel de santé du MSAS : Pharmaciens (effectif),2021,True,Disponible dans export consolidé
+msas_personnel_pharmaciens,Personnel de santé du MSAS : Pharmaciens (effectif),2022,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_pharmaciens,Personnel de santé du MSAS : Pharmaciens (effectif),2023,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_soins_infirmiers_et_obstetricaux,Personnel de santé du MSAS : Soins infirmiers et obstétricaux (effectif),2017,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_soins_infirmiers_et_obstetricaux,Personnel de santé du MSAS : Soins infirmiers et obstétricaux (effectif),2018,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_soins_infirmiers_et_obstetricaux,Personnel de santé du MSAS : Soins infirmiers et obstétricaux (effectif),2019,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_soins_infirmiers_et_obstetricaux,Personnel de santé du MSAS : Soins infirmiers et obstétricaux (effectif),2020,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_soins_infirmiers_et_obstetricaux,Personnel de santé du MSAS : Soins infirmiers et obstétricaux (effectif),2021,True,Disponible dans export consolidé
+msas_personnel_soins_infirmiers_et_obstetricaux,Personnel de santé du MSAS : Soins infirmiers et obstétricaux (effectif),2022,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_soins_infirmiers_et_obstetricaux,Personnel de santé du MSAS : Soins infirmiers et obstétricaux (effectif),2023,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_total,Personnel de santé du MSAS : effectif total,2017,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_total,Personnel de santé du MSAS : effectif total,2018,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_total,Personnel de santé du MSAS : effectif total,2019,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_total,Personnel de santé du MSAS : effectif total,2020,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_total,Personnel de santé du MSAS : effectif total,2021,True,Disponible dans export consolidé
+msas_personnel_total,Personnel de santé du MSAS : effectif total,2022,False,Valeur nationale non présente; ne pas imputer
+msas_personnel_total,Personnel de santé du MSAS : effectif total,2023,False,Valeur nationale non présente; ne pas imputer
+msas_population,Population totale,2017,True,Disponible dans export consolidé
+msas_population,Population totale,2018,True,Disponible dans export consolidé
+msas_population,Population totale,2019,True,Disponible dans export consolidé
+msas_population,Population totale,2020,True,Disponible dans export consolidé
+msas_population,Population totale,2021,True,Disponible dans export consolidé
+msas_population,Population totale,2022,False,Valeur nationale non présente; ne pas imputer
+msas_population,Population totale,2023,False,Valeur nationale non présente; ne pas imputer
+msas_ratio_qualifie_structure,Part des accouchements en structure assistés par personnel qualifié (%),2017,True,Disponible dans export consolidé
+msas_ratio_qualifie_structure,Part des accouchements en structure assistés par personnel qualifié (%),2018,True,Disponible dans export consolidé
+msas_ratio_qualifie_structure,Part des accouchements en structure assistés par personnel qualifié (%),2019,True,Disponible dans export consolidé
+msas_ratio_qualifie_structure,Part des accouchements en structure assistés par personnel qualifié (%),2020,True,Disponible dans export consolidé
+msas_ratio_qualifie_structure,Part des accouchements en structure assistés par personnel qualifié (%),2021,True,Disponible dans export consolidé
+msas_ratio_qualifie_structure,Part des accouchements en structure assistés par personnel qualifié (%),2022,False,Valeur nationale non présente; ne pas imputer
+msas_ratio_qualifie_structure,Part des accouchements en structure assistés par personnel qualifié (%),2023,False,Valeur nationale non présente; ne pas imputer
+msas_tb_cas_tbvih,"Cas de TB détectés, toutes formes (tableau TB/VIH, par région)",2017,True,Disponible dans export consolidé
+msas_tb_cas_tbvih,"Cas de TB détectés, toutes formes (tableau TB/VIH, par région)",2018,True,Disponible dans export consolidé
+msas_tb_cas_tbvih,"Cas de TB détectés, toutes formes (tableau TB/VIH, par région)",2019,False,Valeur nationale non présente; ne pas imputer
+msas_tb_cas_tbvih,"Cas de TB détectés, toutes formes (tableau TB/VIH, par région)",2020,True,Disponible dans export consolidé
+msas_tb_cas_tbvih,"Cas de TB détectés, toutes formes (tableau TB/VIH, par région)",2021,True,Disponible dans export consolidé
+msas_tb_cas_tbvih,"Cas de TB détectés, toutes formes (tableau TB/VIH, par région)",2022,False,Valeur nationale non présente; ne pas imputer
+msas_tb_cas_tbvih,"Cas de TB détectés, toutes formes (tableau TB/VIH, par région)",2023,False,Valeur nationale non présente; ne pas imputer
+msas_tb_cohorte_cas,Cas de TB pharmaco-sensible de la cohorte analysée (nombre),2017,False,Valeur nationale non présente; ne pas imputer
+msas_tb_cohorte_cas,Cas de TB pharmaco-sensible de la cohorte analysée (nombre),2018,True,Disponible dans export consolidé
+msas_tb_cohorte_cas,Cas de TB pharmaco-sensible de la cohorte analysée (nombre),2019,True,Disponible dans export consolidé
+msas_tb_cohorte_cas,Cas de TB pharmaco-sensible de la cohorte analysée (nombre),2020,True,Disponible dans export consolidé
+msas_tb_cohorte_cas,Cas de TB pharmaco-sensible de la cohorte analysée (nombre),2021,False,Valeur nationale non présente; ne pas imputer
+msas_tb_cohorte_cas,Cas de TB pharmaco-sensible de la cohorte analysée (nombre),2022,False,Valeur nationale non présente; ne pas imputer
+msas_tb_cohorte_cas,Cas de TB pharmaco-sensible de la cohorte analysée (nombre),2023,False,Valeur nationale non présente; ne pas imputer
+msas_tb_detectes,Cas de tuberculose détectés (toutes formes),2017,True,Disponible dans export consolidé
+msas_tb_detectes,Cas de tuberculose détectés (toutes formes),2018,True,Disponible dans export consolidé
+msas_tb_detectes,Cas de tuberculose détectés (toutes formes),2019,True,Disponible dans export consolidé
+msas_tb_detectes,Cas de tuberculose détectés (toutes formes),2020,True,Disponible dans export consolidé
+msas_tb_detectes,Cas de tuberculose détectés (toutes formes),2021,False,Valeur nationale non présente; ne pas imputer
+msas_tb_detectes,Cas de tuberculose détectés (toutes formes),2022,False,Valeur nationale non présente; ne pas imputer
+msas_tb_detectes,Cas de tuberculose détectés (toutes formes),2023,False,Valeur nationale non présente; ne pas imputer
+msas_tb_succes,"Taux de succès thérapeutique TB pharmaco-sensible, cohorte analysée (%)",2017,False,Valeur nationale non présente; ne pas imputer
+msas_tb_succes,"Taux de succès thérapeutique TB pharmaco-sensible, cohorte analysée (%)",2018,True,Disponible dans export consolidé
+msas_tb_succes,"Taux de succès thérapeutique TB pharmaco-sensible, cohorte analysée (%)",2019,True,Disponible dans export consolidé
+msas_tb_succes,"Taux de succès thérapeutique TB pharmaco-sensible, cohorte analysée (%)",2020,True,Disponible dans export consolidé
+msas_tb_succes,"Taux de succès thérapeutique TB pharmaco-sensible, cohorte analysée (%)",2021,False,Valeur nationale non présente; ne pas imputer
+msas_tb_succes,"Taux de succès thérapeutique TB pharmaco-sensible, cohorte analysée (%)",2022,False,Valeur nationale non présente; ne pas imputer
+msas_tb_succes,"Taux de succès thérapeutique TB pharmaco-sensible, cohorte analysée (%)",2023,False,Valeur nationale non présente; ne pas imputer
+msas_vih_depistes,Personnes dépistées VIH,2017,True,Disponible dans export consolidé
+msas_vih_depistes,Personnes dépistées VIH,2018,True,Disponible dans export consolidé
+msas_vih_depistes,Personnes dépistées VIH,2019,True,Disponible dans export consolidé
+msas_vih_depistes,Personnes dépistées VIH,2020,True,Disponible dans export consolidé
+msas_vih_depistes,Personnes dépistées VIH,2021,True,Disponible dans export consolidé
+msas_vih_depistes,Personnes dépistées VIH,2022,False,Valeur nationale non présente; ne pas imputer
+msas_vih_depistes,Personnes dépistées VIH,2023,False,Valeur nationale non présente; ne pas imputer
+msas_vih_positifs,Personnes séropositives (dépistage),2017,True,Disponible dans export consolidé
+msas_vih_positifs,Personnes séropositives (dépistage),2018,True,Disponible dans export consolidé
+msas_vih_positifs,Personnes séropositives (dépistage),2019,True,Disponible dans export consolidé
+msas_vih_positifs,Personnes séropositives (dépistage),2020,True,Disponible dans export consolidé
+msas_vih_positifs,Personnes séropositives (dépistage),2021,True,Disponible dans export consolidé
+msas_vih_positifs,Personnes séropositives (dépistage),2022,False,Valeur nationale non présente; ne pas imputer
+msas_vih_positifs,Personnes séropositives (dépistage),2023,False,Valeur nationale non présente; ne pas imputer
+msas_vih_taux,Taux de séropositivité parmi les dépistés (%),2017,True,Disponible dans export consolidé
+msas_vih_taux,Taux de séropositivité parmi les dépistés (%),2018,True,Disponible dans export consolidé
+msas_vih_taux,Taux de séropositivité parmi les dépistés (%),2019,True,Disponible dans export consolidé
+msas_vih_taux,Taux de séropositivité parmi les dépistés (%),2020,True,Disponible dans export consolidé
+msas_vih_taux,Taux de séropositivité parmi les dépistés (%),2021,True,Disponible dans export consolidé
+msas_vih_taux,Taux de séropositivité parmi les dépistés (%),2022,False,Valeur nationale non présente; ne pas imputer
+msas_vih_taux,Taux de séropositivité parmi les dépistés (%),2023,False,Valeur nationale non présente; ne pas imputer
+wb_SH.DYN.AIDS.ZS,"Prévalence du VIH, 15-49 ans (%)",2017,True,Disponible dans export consolidé
+wb_SH.DYN.AIDS.ZS,"Prévalence du VIH, 15-49 ans (%)",2018,True,Disponible dans export consolidé
+wb_SH.DYN.AIDS.ZS,"Prévalence du VIH, 15-49 ans (%)",2019,True,Disponible dans export consolidé
+wb_SH.DYN.AIDS.ZS,"Prévalence du VIH, 15-49 ans (%)",2020,True,Disponible dans export consolidé
+wb_SH.DYN.AIDS.ZS,"Prévalence du VIH, 15-49 ans (%)",2021,True,Disponible dans export consolidé
+wb_SH.DYN.AIDS.ZS,"Prévalence du VIH, 15-49 ans (%)",2022,True,Disponible dans export consolidé
+wb_SH.DYN.AIDS.ZS,"Prévalence du VIH, 15-49 ans (%)",2023,True,Disponible dans export consolidé
+wb_SH.DYN.MORT,Mortalité des moins de 5 ans (pour 1000),2017,True,Disponible dans export consolidé
+wb_SH.DYN.MORT,Mortalité des moins de 5 ans (pour 1000),2018,True,Disponible dans export consolidé
+wb_SH.DYN.MORT,Mortalité des moins de 5 ans (pour 1000),2019,True,Disponible dans export consolidé
+wb_SH.DYN.MORT,Mortalité des moins de 5 ans (pour 1000),2020,True,Disponible dans export consolidé
+wb_SH.DYN.MORT,Mortalité des moins de 5 ans (pour 1000),2021,True,Disponible dans export consolidé
+wb_SH.DYN.MORT,Mortalité des moins de 5 ans (pour 1000),2022,True,Disponible dans export consolidé
+wb_SH.DYN.MORT,Mortalité des moins de 5 ans (pour 1000),2023,True,Disponible dans export consolidé
+wb_SH.DYN.NMRT,Mortalité néonatale (pour 1000 naissances vivantes),2017,True,Disponible dans export consolidé
+wb_SH.DYN.NMRT,Mortalité néonatale (pour 1000 naissances vivantes),2018,True,Disponible dans export consolidé
+wb_SH.DYN.NMRT,Mortalité néonatale (pour 1000 naissances vivantes),2019,True,Disponible dans export consolidé
+wb_SH.DYN.NMRT,Mortalité néonatale (pour 1000 naissances vivantes),2020,True,Disponible dans export consolidé
+wb_SH.DYN.NMRT,Mortalité néonatale (pour 1000 naissances vivantes),2021,True,Disponible dans export consolidé
+wb_SH.DYN.NMRT,Mortalité néonatale (pour 1000 naissances vivantes),2022,True,Disponible dans export consolidé
+wb_SH.DYN.NMRT,Mortalité néonatale (pour 1000 naissances vivantes),2023,True,Disponible dans export consolidé
+wb_SH.IMM.IDPT,"Vaccination DTC, enfants 12-23 mois (%)",2017,True,Disponible dans export consolidé
+wb_SH.IMM.IDPT,"Vaccination DTC, enfants 12-23 mois (%)",2018,True,Disponible dans export consolidé
+wb_SH.IMM.IDPT,"Vaccination DTC, enfants 12-23 mois (%)",2019,True,Disponible dans export consolidé
+wb_SH.IMM.IDPT,"Vaccination DTC, enfants 12-23 mois (%)",2020,True,Disponible dans export consolidé
+wb_SH.IMM.IDPT,"Vaccination DTC, enfants 12-23 mois (%)",2021,True,Disponible dans export consolidé
+wb_SH.IMM.IDPT,"Vaccination DTC, enfants 12-23 mois (%)",2022,True,Disponible dans export consolidé
+wb_SH.IMM.IDPT,"Vaccination DTC, enfants 12-23 mois (%)",2023,True,Disponible dans export consolidé
+wb_SH.IMM.MEAS,"Vaccination rougeole, enfants 12-23 mois (%)",2017,True,Disponible dans export consolidé
+wb_SH.IMM.MEAS,"Vaccination rougeole, enfants 12-23 mois (%)",2018,True,Disponible dans export consolidé
+wb_SH.IMM.MEAS,"Vaccination rougeole, enfants 12-23 mois (%)",2019,True,Disponible dans export consolidé
+wb_SH.IMM.MEAS,"Vaccination rougeole, enfants 12-23 mois (%)",2020,True,Disponible dans export consolidé
+wb_SH.IMM.MEAS,"Vaccination rougeole, enfants 12-23 mois (%)",2021,True,Disponible dans export consolidé
+wb_SH.IMM.MEAS,"Vaccination rougeole, enfants 12-23 mois (%)",2022,True,Disponible dans export consolidé
+wb_SH.IMM.MEAS,"Vaccination rougeole, enfants 12-23 mois (%)",2023,True,Disponible dans export consolidé
+wb_SH.MLR.INCD.P3,Incidence du paludisme (pour 1000 à risque),2017,True,Disponible dans export consolidé
+wb_SH.MLR.INCD.P3,Incidence du paludisme (pour 1000 à risque),2018,True,Disponible dans export consolidé
+wb_SH.MLR.INCD.P3,Incidence du paludisme (pour 1000 à risque),2019,True,Disponible dans export consolidé
+wb_SH.MLR.INCD.P3,Incidence du paludisme (pour 1000 à risque),2020,True,Disponible dans export consolidé
+wb_SH.MLR.INCD.P3,Incidence du paludisme (pour 1000 à risque),2021,True,Disponible dans export consolidé
+wb_SH.MLR.INCD.P3,Incidence du paludisme (pour 1000 à risque),2022,True,Disponible dans export consolidé
+wb_SH.MLR.INCD.P3,Incidence du paludisme (pour 1000 à risque),2023,True,Disponible dans export consolidé
+wb_SH.STA.BRTC.ZS,Naissances assistées par du personnel qualifié (%),2017,True,Disponible dans export consolidé
+wb_SH.STA.BRTC.ZS,Naissances assistées par du personnel qualifié (%),2018,True,Disponible dans export consolidé
+wb_SH.STA.BRTC.ZS,Naissances assistées par du personnel qualifié (%),2019,True,Disponible dans export consolidé
+wb_SH.STA.BRTC.ZS,Naissances assistées par du personnel qualifié (%),2020,False,Valeur nationale non présente; ne pas imputer
+wb_SH.STA.BRTC.ZS,Naissances assistées par du personnel qualifié (%),2021,False,Valeur nationale non présente; ne pas imputer
+wb_SH.STA.BRTC.ZS,Naissances assistées par du personnel qualifié (%),2022,False,Valeur nationale non présente; ne pas imputer
+wb_SH.STA.BRTC.ZS,Naissances assistées par du personnel qualifié (%),2023,False,Valeur nationale non présente; ne pas imputer
+wb_SH.STA.MMRT,Mortalité maternelle modélisée (pour 100 000 naissances vivantes),2017,True,Disponible dans export consolidé
+wb_SH.STA.MMRT,Mortalité maternelle modélisée (pour 100 000 naissances vivantes),2018,True,Disponible dans export consolidé
+wb_SH.STA.MMRT,Mortalité maternelle modélisée (pour 100 000 naissances vivantes),2019,True,Disponible dans export consolidé
+wb_SH.STA.MMRT,Mortalité maternelle modélisée (pour 100 000 naissances vivantes),2020,True,Disponible dans export consolidé
+wb_SH.STA.MMRT,Mortalité maternelle modélisée (pour 100 000 naissances vivantes),2021,True,Disponible dans export consolidé
+wb_SH.STA.MMRT,Mortalité maternelle modélisée (pour 100 000 naissances vivantes),2022,True,Disponible dans export consolidé
+wb_SH.STA.MMRT,Mortalité maternelle modélisée (pour 100 000 naissances vivantes),2023,True,Disponible dans export consolidé
+wb_SH.TBS.INCD,Incidence de la tuberculose (pour 100 000),2017,True,Disponible dans export consolidé
+wb_SH.TBS.INCD,Incidence de la tuberculose (pour 100 000),2018,True,Disponible dans export consolidé
+wb_SH.TBS.INCD,Incidence de la tuberculose (pour 100 000),2019,True,Disponible dans export consolidé
+wb_SH.TBS.INCD,Incidence de la tuberculose (pour 100 000),2020,True,Disponible dans export consolidé
+wb_SH.TBS.INCD,Incidence de la tuberculose (pour 100 000),2021,True,Disponible dans export consolidé
+wb_SH.TBS.INCD,Incidence de la tuberculose (pour 100 000),2022,True,Disponible dans export consolidé
+wb_SH.TBS.INCD,Incidence de la tuberculose (pour 100 000),2023,True,Disponible dans export consolidé
+wb_SP.DYN.IMRT.IN,Mortalité infantile (pour 1000 naissances vivantes),2017,True,Disponible dans export consolidé
+wb_SP.DYN.IMRT.IN,Mortalité infantile (pour 1000 naissances vivantes),2018,True,Disponible dans export consolidé
+wb_SP.DYN.IMRT.IN,Mortalité infantile (pour 1000 naissances vivantes),2019,True,Disponible dans export consolidé
+wb_SP.DYN.IMRT.IN,Mortalité infantile (pour 1000 naissances vivantes),2020,True,Disponible dans export consolidé
+wb_SP.DYN.IMRT.IN,Mortalité infantile (pour 1000 naissances vivantes),2021,True,Disponible dans export consolidé
+wb_SP.DYN.IMRT.IN,Mortalité infantile (pour 1000 naissances vivantes),2022,True,Disponible dans export consolidé
+wb_SP.DYN.IMRT.IN,Mortalité infantile (pour 1000 naissances vivantes),2023,True,Disponible dans export consolidé

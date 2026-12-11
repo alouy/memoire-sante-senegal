@@ -1,0 +1,8 @@
+source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region
+ANSD-EDS,eds_vac_bcg,Enfants 12-23 mois vaccinés BCG (%),Vaccination,2023,90.9,,,Total,Urbain
+ANSD-EDS,eds_vac_bcg,Enfants 12-23 mois vaccinés BCG (%),Vaccination,2023,96.5,,,Total,Ziguinchor
+ANSD-EDS,eds_vac_bcg,Enfants 12-23 mois vaccinés BCG (%),Vaccination,2023,90.2,,,Total,Saint-Louis
+ANSD-EDS,eds_vac_bcg,Enfants 12-23 mois vaccinés BCG (%),Vaccination,2023,94.1,,,Total,Kaolack
+ANSD-EDS,eds_vac_bcg,Enfants 12-23 mois vaccinés BCG (%),Vaccination,2023,68.7,,,Total,Louga
+ANSD-EDS,eds_vac_bcg,Enfants 12-23 mois vaccinés BCG (%),Vaccination,2023,92.8,,,Total,Kolda
+ANSD-EDS,eds_vac_bcg,Enfants 12-23 mois vaccinés BCG (%),Vaccination,2023,97.5,,,Total,Kaffrine

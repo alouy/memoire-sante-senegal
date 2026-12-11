@@ -1,0 +1,16 @@
+source,indicateur_code,indicateur,theme,annee,valeur,valeur_min,valeur_max,sexe,region
+MSAS,msas_accouch_structure,Accouchements dans une structure de santé (nombre),Accès aux soins,2016,82228.0,,,Total,Dakar
+MSAS,msas_accouch_structure,Accouchements dans une structure de santé (nombre),Accès aux soins,2016,47209.0,,,Total,Diourbel
+MSAS,msas_accouch_structure,Accouchements dans une structure de santé (nombre),Accès aux soins,2016,19197.0,,,Total,Fatick
+MSAS,msas_accouch_structure,Accouchements dans une structure de santé (nombre),Accès aux soins,2016,20536.0,,,Total,Kaffrine
+MSAS,msas_accouch_structure,Accouchements dans une structure de santé (nombre),Accès aux soins,2016,28364.0,,,Total,Kaolack
+MSAS,msas_accouch_structure,Accouchements dans une structure de santé (nombre),Accès aux soins,2016,4283.0,,,Total,Kédougou
+MSAS,msas_accouch_structure,Accouchements dans une structure de santé (nombre),Accès aux soins,2016,16680.0,,,Total,Kolda
+MSAS,msas_accouch_structure,Accouchements dans une structure de santé (nombre),Accès aux soins,2016,19419.0,,,Total,Louga
+MSAS,msas_accouch_structure,Accouchements dans une structure de santé (nombre),Accès aux soins,2016,13026.0,,,Total,Matam
+MSAS,msas_accouch_structure,Accouchements dans une structure de santé (nombre),Accès aux soins,2016,25436.0,,,Total,Saint-Louis
+MSAS,msas_accouch_structure,Accouchements dans une structure de santé (nombre),Accès aux soins,2016,9257.0,,,Total,Sédhiou
+MSAS,msas_accouch_structure,Accouchements dans une structure de santé (nombre),Accès aux soins,2016,15585.0,,,Total,Tambacounda
+MSAS,msas_accouch_structure,Accouchements dans une structure de santé (nombre),Accès aux soins,2016,51719.0,,,Total,Thiès
+MSAS,msas_accouch_structure,Accouchements dans une structure de santé (nombre),Accès aux soins,2016,13184.0,,,Total,Ziguinchor
+MSAS,msas_accouch_structure,Accouchements dans une structure de santé (nombre),Accès aux soins,2016,366123.0,,,Total,National
